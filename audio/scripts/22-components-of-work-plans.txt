@@ -1,0 +1,28 @@
+# iMedia Quick Bite – Topic 22: Components of Work Plans
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is work plans. Which, let's be honest, every revision timetable should be.
+HIM: Ouch. A work plan, or production schedule, sets out what needs doing, when, who will do it, and what resources they'll need.
+HER: Its purpose is to make sure a project finishes on time and on budget, and to spot problems early.
+HIM: For an individual, it keeps you organised and on track for deadlines. For a large team, it coordinates lots of people and tasks that depend on each other.
+HER: The specification lists the components, so let's go through them. First, phases. There are three.
+HIM: Pre-production, which is planning. Production, which is creating. And post-production, which is editing and finishing.
+HER: Next, tasks and activities. Tasks are the main jobs. Activities are the smaller steps inside a task.
+HIM: And tasks should be specific. Record the voiceover, not just audio.
+HER: Then workflow. That's the order tasks happen in, and how they depend on each other. You can't film before the script is finished.
+HIM: Timescales: start and end dates, durations and deadlines. A deadline being the final date something must be delivered.
+HER: Milestones. A milestone is a key checkpoint that shows progress. Like filming complete, or first draft finished.
+HIM: They help you check the project is still on schedule.
+HER: Then contingencies. A contingency is extra time, or a backup plan, in case something goes wrong.
+HIM: Like illness, bad weather, or equipment failure. Backup options could be another location, replacement staff, or rescheduling.
+HER: Students forget contingencies all the time, and examiners love them.
+HIM: And finally, resources. The specification splits these into hardware, software and people.
+HER: Hardware like cameras, microphones, lights and computers. Software like editing tools, graphics software and game engines.
+HIM: People, like designers, camera operators, editors and actors. Plus locations, like a studio.
+HER: Good plans also show responsibilities, so who owns each task, and sometimes who needs to approve it.
+HIM: Work plans are often shown as a Gantt chart. That's a chart showing tasks against time.
+HER: And when you evaluate a plan, ask: are the timings realistic? Is there contingency? Is the order logical? Is everyone clear on their job?
+HIM: Then suggest specific changes. Add contingency time, reorder dependent tasks, or assign an owner. Not just vague comments like make it better.
+HER: Exam tips. Use the specification's component names. Explain the role of each component. And link it to managing time, people and resources.
+HIM: Common mistakes. Don't confuse tasks with activities. Don't forget contingencies. And don't miss out the three phases.
+HER: That's your iMedia Quick Bite on work plans. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

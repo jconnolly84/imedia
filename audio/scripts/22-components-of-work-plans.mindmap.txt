@@ -1,0 +1,26 @@
+CENTRE: Components of Work Plans
+SUB: What · When · Who · With what
+INTRO: Everything on this page in one picture: why we plan, every component the specification lists, and how to improve a plan.
+# Purpose
+- On time; On budget; Spot problems early; Individuals stay organised; Teams coordinate
+# Phases
+Pre-production: Planning
+Production: Creating
+Post-production: Editing & finishing
+# Tasks & Workflow
+Tasks: Main jobs; Specific, e.g. record voiceover
+Activities: Smaller steps
+Workflow: Order & dependencies
+# Time
+- Timescales; Durations; Deadlines; Milestones, e.g. filming complete
+# Contingencies
+- Extra time; Backup location; Replacement staff; Rescheduling
+# Resources
+Hardware: Cameras; Mics; Lights; Computers
+Software: Editing; Graphics; Game engines
+People: Designers; Camera operators; Editors; Actors
+# Improving a Plan
+- Realistic timings; Add contingency; Logical order; Clear responsibilities; Gantt chart
+# Exam Tips
+Do: Spec component names; Role of each; Time, people, resources
+Avoid: Tasks vs activities; Forgetting contingencies; Missing the phases
