@@ -1,0 +1,23 @@
+CENTRE: Secondary Research
+SUB: Information someone else collected
+INTRO: Everything on this page in one picture: the four sources, their strengths and weaknesses, and how to judge reliability.
+# Books & Journals
++: In-depth; Written by experts
+−: May be out of date
+# Internet Sites
++: Fast; Mostly free
+−: Reliability varies; Bias & misinformation
+# Magazines & Newspapers
+- Current trends; Audience insight; Competitor products
+# Television
++: Documentaries & news; Competitor adverts; Viewing figures
+−: Slow to watch & search
+# Advantages
+- Quick to access; Low cost or free; Big-picture trends; Good for early stages
+# Limitations
+- May be out of date; Not specific to your project; No feedback on your design
+# Judging Reliability
+- Who? Expert author; When? Up to date; Why? Could it be biased
+# Exam Tips
+Do: Source + what you'd find; Who, when, why; Combine with primary
+Avoid: Market reports instead of spec sources; Trusting every website; Assuming it fits your audience

@@ -1,0 +1,24 @@
+CENTRE: Understanding Media Codes
+SUB: Technical · Symbolic · Written
+INTRO: Everything on this page in one picture: the three types of media code, examples of each, and how to explain their meaning.
+# Technical Codes
+Camera: Close-up; Long shot; High & low angle
+Lighting: High-key; Low-key; Coloured gels
+Editing: Pace; Transitions; Montage
+Audio: Music; SFX; Voiceover; Dialogue
+# Symbolic Codes
+Colour: Red = danger; Blue = calm, trust; Gold = luxury
+Also: Body language; Costume & props; Setting
+# Written Codes
+- Headlines & slogans; Captions; Typography; Tone of language
+# Connotation
+- What a code suggests; Beyond the literal meaning
+# Codes Combine
+- Low-key + dark colours + jagged font = horror; Signal genre; Shape representation
+# Context
+- Genre; Platform; Audience; Purpose
+# Key Terms
+- Technical code; Symbolic code; Written code; Connotation
+# Exam Tips
+Do: Code → effect → audience & purpose; Precise terms; "The use of … suggests"
+Avoid: Describing without meaning; Symbolic vs technical; Ignoring context
