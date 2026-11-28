@@ -1,0 +1,28 @@
+# iMedia Quick Bite – Topic 06: Website Assets
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is website assets. George, what is an asset?
+HIM: An asset is any individual element used in a product, like an image or a font. Website assets are the building blocks of a web page.
+HER: And the specification says websites and multimedia are products in the media industry. Multimedia meaning products that combine text, images, audio, video and interactivity.
+HIM: So let's build a website. First, images. Logos, hero images, icons, product photos and background graphics.
+HER: Then text. Headings, body copy, button labels, navigation labels and captions.
+HIM: Media, like embedded video clips, audio players and animations.
+HER: Interactive elements. Menus, buttons, forms, carousels and accordions. Plus hyperlinks, of course.
+HIM: Downloads, like P D Fs, brochures and worksheets.
+HER: And branding assets. The colour scheme, the fonts and repeated graphic elements that make the site feel consistent.
+HIM: All of these assets work together. And every one of them has to suit the purpose of the site and the target audience.
+HER: Now, choosing file formats. This links to topic 4.2 in the specification. J P G, or JPEG, for photos.
+HIM: P N G when you need transparency. And S V G for logos and icons, because vectors stay sharp at any size.
+HER: Web P is another good choice for photos. For video, M P 4. For audio, M P 3 or A A C.
+HIM: And all of them should be compressed, so they stream and load quickly.
+HER: That's optimisation. Reducing file size while keeping acceptable quality.
+HIM: Because a huge, uncompressed image makes a page slow, especially on a phone with a weak signal.
+HER: You also export images at a suitable resolution for desktop and mobile screens.
+HIM: Then accessibility. Alt text is a text description of an image, read out by screen readers. It helps blind and visually impaired users, and it helps S E O too.
+HER: Captions help as well. And keep your file names and folders organised, so assets are easy to update.
+HIM: Then test the pages on different devices and connection speeds.
+HER: And finally, permission. Every asset you didn't create needs the right licence. Copyright and intellectual property rules still apply online.
+HIM: Exam tips. Match each asset's file format to its use. Mention loading speed and accessibility. And explain how the assets suit the audience.
+HER: Common mistakes. Don't use huge uncompressed images on the web.
+HIM: Don't forget copyright for assets you've sourced. And don't list assets without saying why they're used.
+HER: That's your iMedia Quick Bite on website assets. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

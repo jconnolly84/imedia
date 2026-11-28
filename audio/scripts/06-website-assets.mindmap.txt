@@ -1,0 +1,22 @@
+CENTRE: Website Assets
+SUB: The building blocks of a web page
+INTRO: Everything on this page in one picture: the types of asset, the right formats, and how to optimise them.
+# Images
+- Logos; Hero images; Icons; Product photos; Backgrounds
+# Text & Branding
+Text: Headings; Body copy; Buttons & navigation; Captions
+Branding: Colour scheme; Fonts; Repeated graphics
+# Media & Interactivity
+Media: Video clips; Audio players; Animations
+Interactive: Menus; Buttons & links; Forms; Carousels
+# Downloads
+- PDFs; Brochures; Worksheets
+# File Formats
+- JPG / WebP for photos; PNG for transparency; SVG for logos & icons; MP4 video; MP3 / AAC audio
+# Optimising
+- Compression; Suitable resolution; Fast loading; Alt text & captions; Organised filenames; Test on devices
+# Key Terms
+- Asset; Optimisation; Alt text; Multimedia
+# Exam Tips
+Do: Match format to use; Loading speed & accessibility; Suit the audience
+Avoid: Huge uncompressed images; Forgetting copyright; Listing without reasons
