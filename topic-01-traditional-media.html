@@ -166,6 +166,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -313,7 +315,7 @@
 </article>
 </div>
 </section>
-<!-- Video + Podcast + NotebookLM -->
+<!-- Video + Podcast + Slides -->
 <section class="topic-section revision-media">
 <div class="media-column">
 <h2>Video Overview</h2>
@@ -332,21 +334,43 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/01 - Traditional Media.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            For flash cards and mind maps, use our NotebookLM for this topic. It includes
-            quick-fire revision prompts and visual links between key ideas.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/9fbfac70-22f2-4aec-87b8-d862b8862264" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Traditional Media
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="01" data-topic="Traditional Media">
+<audio controls preload="metadata" src="audio/quickbite/01-traditional-media.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is traditional media. So George, what actually counts as traditional media?</li>
+<li><b>George:</b> Basically, the media sectors that were around before the internet. The specification lists four of them: film, television, radio and print publishing.</li>
+<li><b>Emma:</b> Film, TV, radio and print. That's your list to learn. And for each one, you need to know what it produces and how it's changing.</li>
+<li><b>George:</b> Let's start with film. Feature films, documentaries and short films, obviously. But also the products that promote them, like trailers, posters and press kits.</li>
+<li><b>Emma:</b> And film is evolving. Films premiere on streaming services now, they're shot on digital cameras, and there's far more VFX and CGI than there used to be.</li>
+<li><b>George:</b> Then television. Programmes like drama, news, soaps, reality and sport, plus adverts, idents and trailers.</li>
+<li><b>Emma:</b> TV has changed massively. Catch-up, on-demand, smart TVs, streaming. And people scroll social media about a show while they're watching it. That's the second screen.</li>
+<li><b>George:</b> Radio next. Live shows, news bulletins, adverts, jingles and sponsorship messages.</li>
+<li><b>Emma:</b> And radio has gone digital. D A B, online streams, smart speakers, and of course, podcasts. Like this one.</li>
+<li><b>George:</b> Very meta. Finally, print publishing. Newspapers, magazines, books, comics, graphic novels, posters and leaflets.</li>
+<li><b>Emma:</b> Print sales are falling, so publishers have moved to digital editions, e-books, apps and paywalled websites. Lots of titles are now digital first.</li>
+<li><b>George:</b> So what's the big idea that ties all this together?</li>
+<li><b>Emma:</b> Convergence. That's when different media and technologies merge. A newspaper publishing videos on its app is a perfect example.</li>
+<li><b>George:</b> And there are four big shifts. Distribution has gone from scheduled to on-demand. Audiences have gone from one-way to two-way, because they comment, share and vote.</li>
+<li><b>Emma:</b> Products have gone from print to digital. And there's new competition, because YouTube, streaming and social media are all fighting for attention and advertising money.</li>
+<li><b>George:</b> Now, traditional media still has real strengths. Mass reach: TV and national papers can reach millions of people at the same time.</li>
+<li><b>Emma:</b> And perceived trust. Established channels often feel more credible. But the limitations are low interactivity, because it's mostly one-way, and cost. A TV campaign is expensive.</li>
+<li><b>George:</b> That's why modern campaigns usually mix traditional and new media together.</li>
+<li><b>Emma:</b> Here's a classic exam example. A film trailer is made by the film sector, but it's shown as a TV advert, played in the cinema, reviewed in a magazine and shared on YouTube.</li>
+<li><b>George:</b> One product, many sectors. So in the exam, always name the product and the sector it's being used in.</li>
+<li><b>Emma:</b> Top tip number two: explain how a sector is evolving with a real example, like radio moving into podcasts.</li>
+<li><b>George:</b> And the common mistakes. Don't say traditional media is dead. It still reaches millions. And don't mix up sectors and products. Television is a sector. A TV advert is a product.</li>
+<li><b>Emma:</b> And avoid vague answers like, it's old. Explain the impact on the audience or the producer.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on traditional media. Have a go at the flashcards and exam questions on the page.</li>
+<li><b>Emma:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
 <h3>Topic Slides</h3>
 <p>
@@ -356,6 +380,75 @@
             📑 Download Topic Slides (PDF)
           </a>
 </section>
+</div>
+</section>
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Traditional Media</h2>
+<p class="topic-intro">Everything on this page in one picture: the four sectors, what each one makes, how they're evolving, and what the examiner wants to see.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic01" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic01" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 1.1</span><strong>Traditional Media</strong><small>Film · TV · Radio · Print</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Film</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Feature films</li><li>Documentaries</li><li>Trailers</li><li>Posters</li><li>Press kits</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>Streaming premieres</li><li>Digital cameras</li><li>More VFX &amp; CGI</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Television</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Programmes</li><li>Adverts</li><li>Idents</li><li>Trailers</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>Catch-up &amp; on-demand</li><li>Smart TVs</li><li>Streaming</li><li>Second screen</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Radio</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Live shows</li><li>News bulletins</li><li>Adverts</li><li>Jingles</li><li>Sponsorship</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>DAB</li><li>Online streams</li><li>Smart speakers</li><li>Podcasts</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Print Publishing</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Newspapers</li><li>Magazines</li><li>Books</li><li>Comics</li><li>Posters &amp; leaflets</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>Digital editions</li><li>eBooks</li><li>Apps &amp; paywalls</li><li>Digital first</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>How It's Changing</h3>
+<p class="qb-mm-k">Big idea</p>
+<ul class="qb-mm-leaves"><li>Convergence: media merging</li></ul>
+<p class="qb-mm-k">Four shifts</p>
+<ul class="qb-mm-leaves"><li>Scheduled → on-demand</li><li>One-way → two-way</li><li>Print → digital</li><li>New competition</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>Strengths &amp; Limitations</h3>
+<p class="qb-mm-k">Strengths</p>
+<ul class="qb-mm-leaves"><li>Mass reach</li><li>Perceived trust</li></ul>
+<p class="qb-mm-k">Limitations</p>
+<ul class="qb-mm-leaves"><li>Low interactivity</li><li>High cost</li></ul>
+<p class="qb-mm-k">So</p>
+<ul class="qb-mm-leaves"><li>Mixed with new media</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Key Terms</h3>
+<ul class="qb-mm-leaves"><li>Media sector</li><li>Mass media</li><li>One-way communication</li><li>Broadcast</li><li>Convergence</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Name sector + product</li><li>Give a real evolving example</li><li>One product, many sectors</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>'It's dead'</li><li>Mixing up sectors &amp; products</li><li>'It's old'</li></ul>
+</li>
+</ul>
 </div>
 </section>
 <!-- Flashcards -->
