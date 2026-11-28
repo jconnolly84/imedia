@@ -1,0 +1,29 @@
+CENTRE: Distribution Platforms & Media
+SUB: How products reach audiences
+INTRO: Everything on this page in one picture: online platforms, physical platforms, physical media, and how to choose.
+# Online Platforms
+- Apps; Multimedia; Web
++: Instant; Global; Easy to update
+−: Needs internet
+# Physical Platforms
+Computer: Desktop & laptop
+Interactive TV: Choose & respond by remote
+Kiosks: Fixed touch screens
+Mobile: Small screens; Touch input
+# CD / DVD
++: No internet; Tangible
+−: Manufacturing cost; Needs a drive
+# Memory Stick
++: Portable; Reusable
+−: Easily lost; Virus risk
+# Paper Based
++: No device needed
+−: Printing costs; Can't be updated
+# Choosing a Platform
+- Audience habits; Devices & access; Interactivity; Budget; Global reach; Offline use
+# Formats & Cross-platform
+Formats: MP4 video; MP3 / AAC audio; JPEG / PNG images
+Cross-platform: Website hub; Social drives traffic; QR codes on print
+# Exam Tips
+Do: Justify for audience & product; Pros & cons; Spec platform names
+Avoid: Platform vs file format; Forgetting cost & access; Ignoring physical media
