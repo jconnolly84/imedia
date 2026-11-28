@@ -1,0 +1,30 @@
+# iMedia Quick Bite – Topic 31: File Compression
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is file compression. Making files smaller.
+HIM: Compression means reducing a file's size, by encoding the data more efficiently.
+HER: The specification wants three things. What lossy compression means. What lossless compression means. And why each one is used.
+HIM: First, why compress at all? Smaller files take up less storage space, on devices and servers.
+HER: They upload and download faster. And they stream smoothly, even on slower connections.
+HIM: Compressed folders also make big projects easier to back up and move around.
+HER: Right. Lossy compression. It permanently removes some data, usually the detail that's least noticeable to our eyes and ears.
+HIM: That means much smaller files. But you can't get the removed data back.
+HER: Lossy examples: J P G images, M P 3 and A A C audio, and M P 4 video.
+HIM: It's used for the web, for streaming, and for sharing. Anywhere small files and fast delivery matter more than perfect quality.
+HER: Like photos, music and video, where a small loss of quality is acceptable.
+HIM: Now lossless compression. No data is lost. The original can be rebuilt perfectly.
+HER: The files are smaller than uncompressed files, but usually larger than lossy ones.
+HIM: Lossless examples: P N G images, F L A C audio, and Zip files.
+HER: It's used for editing, for archiving, and for things like text and logos that need to stay perfectly sharp.
+HIM: Or master copies that you'll keep working on. You don't want to lose quality every time you save.
+HER: So the simple rule is: use lossless when you need perfect quality or you're still editing. Use lossy for distribution, where small files and speed matter.
+HIM: Now the trade-off. Higher quality settings mean bigger files, better picture and sound, but slower downloads.
+HER: Lower quality means smaller files, faster delivery, but it may look or sound worse.
+HIM: And too much lossy compression causes artefacts. That's visible or audible flaws.
+HER: In images, blocky areas, banding and lost detail. In audio, metallic or swishy sounds. In video, pixelation, especially in fast-moving scenes.
+HIM: So you match the compression settings to the platform, the connection speed and the audience.
+HER: Exam tips. Define lossy and lossless precisely. Explain why each is used in the scenario. And give example formats.
+HIM: Common mistakes. Don't say lossless files are uncompressed. They are compressed, they just don't lose any data.
+HER: Don't say lossy always looks bad. It depends on the settings. This podcast is lossy, and it sounds great.
+HIM: Obviously. And don't forget the trade-off: size versus quality.
+HER: That's your iMedia Quick Bite on file compression. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

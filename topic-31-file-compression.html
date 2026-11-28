@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -379,21 +381,46 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/31 - File Compression.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            Use the NotebookLM for this topic to revise key terms like lossy, lossless, bitrate, resolution
-            and artefacts, then test yourself using its tools.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/6bd0ed42-07cd-4190-af75-4da23010a307" rel="noopener" target="_blank">
-            📘 Open NotebookLM for File Compression
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="31" data-topic="File Compression">
+<audio controls preload="metadata" src="audio/quickbite/31-file-compression.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is file compression. Making files smaller.</li>
+<li><b>George:</b> Compression means reducing a file's size, by encoding the data more efficiently.</li>
+<li><b>Emma:</b> The specification wants three things. What lossy compression means. What lossless compression means. And why each one is used.</li>
+<li><b>George:</b> First, why compress at all? Smaller files take up less storage space, on devices and servers.</li>
+<li><b>Emma:</b> They upload and download faster. And they stream smoothly, even on slower connections.</li>
+<li><b>George:</b> Compressed folders also make big projects easier to back up and move around.</li>
+<li><b>Emma:</b> Right. Lossy compression. It permanently removes some data, usually the detail that's least noticeable to our eyes and ears.</li>
+<li><b>George:</b> That means much smaller files. But you can't get the removed data back.</li>
+<li><b>Emma:</b> Lossy examples: J P G images, M P 3 and A A C audio, and M P 4 video.</li>
+<li><b>George:</b> It's used for the web, for streaming, and for sharing. Anywhere small files and fast delivery matter more than perfect quality.</li>
+<li><b>Emma:</b> Like photos, music and video, where a small loss of quality is acceptable.</li>
+<li><b>George:</b> Now lossless compression. No data is lost. The original can be rebuilt perfectly.</li>
+<li><b>Emma:</b> The files are smaller than uncompressed files, but usually larger than lossy ones.</li>
+<li><b>George:</b> Lossless examples: P N G images, F L A C audio, and Zip files.</li>
+<li><b>Emma:</b> It's used for editing, for archiving, and for things like text and logos that need to stay perfectly sharp.</li>
+<li><b>George:</b> Or master copies that you'll keep working on. You don't want to lose quality every time you save.</li>
+<li><b>Emma:</b> So the simple rule is: use lossless when you need perfect quality or you're still editing. Use lossy for distribution, where small files and speed matter.</li>
+<li><b>George:</b> Now the trade-off. Higher quality settings mean bigger files, better picture and sound, but slower downloads.</li>
+<li><b>Emma:</b> Lower quality means smaller files, faster delivery, but it may look or sound worse.</li>
+<li><b>George:</b> And too much lossy compression causes artefacts. That's visible or audible flaws.</li>
+<li><b>Emma:</b> In images, blocky areas, banding and lost detail. In audio, metallic or swishy sounds. In video, pixelation, especially in fast-moving scenes.</li>
+<li><b>George:</b> So you match the compression settings to the platform, the connection speed and the audience.</li>
+<li><b>Emma:</b> Exam tips. Define lossy and lossless precisely. Explain why each is used in the scenario. And give example formats.</li>
+<li><b>George:</b> Common mistakes. Don't say lossless files are uncompressed. They are compressed, they just don't lose any data.</li>
+<li><b>Emma:</b> Don't say lossy always looks bad. It depends on the settings. This podcast is lossy, and it sounds great.</li>
+<li><b>George:</b> Obviously. And don't forget the trade-off: size versus quality.</li>
+<li><b>Emma:</b> That's your iMedia Quick Bite on file compression. Try the flashcards and exam questions on the page.</li>
+<li><b>George:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
   <h3>Topic Slides</h3>
   <p>
@@ -406,6 +433,71 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – File Compression</h2>
+<p class="topic-intro">Everything on this page in one picture: why we compress, lossy and lossless compression, and the size-versus-quality trade-off.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic31" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic31" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 4.2.4</span><strong>File Compression</strong><small>Lossy vs lossless</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Why Compress</h3>
+<ul class="qb-mm-leaves"><li>Less storage</li><li>Faster upload &amp; download</li><li>Smooth streaming</li><li>Easier backups</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Lossy</h3>
+<ul class="qb-mm-leaves"><li>Permanently removes data</li><li>Much smaller files</li><li>Can't get data back</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Lossy: Examples &amp; Uses</h3>
+<p class="qb-mm-k">Formats</p>
+<ul class="qb-mm-leaves"><li>JPG</li><li>MP3</li><li>AAC</li><li>MP4</li></ul>
+<p class="qb-mm-k">Used for</p>
+<ul class="qb-mm-leaves"><li>Web</li><li>Streaming</li><li>Sharing</li><li>Photos, music, video</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Lossless</h3>
+<ul class="qb-mm-leaves"><li>No data lost</li><li>Original rebuilt perfectly</li><li>Smaller than uncompressed</li><li>Larger than lossy</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Lossless: Examples &amp; Uses</h3>
+<p class="qb-mm-k">Formats</p>
+<ul class="qb-mm-leaves"><li>PNG</li><li>FLAC</li><li>ZIP</li></ul>
+<p class="qb-mm-k">Used for</p>
+<ul class="qb-mm-leaves"><li>Editing</li><li>Archiving</li><li>Text &amp; logos</li><li>Master copies</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>The Trade-off</h3>
+<p class="qb-mm-k">Higher quality</p>
+<ul class="qb-mm-leaves"><li>Bigger files</li><li>Slower</li></ul>
+<p class="qb-mm-k">Lower quality</p>
+<ul class="qb-mm-leaves"><li>Smaller files</li><li>Faster</li></ul>
+<p class="qb-mm-k">Match to</p>
+<ul class="qb-mm-leaves"><li>Platform</li><li>Connection</li><li>Audience</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Artefacts</h3>
+<p class="qb-mm-k">Images</p>
+<ul class="qb-mm-leaves"><li>Blocky</li><li>Banding</li></ul>
+<p class="qb-mm-k">Audio</p>
+<ul class="qb-mm-leaves"><li>Metallic, swishy</li></ul>
+<p class="qb-mm-k">Video</p>
+<ul class="qb-mm-leaves"><li>Pixelation</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Precise definitions</li><li>Why it suits the scenario</li><li>Example formats</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Lossless = uncompressed</li><li>Lossy always bad</li><li>Forgetting the trade-off</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – File Compression</h2>

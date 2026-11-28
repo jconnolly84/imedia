@@ -1,0 +1,26 @@
+CENTRE: File Compression
+SUB: Lossy vs lossless
+INTRO: Everything on this page in one picture: why we compress, lossy and lossless compression, and the size-versus-quality trade-off.
+# Why Compress
+- Less storage; Faster upload & download; Smooth streaming; Easier backups
+# Lossy
+- Permanently removes data; Much smaller files; Can't get data back
+# Lossy: Examples & Uses
+Formats: JPG; MP3; AAC; MP4
+Used for: Web; Streaming; Sharing; Photos, music, video
+# Lossless
+- No data lost; Original rebuilt perfectly; Smaller than uncompressed; Larger than lossy
+# Lossless: Examples & Uses
+Formats: PNG; FLAC; ZIP
+Used for: Editing; Archiving; Text & logos; Master copies
+# The Trade-off
+Higher quality: Bigger files; Slower
+Lower quality: Smaller files; Faster
+Match to: Platform; Connection; Audience
+# Artefacts
+Images: Blocky; Banding
+Audio: Metallic, swishy
+Video: Pixelation
+# Exam Tips
+Do: Precise definitions; Why it suits the scenario; Example formats
+Avoid: Lossless = uncompressed; Lossy always bad; Forgetting the trade-off
