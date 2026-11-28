@@ -1,0 +1,24 @@
+CENTRE: Image Files
+SUB: Pixels, paths and formats
+INTRO: Everything on this page in one picture: resolution, raster versus vector, the main formats and which one to choose.
+# Resolution
+- Pixel dimensions, e.g. 1920×1080; More pixels = more detail; Bigger file
+# DPI / PPI & Colour Depth
+DPI / PPI: Pixel density; ~300 dpi for print
+Colour depth: More colours; Smoother gradients; Bigger file
+# Raster (Bitmap)
+- Grid of pixels; Best for photos; Pixelates when enlarged; JPG, PNG, GIF, TIFF, BMP
+# Vector
+- Paths & shapes; Scales without loss; Logos, icons, diagrams; SVG, AI, EPS
+# JPG & PNG
+JPG: Lossy; Small; Photos; No transparency
+PNG: Lossless; Transparency; Logos & UI; Larger files
+# GIF, SVG, TIFF
+GIF: 256 colours; Simple animation
+SVG: Vector; Web logos & icons
+TIFF / RAW: Pro photography & print; Huge files
+# Quick Picks
+- Web photo → JPG; Transparency → PNG; Logo → SVG; Print → TIFF
+# Exam Tips
+Do: Resolution ↔ size & quality; Justify the format; Raster vs vector
+Avoid: Vector = pixels; Forgetting DPI for print; JPG for transparent logos

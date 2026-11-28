@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -415,21 +417,42 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/32 - Image Files.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            Use the NotebookLM for this topic to revise raster vs vector, file types, resolution, colour depth
-            and transparency, then test yourself with quick questions.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/cb287d6f-fc73-4e3e-939a-2e48a112979d" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Image Files
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="32" data-topic="Image Files">
+<audio controls preload="metadata" src="audio/quickbite/32-image-files.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is image files. How images are stored, and which format to pick.</li>
+<li><b>George:</b> The specification wants you to know about resolution, raster versus vector, compressed versus uncompressed formats, and which format suits which use.</li>
+<li><b>Emma:</b> Let's start with resolution. Pixel dimensions, like nineteen twenty by ten eighty, set how much detail an image holds.</li>
+<li><b>George:</b> A pixel is the smallest element of a raster image. More pixels means more detail, but a bigger file.</li>
+<li><b>Emma:</b> Then D P I or P P I. Dots or pixels per inch. That's how densely the pixels are printed or displayed.</li>
+<li><b>George:</b> For print, you need around three hundred D P I. Web images can be much lower.</li>
+<li><b>Emma:</b> Colour depth matters too. More bits per pixel means more colours and smoother gradients, but again, bigger files.</li>
+<li><b>George:</b> Now, raster versus vector. A raster, or bitmap, image is made of a grid of pixels.</li>
+<li><b>Emma:</b> It's best for photos and detailed artwork. But if you enlarge it too much, it goes pixelated.</li>
+<li><b>George:</b> Raster formats include J P G, P N G, GIF, TIFF and B M P.</li>
+<li><b>Emma:</b> A vector image is made of paths and shapes defined by maths.</li>
+<li><b>George:</b> So it scales to any size without losing quality. Perfect for logos, icons and diagrams.</li>
+<li><b>Emma:</b> Vector formats include S V G, A I and E P S. S V G is the one to know.</li>
+<li><b>George:</b> Let's run through the formats. J P G uses lossy compression. Small files, great for photos on websites. But no transparency, and it's not good for sharp text or logos.</li>
+<li><b>Emma:</b> P N G is lossless and supports transparency. Good for logos, interface elements and graphics with text. But the files are often bigger than J P G.</li>
+<li><b>George:</b> GIF is limited to two hundred and fifty-six colours, but supports simple animation and transparency. So it's for animated icons and memes, not quality photos.</li>
+<li><b>Emma:</b> S V G is vector, so it's great for logos and icons on websites. Not for photos.</li>
+<li><b>George:</b> And TIFF and RAW are very high quality formats for professional photography and print. Huge files, so not for the web.</li>
+<li><b>Emma:</b> So the quick picks. Web photo, J P G. Need transparency, P N G. Logo, S V G. Print, TIFF.</li>
+<li><b>George:</b> Exam tips. Link resolution to file size and quality. Justify a format for a specific use. And use raster and vector correctly.</li>
+<li><b>Emma:</b> Common mistakes. Don't say vector images are made of pixels. They're made of paths.</li>
+<li><b>George:</b> Don't forget D P I matters for print. And don't use J P G for a logo that needs a transparent background.</li>
+<li><b>Emma:</b> That's your iMedia Quick Bite on image files. Try the flashcards and exam questions on the page.</li>
+<li><b>George:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
   <h3>Topic Slides</h3>
   <p>
@@ -442,6 +465,66 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Image Files</h2>
+<p class="topic-intro">Everything on this page in one picture: resolution, raster versus vector, the main formats and which one to choose.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic32" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic32" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 4.2.1</span><strong>Image Files</strong><small>Pixels, paths and formats</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Resolution</h3>
+<ul class="qb-mm-leaves"><li>Pixel dimensions, e.g. 1920×1080</li><li>More pixels = more detail</li><li>Bigger file</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>DPI / PPI &amp; Colour Depth</h3>
+<p class="qb-mm-k">DPI / PPI</p>
+<ul class="qb-mm-leaves"><li>Pixel density</li><li>~300 dpi for print</li></ul>
+<p class="qb-mm-k">Colour depth</p>
+<ul class="qb-mm-leaves"><li>More colours</li><li>Smoother gradients</li><li>Bigger file</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Raster (Bitmap)</h3>
+<ul class="qb-mm-leaves"><li>Grid of pixels</li><li>Best for photos</li><li>Pixelates when enlarged</li><li>JPG, PNG, GIF, TIFF, BMP</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Vector</h3>
+<ul class="qb-mm-leaves"><li>Paths &amp; shapes</li><li>Scales without loss</li><li>Logos, icons, diagrams</li><li>SVG, AI, EPS</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>JPG &amp; PNG</h3>
+<p class="qb-mm-k">JPG</p>
+<ul class="qb-mm-leaves"><li>Lossy</li><li>Small</li><li>Photos</li><li>No transparency</li></ul>
+<p class="qb-mm-k">PNG</p>
+<ul class="qb-mm-leaves"><li>Lossless</li><li>Transparency</li><li>Logos &amp; UI</li><li>Larger files</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>GIF, SVG, TIFF</h3>
+<p class="qb-mm-k">GIF</p>
+<ul class="qb-mm-leaves"><li>256 colours</li><li>Simple animation</li></ul>
+<p class="qb-mm-k">SVG</p>
+<ul class="qb-mm-leaves"><li>Vector</li><li>Web logos &amp; icons</li></ul>
+<p class="qb-mm-k">TIFF / RAW</p>
+<ul class="qb-mm-leaves"><li>Pro photography &amp; print</li><li>Huge files</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Quick Picks</h3>
+<ul class="qb-mm-leaves"><li>Web photo → JPG</li><li>Transparency → PNG</li><li>Logo → SVG</li><li>Print → TIFF</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Resolution ↔ size &amp; quality</li><li>Justify the format</li><li>Raster vs vector</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Vector = pixels</li><li>Forgetting DPI for print</li><li>JPG for transparent logos</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – Image Files</h2>

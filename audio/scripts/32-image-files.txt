@@ -1,0 +1,26 @@
+# iMedia Quick Bite – Topic 32: Image Files
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is image files. How images are stored, and which format to pick.
+HIM: The specification wants you to know about resolution, raster versus vector, compressed versus uncompressed formats, and which format suits which use.
+HER: Let's start with resolution. Pixel dimensions, like nineteen twenty by ten eighty, set how much detail an image holds.
+HIM: A pixel is the smallest element of a raster image. More pixels means more detail, but a bigger file.
+HER: Then D P I or P P I. Dots or pixels per inch. That's how densely the pixels are printed or displayed.
+HIM: For print, you need around three hundred D P I. Web images can be much lower.
+HER: Colour depth matters too. More bits per pixel means more colours and smoother gradients, but again, bigger files.
+HIM: Now, raster versus vector. A raster, or bitmap, image is made of a grid of pixels.
+HER: It's best for photos and detailed artwork. But if you enlarge it too much, it goes pixelated.
+HIM: Raster formats include J P G, P N G, GIF, TIFF and B M P.
+HER: A vector image is made of paths and shapes defined by maths.
+HIM: So it scales to any size without losing quality. Perfect for logos, icons and diagrams.
+HER: Vector formats include S V G, A I and E P S. S V G is the one to know.
+HIM: Let's run through the formats. J P G uses lossy compression. Small files, great for photos on websites. But no transparency, and it's not good for sharp text or logos.
+HER: P N G is lossless and supports transparency. Good for logos, interface elements and graphics with text. But the files are often bigger than J P G.
+HIM: GIF is limited to two hundred and fifty-six colours, but supports simple animation and transparency. So it's for animated icons and memes, not quality photos.
+HER: S V G is vector, so it's great for logos and icons on websites. Not for photos.
+HIM: And TIFF and RAW are very high quality formats for professional photography and print. Huge files, so not for the web.
+HER: So the quick picks. Web photo, J P G. Need transparency, P N G. Logo, S V G. Print, TIFF.
+HIM: Exam tips. Link resolution to file size and quality. Justify a format for a specific use. And use raster and vector correctly.
+HER: Common mistakes. Don't say vector images are made of pixels. They're made of paths.
+HIM: Don't forget D P I matters for print. And don't use J P G for a logo that needs a transparent background.
+HER: That's your iMedia Quick Bite on image files. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!
