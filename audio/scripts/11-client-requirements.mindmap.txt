@@ -1,0 +1,20 @@
+CENTRE: Client Requirements
+SUB: What the client wants, and why
+INTRO: Everything on this page in one picture: the nine requirements, how they constrain the work, and how to use them in answers.
+# What
+- Type of product; Content; Genre
+# Why & Who
+- Purpose; Target audience
+# How
+- Style (look & feel); Theme; Client ethos
+# When
+- Timescales; Deadlines; Milestones
+# Constraints
+- Tight deadline; Small budget; Required content; Ethos; Legal & technical limits
+# Reading a Brief
+- Spot keywords; Pick out each requirement; Clarify unclear points; Success criteria; Negotiate changes
+# Key Terms
+- Client brief; Client ethos; Constraint; Theme
+# Exam Tips
+Do: Quote the brief; Explain the constraint; Requirement → idea → justify
+Avoid: Inventing requirements; Ignoring ethos; Forgetting timescales
