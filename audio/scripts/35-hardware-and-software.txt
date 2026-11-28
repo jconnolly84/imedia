@@ -1,0 +1,30 @@
+# iMedia Quick Bite – Topic 35: Hardware & Software
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is hardware and software. Specifically, what's used to create planning documents.
+HIM: Hardware means physical devices. Like a computer, a graphics tablet or a scanner.
+HER: And software means the programs used to create and edit documents.
+HIM: The specification wants you to know the hardware and software for mind maps and mood boards, and for asset logs, flow charts, scripts, storyboards, visualisation diagrams and wireframes.
+HER: Plus when digital or hand-drawn methods are more suitable.
+HIM: Let's start with hand-drawn, or physical. Paper, pens, pencils, a ruler, and a pinboard for a physical mood board. Or a whiteboard for a team.
+HER: The advantages: it's quick and flexible, there's no software to learn, and it's great for group brainstorming.
+HIM: Then digital hardware. Computers, keyboards, mice, monitors, touch screens, and graphics tablets with a stylus for drawing.
+HER: And the software. This is where you match the type of software to the document.
+HIM: Word processors for scripts and treatments.
+HER: Spreadsheets for work plans, budgets and asset logs.
+HIM: Presentation software for pitching ideas and making mood boards.
+HER: D T P, which is desktop publishing software, for page layouts like posters and visualisation diagrams.
+HIM: Image editors. Raster, or bitmap, editors for photos. And vector software for logos and icons.
+HER: And dedicated apps for mind maps, storyboards, flow charts and scripts.
+HIM: The advantages of digital: it's easy to edit and share, and it looks neat and professional.
+HER: Now, a clever one. You can combine both. Draw something by hand, then digitise it.
+HIM: To digitise means to convert a physical document into a digital file. You can use a scanner, which gives flat, even lighting.
+HER: Or a digital camera, which is better for large or three-dimensional mood boards that won't fit on a scanner.
+HIM: That way it can be stored, shared and edited.
+HER: When you choose hardware and software in a wider project, think about performance too. The processor, the RAM and the graphics card affect how fast you can edit and export.
+HIM: Plus compatibility, so the software runs on your system and the files work for the client. And backups, to external drives or the cloud.
+HER: Exam tips. Match the hardware and software to the specific document. Explain why digital or hand drawn suits the situation.
+HIM: And name the type of software, not just a brand. Say vector graphics software, not just a product name.
+HER: Common mistakes. Don't give only brand names. Don't confuse scanners, which are input, with printers, which are output.
+HIM: And don't forget hand-drawn methods are completely valid.
+HER: That's your iMedia Quick Bite on hardware and software. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

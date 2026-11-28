@@ -1,0 +1,28 @@
+CENTRE: Hardware & Software
+SUB: Tools for planning documents
+INTRO: Everything on this page in one picture: hand-drawn and digital tools, which software suits which document, and how to digitise.
+# Hand Drawn
+Tools: Paper & pens; Ruler; Pinboard; Whiteboard
+Why: Quick & flexible; No software; Group brainstorming
+# Digital Hardware
+- Computer; Keyboard & mouse; Monitor; Touch screen; Graphics tablet & stylus
+# Software by Document
+Word processor: Scripts; Treatments
+Spreadsheet: Work plans; Asset logs
+Presentation: Pitches; Mood boards
+DTP: Visualisation diagrams; Posters
+# More Software
+Raster editor: Photos
+Vector software: Logos & icons
+Dedicated apps: Mind maps; Storyboards; Flow charts
+# Why Digital
+- Easy to edit; Easy to share; Neat & professional
+# Digitising
+Scanner: Flat, even lighting
+Camera: Large or 3D boards
+Then: Store; Share; Edit
+# Wider Choices
+- CPU, RAM, GPU; Compatibility; Backups
+# Exam Tips
+Do: Match tool to document; Digital vs hand drawn; Name the software type
+Avoid: Brand names only; Scanner vs printer; Dismissing hand drawn
