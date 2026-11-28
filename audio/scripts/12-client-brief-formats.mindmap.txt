@@ -1,0 +1,26 @@
+CENTRE: Client Brief Formats
+SUB: Six ways a client says what they want
+INTRO: Everything on this page in one picture: the six brief formats, their pros and cons, and how to spot explicit and implicit requirements.
+# Commission
+- Client formally hires & pays; For a specific product
+# Formal & Written
+Pros: Clear & detailed; Record to check against; Lower risk
+Cons: Slower to produce; Less flexible
+# Informal
+Pros: Fast; Chat, call or quick email
+Cons: Details may be missing
+# Meeting / Discussion
+Pros: Questions answered straight away
+Cons: Must record notes
+# Negotiated
+Pros: Flexible; Compromise on content, budget, time
+Cons: Agreement takes time
+# Reading Any Brief
+Explicit: Clearly stated
+Implicit: Implied by context
+Hunt for: Purpose; Audience; Content; Style; Timescales; Constraints
+# Key Terms
+- Commission; Negotiated brief; Formal brief
+# Exam Tips
+Do: Match format to situation; Advantage + disadvantage; Formats can combine
+Avoid: Scripts as a format; Informal = unimportant; Unrecorded agreements
