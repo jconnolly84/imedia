@@ -1,0 +1,23 @@
+CENTRE: Animation, SFX & VFX
+SUB: Creates · On set · Digital
+INTRO: Everything on this page in one picture: what animation, special effects and visual effects are, and when each is used.
+# Animation
+Types: 2D; 3D / CGI; Stop motion; Motion graphics
+Used in: Films; Adverts; Title sequences; Explainer videos; Games & apps
+# SFX – Special Effects
+Examples: Pyrotechnics; Fake weather; Prosthetics; Models; Animatronics; Stunts
+Why: Captured in camera; Looks real; Actors react to it
+# VFX – Visual Effects
+Examples: CGI; Chroma key; Compositing; Motion capture; Digital set extensions
+Why: Impossible scenes; Too dangerous; Too expensive to film
+# Remember the Difference
+- Animation creates everything; VFX enhances filmed footage; SFX happens physically on set
+# Combining Techniques
+- Live action + VFX + SFX; Plus music & titles; Suit genre, audience & budget
+# Costs & Constraints
+- Time; Specialist skills; Powerful computers; Health & safety for SFX
+# Key Terms
+- Animation; SFX; VFX; CGI; Chroma key; Compositing
+# Exam Tips
+Do: Label SFX or VFX; Explain why it suits the product; Cost, time, skills, safety
+Avoid: SFX = sound effects; Animation = VFX; Forgetting safety
