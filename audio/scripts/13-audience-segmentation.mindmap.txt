@@ -1,0 +1,27 @@
+CENTRE: Audience Segmentation
+SUB: Eight ways to group an audience
+INTRO: Everything on this page in one picture: the eight categories, why producers segment, and how the audience shapes the design.
+# Who
+Age: 5–11; 16–24; 65+
+Gender: Targeted; Gender-neutral
+# Work & Money
+Occupation: Students; Professionals; Retired
+Income: Budget; Luxury
+Education: Language complexity
+# Where
+Location: Country; Region; Urban or rural
+Affects: Language; Culture; Distribution
+# How They Live
+Interests: Hobbies, e.g. gaming
+Lifestyle: Eco-conscious; Busy commuter
+# Why Segment
+- Avoid wasting budget; Choose content & style; Choose the platform; Better engagement
+# Shaping the Design
+Teen gamers: Bright colours; Informal language; Fast editing; Mobile & social
+Professionals: Formal tone; Clear information
+Mass vs niche: Broad mainstream; Small specialist group
+# Key Terms
+- Segmentation; Demographics; Target audience; Lifestyle
+# Exam Tips
+Do: Use the 8 categories by name; Example group for each; "This targets … because"
+Avoid: Stereotypes; Audience not linked to product; Stopping at age

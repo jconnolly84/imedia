@@ -1,0 +1,24 @@
+CENTRE: Audience Research
+SUB: Primary · Secondary · Qual · Quant
+INTRO: Everything on this page in one picture: why we research, the two big pairs, and how to evaluate a method.
+# Why Research
+- Understand needs & opinions; Decide content & style; Choose platforms; Plan marketing
+# Primary
+Methods: Focus groups; Interviews; Online surveys; Questionnaires
++: Specific; Up to date
+−: Time; Cost
+# Secondary
+Sources: Books & journals; Internet sites; Magazines & newspapers; Television
++: Quick; Cheap
+−: Out of date; Biased; Not your audience
+# Quantitative
+- Numbers & statistics; Easy to chart; Doesn't explain why
+# Qualitative
+- Opinions & reasons; Rich detail; Harder to analyse
+# Teen Podcast Example
+- Industry articles (secondary); Online survey (primary, quant); Focus group (primary, qual)
+# Evaluating
+- Reliability; Validity; Bias; Sample size; Time & cost
+# Exam Tips
+Do: Method + data type; Advantage + disadvantage; Link to time, cost, audience
+Avoid: Mixing up primary & secondary; Surveys = only quant; Trusting every source
