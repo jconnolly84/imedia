@@ -1,0 +1,22 @@
+CENTRE: New Media
+SUB: Digital · Interactive · On demand
+INTRO: Everything on this page in one picture: the new media sectors, what they make, why producers use them, and the risks.
+# Internet & Digital Publishing
+Makes: Websites; Social media; Streaming; Online adverts; eBooks; News apps; Blogs
+Evolving: Mobile-first; Subscriptions & paywalls; AI-personalised feeds
+# Games & Interactive Media
+Makes: Console, PC & mobile games; VR games; Apps; Kiosks; E-learning; AR/VR experiences
+Evolving: Cloud gaming; Live-service games; AR filters; VR headsets
+# What Makes It "New"
+- Digital delivery; Interactivity; On demand; Personalisation; Convergence
+# Why Producers Use It
+- Two-way communication; Global reach, lower cost; Data & analytics; Targeted adverts
+# Challenges
+- Huge competition; Needs devices & internet; Misinformation; Online abuse
+# In Campaigns
+- Websites & microsites; Social posts & shorts; Pre-roll & sponsored video; Branded apps & advergames; Cross-platform message
+# Key Terms
+- New media; Interactive media; Digital publishing; On demand; Convergence
+# Exam Tips
+Do: Name sector + product; Link interactivity to audience; Compare with traditional media
+Avoid: Listing platforms only; Internet (sector) vs website (product); Ignoring disadvantages

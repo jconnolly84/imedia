@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -310,7 +312,7 @@
 </article>
 </div>
 </section>
-<!-- Video + Podcast + NotebookLM -->
+<!-- Video + Podcast + Slides -->
 <section class="topic-section revision-media">
 <div class="media-column">
 <h2>Video Overview</h2>
@@ -329,21 +331,45 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/02 - New Media.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            For flash cards and mind maps, use our NotebookLM for this topic. It includes
-            quick-fire revision prompts and visual links between key ideas.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/49678743-9814-4cb8-a9d5-5fd7d39d976a" rel="noopener" target="_blank">
-            📘 Open NotebookLM for New Media
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="02" data-topic="New Media">
+<audio controls preload="metadata" src="audio/quickbite/02-new-media.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Last time it was traditional media. Today's bite is new media. George, what makes media new?</li>
+<li><b>George:</b> New media is digital media delivered over networks, usually the internet. And it's normally interactive and on demand.</li>
+<li><b>Emma:</b> So the audience chooses when and how they watch, listen or play. And they can react, by liking, sharing and commenting, or even make their own content.</li>
+<li><b>George:</b> The specification groups new media into sectors: the internet, digital publishing, computer games and interactive media.</li>
+<li><b>Emma:</b> Let's take the internet first. It produces websites, social media, streaming services and online advertising.</li>
+<li><b>George:</b> And digital publishing makes e-books, digital magazines, news apps and blogs. The big advantage is that content can be updated instantly.</li>
+<li><b>Emma:</b> How are those sectors evolving?</li>
+<li><b>George:</b> Mobile-first design, subscriptions and paywalls, and feeds personalised by A I, so everyone sees something slightly different.</li>
+<li><b>Emma:</b> Then computer games. Console, PC, mobile and V R games. And interactive media covers apps, information kiosks, e-learning, interactive websites and A R and V R experiences.</li>
+<li><b>George:</b> The key idea there is that the user controls what happens next.</li>
+<li><b>Emma:</b> And they're evolving too: cloud gaming, live-service games that keep getting updates, A R filters and V R headsets.</li>
+<li><b>George:</b> So why do producers love new media? First, two-way communication. The audience can talk back.</li>
+<li><b>Emma:</b> Second, global reach at a lower cost than something like a national TV campaign.</li>
+<li><b>George:</b> And third, data and analytics. Producers can see exactly who clicked, watched or shared, and target their adverts at very specific audiences.</li>
+<li><b>Emma:</b> But there are challenges. There's huge competition for attention, so it's easy to get lost.</li>
+<li><b>George:</b> People need a device and an internet connection, so not everyone can access it.</li>
+<li><b>Emma:</b> And there are risks like misinformation and online abuse.</li>
+<li><b>George:</b> There's another key term here: convergence. That's when different media and devices merge. Your phone is now a TV, a games console, a newspaper and a radio.</li>
+<li><b>Emma:</b> Which is why modern campaigns go cross-platform. A website as the hub, social media posts and shorts, pre-roll adverts on video platforms, maybe a branded app or game.</li>
+<li><b>George:</b> With one consistent message across web, social and offline media.</li>
+<li><b>Emma:</b> Right, exam tips. Name the new media sector and a specific product. So not just the internet, but a news app, or a streaming service.</li>
+<li><b>George:</b> Explain why interactivity or on-demand access suits that audience. And if the question asks, compare it with traditional media, especially reach and interactivity.</li>
+<li><b>Emma:</b> And the common mistakes. Don't just list platforms without saying what they do for the audience.</li>
+<li><b>George:</b> Don't confuse the internet, which is a sector, with a website, which is a product.</li>
+<li><b>Emma:</b> And don't ignore the disadvantages, like access and competition. Examiners want balance.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on new media. Try the flashcards and exam questions on the page.</li>
+<li><b>Emma:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
 <h3>Topic Slides</h3>
 <p>
@@ -356,6 +382,61 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – New Media</h2>
+<p class="topic-intro">Everything on this page in one picture: the new media sectors, what they make, why producers use them, and the risks.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic02" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic02" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 1.1</span><strong>New Media</strong><small>Digital · Interactive · On demand</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Internet &amp; Digital Publishing</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Websites</li><li>Social media</li><li>Streaming</li><li>Online adverts</li><li>eBooks</li><li>News apps</li><li>Blogs</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>Mobile-first</li><li>Subscriptions &amp; paywalls</li><li>AI-personalised feeds</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Games &amp; Interactive Media</h3>
+<p class="qb-mm-k">Makes</p>
+<ul class="qb-mm-leaves"><li>Console, PC &amp; mobile games</li><li>VR games</li><li>Apps</li><li>Kiosks</li><li>E-learning</li><li>AR/VR experiences</li></ul>
+<p class="qb-mm-k">Evolving</p>
+<ul class="qb-mm-leaves"><li>Cloud gaming</li><li>Live-service games</li><li>AR filters</li><li>VR headsets</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>What Makes It "New"</h3>
+<ul class="qb-mm-leaves"><li>Digital delivery</li><li>Interactivity</li><li>On demand</li><li>Personalisation</li><li>Convergence</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Why Producers Use It</h3>
+<ul class="qb-mm-leaves"><li>Two-way communication</li><li>Global reach, lower cost</li><li>Data &amp; analytics</li><li>Targeted adverts</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Challenges</h3>
+<ul class="qb-mm-leaves"><li>Huge competition</li><li>Needs devices &amp; internet</li><li>Misinformation</li><li>Online abuse</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>In Campaigns</h3>
+<ul class="qb-mm-leaves"><li>Websites &amp; microsites</li><li>Social posts &amp; shorts</li><li>Pre-roll &amp; sponsored video</li><li>Branded apps &amp; advergames</li><li>Cross-platform message</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Key Terms</h3>
+<ul class="qb-mm-leaves"><li>New media</li><li>Interactive media</li><li>Digital publishing</li><li>On demand</li><li>Convergence</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Name sector + product</li><li>Link interactivity to audience</li><li>Compare with traditional media</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Listing platforms only</li><li>Internet (sector) vs website (product)</li><li>Ignoring disadvantages</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – New Media</h2>
