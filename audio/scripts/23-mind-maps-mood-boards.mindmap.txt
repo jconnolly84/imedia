@@ -1,0 +1,24 @@
+CENTRE: Mind Maps & Mood Boards
+SUB: Ideas generation in pre-production
+INTRO: Everything on this page in one picture: the purpose, components, formats and users of mind maps and mood boards.
+# Mind Map: Purpose
+- Generate ideas; Organise ideas; Plan content; Spot gaps
+# Mind Map: Components
+- Central node; Main branches; Sub-branches; Keywords; Colour coding; Links
+# Mood Board: Purpose
+- Show look & feel; Agree visual direction; Keep style consistent
+# Mood Board: Components
+- Reference images; Colour swatches; Textures; Typography samples; Mood keywords
+# Formats
+Mind map: Hand drawn = quick; Digital = easy to edit
+Mood board: Physical = tactile; Digital = easy to share
+# Hardware & Software
+Hardware: Paper & pens; Pinboard; Graphics tablet; Camera / scanner
+Software: Mind-mapping; Image editing; Presentation / DTP
+# Users & Effectiveness
+Users: Designers; Production team; Client
+Effective: Clear; Relevant to brief; Annotated
+Legal: Inspiration only; Final assets licensed
+# Exam Tips
+Do: Purpose, components, users; Digital vs physical; Specific improvements
+Avoid: "Final designs"; Forgetting hardware & software; Skipping annotations

@@ -1,0 +1,26 @@
+# iMedia Quick Bite – Topic 24: Asset Logs, Flow Charts & Scripts
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is three planning documents. Asset logs, flow charts and scripts.
+HIM: For each one, the specification wants the purpose, components and conventions, the hardware and software, the users, when it's appropriate, and how to improve it.
+HER: Let's start with asset logs. An asset log is a record of every asset used in a product. Images, audio clips, video files, text and logos.
+HIM: It's usually a table, with typical columns like an asset I D number, the asset name, the type or format, like J P E G or W A V.
+HER: The file location, the source, so own work, the client or a stock site. The owner and the licence. And the intended use, so where it appears in the product.
+HIM: Why bother? It makes files easy to find during editing. It tracks permissions, so you avoid copyright problems. And it shows what still needs creating.
+HER: Users: producers and editors. And the most common mistake is leaving out the source.
+HIM: Next, flow charts. A flow chart is a diagram of the steps and decisions in a process.
+HER: In media, they plan the navigation and logic of interactive products, like websites, apps and games.
+HIM: And they use standard symbols. A terminator, which is a rounded rectangle, for start or end. A process, which is a rectangle, for an action.
+HER: A decision, which is a diamond, for a yes or no question. Input and output. And arrows to show the direction of flow.
+HIM: Flow charts show how users move between screens, reveal dead ends or confusing navigation, and help the team agree the structure before building anything.
+HER: There's a whole topic on flow charts later, topic thirty-six.
+HIM: Finally, scripts. A script is a document with the dialogue and directions for a production. Used for videos, adverts, animations, radio shows, podcasts and games.
+HER: Including this podcast! The components are scene headings, which say where and when the action happens.
+HIM: Action, describing what happens on screen. Character names, so who's speaking. Dialogue, what they say.
+HER: And sometimes technical directions, like camera shots, sound effects or music cues.
+HIM: Users: actors, directors and the crew. A good script means performers know exactly what to say, directors can plan shots, and edits make sense.
+HER: To improve a script, make the dialogue clear and suitable for the audience, add enough detail for the cast and crew, and match the tone to the purpose.
+HIM: Exam tips. Match the document to the product. State the components using the correct conventions. And suggest improvements for a specific user.
+HER: Common mistakes. Don't confuse a script with a storyboard. A storyboard is drawings of shots. A script is words.
+HIM: Don't leave sources out of an asset log. And don't forget who uses each document.
+HER: That's your iMedia Quick Bite on asset logs, flow charts and scripts. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

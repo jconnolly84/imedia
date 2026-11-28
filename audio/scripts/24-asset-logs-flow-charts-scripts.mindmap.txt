@@ -1,0 +1,26 @@
+CENTRE: Asset Logs, Flow Charts & Scripts
+SUB: Three planning documents
+INTRO: Everything on this page in one picture: what each document is for, its components, and who uses it.
+# Asset Log: Purpose
+- Record every asset; Find files fast; Track permissions; Avoid copyright problems
+# Asset Log: Columns
+- Asset ID; Name; Type / format; Location; Source; Owner & licence; Intended use
+# Flow Chart: Purpose
+- Plan navigation; Show logic & choices; Find dead ends; Agree structure early
+# Flow Chart: Symbols
+Terminator: Start / end
+Process: An action
+Decision: Yes / no
+Also: Input / output; Arrows
+# Script: Purpose
+- Dialogue & directions; Video, radio, podcasts, games; Plan shots; Support continuity
+# Script: Components
+- Scene headings; Action; Character names; Dialogue; Technical directions
+# Users & Improving
+Asset log: Producers; Editors
+Flow chart: Designers; Developers
+Script: Actors; Directors; Crew
+Improve script: Clear dialogue; Enough detail; Tone fits purpose
+# Exam Tips
+Do: Match document to product; Correct conventions; Improve for a user
+Avoid: Script vs storyboard; No sources in asset log; Forgetting users
