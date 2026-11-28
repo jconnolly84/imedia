@@ -1,0 +1,27 @@
+# iMedia Quick Bite – Topic 33: Audio Files
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is audio files. Which is fitting, because you're listening to one right now.
+HIM: The specification wants you to know sample rate and bit depth, how they affect file size and quality, what compression does, and which formats suit which uses.
+HER: Let's start with how digital audio works. Sound is measured, or sampled, lots of times every second.
+HIM: The sample rate is how many samples are taken per second, measured in hertz or kilohertz.
+HER: Forty-four point one kilohertz is CD quality. Forty-eight kilohertz is used for video.
+HIM: A higher sample rate captures more detail, so the quality can be higher. But the file is bigger.
+HER: Bit depth is how many bits store each sample. Like sixteen-bit or twenty-four-bit.
+HIM: It affects the dynamic range, which is how well the quiet and loud sounds are captured. Again, higher means better quality and a bigger file.
+HER: Then bitrate, which is for compressed audio. It's how much data is used per second, measured in kilobits per second.
+HIM: Like a hundred and twenty-eight, a hundred and ninety-two, or three hundred and twenty k b p s.
+HER: Higher bitrate, better quality, bigger file. Lower bitrate, smaller file, but the quality may suffer.
+HIM: And careful, students mix up sample rate and bitrate all the time. Sample rate is samples per second. Bitrate is data per second.
+HER: Now the formats. Uncompressed formats are WAV and AIFF. Highest quality, but very large files.
+HIM: They're used for recording, editing and master copies. Not great for streaming over a slow connection.
+HER: Lossy formats are M P 3 and A A C. They remove some audio data, so the files are much smaller.
+HIM: Perfect for streaming music, podcasts and audio on websites and apps. A A C can sound as good as or better than M P 3 at the same bitrate.
+HER: And lossless compressed formats, like FLAC. No quality is lost, but the files are smaller than WAV.
+HIM: Why compress audio? To download and stream quickly, save storage, and avoid buffering.
+HER: Streaming plays the audio as it arrives, so it needs a stable connection. Downloading saves the whole file, so you can listen offline, but you wait first.
+HIM: So the workflow is: record and edit in WAV, then export to M P 3 or A A C for online distribution.
+HER: And voice-only content, like a podcast, can use a lower bitrate than music.
+HIM: Exam tips. Explain how sample rate and bit depth change quality and size. Match the format to the use: editing or streaming. And use units correctly: kilohertz, bit and k b p s.
+HER: Common mistakes. Don't mix up sample rate and bitrate. Don't say M P 3 is lossless. And don't forget the file size implications.
+HIM: That's your iMedia Quick Bite on audio files. Try the flashcards and exam questions on the page.
+HER: See you next time on iMedia Quick Bite!

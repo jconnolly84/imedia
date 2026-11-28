@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -409,21 +411,43 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/33 - Audio Files.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            Use the NotebookLM for this topic to revise audio formats, compression, streaming vs download
-            and quality settings, then quiz yourself with scenarios.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/e95eb5fa-507a-4a62-81be-20f0d44ebf29" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Audio Files
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="33" data-topic="Audio Files">
+<audio controls preload="metadata" src="audio/quickbite/33-audio-files.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is audio files. Which is fitting, because you're listening to one right now.</li>
+<li><b>George:</b> The specification wants you to know sample rate and bit depth, how they affect file size and quality, what compression does, and which formats suit which uses.</li>
+<li><b>Emma:</b> Let's start with how digital audio works. Sound is measured, or sampled, lots of times every second.</li>
+<li><b>George:</b> The sample rate is how many samples are taken per second, measured in hertz or kilohertz.</li>
+<li><b>Emma:</b> Forty-four point one kilohertz is CD quality. Forty-eight kilohertz is used for video.</li>
+<li><b>George:</b> A higher sample rate captures more detail, so the quality can be higher. But the file is bigger.</li>
+<li><b>Emma:</b> Bit depth is how many bits store each sample. Like sixteen-bit or twenty-four-bit.</li>
+<li><b>George:</b> It affects the dynamic range, which is how well the quiet and loud sounds are captured. Again, higher means better quality and a bigger file.</li>
+<li><b>Emma:</b> Then bitrate, which is for compressed audio. It's how much data is used per second, measured in kilobits per second.</li>
+<li><b>George:</b> Like a hundred and twenty-eight, a hundred and ninety-two, or three hundred and twenty k b p s.</li>
+<li><b>Emma:</b> Higher bitrate, better quality, bigger file. Lower bitrate, smaller file, but the quality may suffer.</li>
+<li><b>George:</b> And careful, students mix up sample rate and bitrate all the time. Sample rate is samples per second. Bitrate is data per second.</li>
+<li><b>Emma:</b> Now the formats. Uncompressed formats are WAV and AIFF. Highest quality, but very large files.</li>
+<li><b>George:</b> They're used for recording, editing and master copies. Not great for streaming over a slow connection.</li>
+<li><b>Emma:</b> Lossy formats are M P 3 and A A C. They remove some audio data, so the files are much smaller.</li>
+<li><b>George:</b> Perfect for streaming music, podcasts and audio on websites and apps. A A C can sound as good as or better than M P 3 at the same bitrate.</li>
+<li><b>Emma:</b> And lossless compressed formats, like FLAC. No quality is lost, but the files are smaller than WAV.</li>
+<li><b>George:</b> Why compress audio? To download and stream quickly, save storage, and avoid buffering.</li>
+<li><b>Emma:</b> Streaming plays the audio as it arrives, so it needs a stable connection. Downloading saves the whole file, so you can listen offline, but you wait first.</li>
+<li><b>George:</b> So the workflow is: record and edit in WAV, then export to M P 3 or A A C for online distribution.</li>
+<li><b>Emma:</b> And voice-only content, like a podcast, can use a lower bitrate than music.</li>
+<li><b>George:</b> Exam tips. Explain how sample rate and bit depth change quality and size. Match the format to the use: editing or streaming. And use units correctly: kilohertz, bit and k b p s.</li>
+<li><b>Emma:</b> Common mistakes. Don't mix up sample rate and bitrate. Don't say M P 3 is lossless. And don't forget the file size implications.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on audio files. Try the flashcards and exam questions on the page.</li>
+<li><b>Emma:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
   <h3>Topic Slides</h3>
   <p>
@@ -436,6 +460,60 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Audio Files</h2>
+<p class="topic-intro">Everything on this page in one picture: how digital audio is stored, the main formats, and which to use when.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic33" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic33" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 4.2.2</span><strong>Audio Files</strong><small>Sample rate · Bit depth · Format</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Sample Rate</h3>
+<ul class="qb-mm-leaves"><li>Samples per second</li><li>Hz / kHz</li><li>44.1 kHz = CD</li><li>48 kHz = video</li><li>Higher = more detail</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Bit Depth</h3>
+<ul class="qb-mm-leaves"><li>Bits per sample</li><li>16-bit, 24-bit</li><li>Dynamic range</li><li>Higher = bigger file</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Bitrate</h3>
+<ul class="qb-mm-leaves"><li>Data per second</li><li>kbps</li><li>128 / 192 / 320</li><li>Compressed audio only</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Uncompressed</h3>
+<ul class="qb-mm-leaves"><li>WAV</li><li>AIFF</li><li>Highest quality</li><li>Very large</li><li>Recording &amp; masters</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Lossy</h3>
+<ul class="qb-mm-leaves"><li>MP3</li><li>AAC</li><li>Small files</li><li>Streaming &amp; podcasts</li><li>Bitrate sets quality</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>Lossless</h3>
+<ul class="qb-mm-leaves"><li>FLAC</li><li>No quality lost</li><li>Smaller than WAV</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Delivery</h3>
+<p class="qb-mm-k">Streaming</p>
+<ul class="qb-mm-leaves"><li>Plays as it arrives</li><li>Needs stable connection</li></ul>
+<p class="qb-mm-k">Downloading</p>
+<ul class="qb-mm-leaves"><li>Offline playback</li><li>Wait first</li></ul>
+<p class="qb-mm-k">Workflow</p>
+<ul class="qb-mm-leaves"><li>Edit in WAV</li><li>Export MP3 / AAC</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Settings ↔ quality &amp; size</li><li>Format to use</li><li>Units: kHz, bit, kbps</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Sample rate vs bitrate</li><li>MP3 is lossless</li><li>Ignoring file size</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – Audio Files</h2>

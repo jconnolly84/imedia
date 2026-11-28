@@ -1,0 +1,22 @@
+CENTRE: Audio Files
+SUB: Sample rate · Bit depth · Format
+INTRO: Everything on this page in one picture: how digital audio is stored, the main formats, and which to use when.
+# Sample Rate
+- Samples per second; Hz / kHz; 44.1 kHz = CD; 48 kHz = video; Higher = more detail
+# Bit Depth
+- Bits per sample; 16-bit, 24-bit; Dynamic range; Higher = bigger file
+# Bitrate
+- Data per second; kbps; 128 / 192 / 320; Compressed audio only
+# Uncompressed
+- WAV; AIFF; Highest quality; Very large; Recording & masters
+# Lossy
+- MP3; AAC; Small files; Streaming & podcasts; Bitrate sets quality
+# Lossless
+- FLAC; No quality lost; Smaller than WAV
+# Delivery
+Streaming: Plays as it arrives; Needs stable connection
+Downloading: Offline playback; Wait first
+Workflow: Edit in WAV; Export MP3 / AAC
+# Exam Tips
+Do: Settings ↔ quality & size; Format to use; Units: kHz, bit, kbps
+Avoid: Sample rate vs bitrate; MP3 is lossless; Ignoring file size
