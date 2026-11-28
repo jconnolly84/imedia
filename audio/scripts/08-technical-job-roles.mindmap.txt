@@ -1,0 +1,23 @@
+CENTRE: Technical Job Roles
+SUB: Operate the kit that builds the product
+INTRO: Everything on this page in one picture: the six technical roles, their phases, what they do day to day, and the classic mix-ups.
+# Capturing (Production)
+Camera operator: Frames shots; Controls movement & focus
+Audio technician: Sets up mics & mixers; Records clean sound
+# Coding (Production)
+Games programmer: Controls, logic, features
+Web developer: Builds the site with code
+# Editing (Post-production)
+Video editor: Assembles the final sequence
+Sound editor: Edits dialogue, effects, music
+# What They Do
+- Set-up; Operation; Maintenance; File management; Quality control
+# Working Practices
+- Health & safety with kit; Work with creative & senior staff; Meet deadlines; Small projects combine roles
+# Classic Mix-ups
+- Audio technician records; Sound editor edits; Web designer = creative; Web developer = technical
+# Key Terms
+- Technical role; Post-production; Games programmer; Web developer
+# Exam Tips
+Do: Role + phase + responsibility; Precise verbs; Link to creative roles
+Avoid: Mixing up sound roles; Designer vs developer; Describing skills

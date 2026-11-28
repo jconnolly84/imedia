@@ -1,0 +1,27 @@
+# iMedia Quick Bite – Topic 08: Technical Job Roles
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Last time it was creative roles. Today's bite is technical job roles. The people who operate the equipment and software that build the product.
+HIM: The specification lists six technical roles. Camera operator, games programmer or developer, sound editor, audio technician, video editor and web developer.
+HER: Let's split them by phase. On set, in production, we have the people capturing things.
+HIM: The camera operator sets up and operates the cameras, framing the shots and controlling movement and focus.
+HER: And the audio technician sets up the microphones and mixers and records clean sound.
+HIM: Then there are the people building with code, also in production. The games programmer writes the code for a game's controls, logic and features.
+HER: And the web developer builds the website with code and makes it actually work.
+HIM: Then post-production. That's the phase after filming or recording: editing, effects and exporting.
+HER: The video editor assembles the footage into the final sequence.
+HIM: And the sound editor edits the dialogue, effects and music.
+HER: Two big mix-ups to avoid here. Sound editor versus audio technician. The audio technician records the sound. The sound editor edits it afterwards, in post.
+HIM: And web designer versus web developer. The web designer is creative: they plan the look. The web developer is technical: they write the code.
+HER: So what do technical roles actually do day to day? Set-up: preparing, configuring and testing equipment, like cameras, mics, lights and software.
+HIM: Operation: capturing high quality footage, audio or data, following the director's instructions.
+HER: Maintenance: checking, updating and troubleshooting hardware and software, so nothing breaks down.
+HIM: File management: organising, backing up and labelling assets so they're safe and easy to find.
+HER: And quality control: monitoring levels, focus, exposure and playback so the product meets technical standards.
+HIM: They also have to follow health and safety rules when using specialist kit, and they work closely with the creative and senior staff to meet the brief and the deadline.
+HER: And just like creative roles, on smaller projects one person may do more than one technical role. Like someone who films and then edits their own video.
+HIM: Exam tips. Link each role to its phase and a responsibility.
+HER: Use precise verbs: operates, records, edits, codes. And show how technical and creative roles work together.
+HIM: Common mistakes. Don't mix up the sound editor, who works in post, with the audio technician, who records.
+HER: Don't mix up the web designer, creative, with the web developer, technical. And don't describe personal skills instead of responsibilities.
+HIM: That's your iMedia Quick Bite on technical job roles. Try the flashcards and exam questions on the page.
+HER: See you next time on iMedia Quick Bite!
