@@ -1,0 +1,26 @@
+# iMedia Quick Bite – Topic 20: Movement, Transitions & Interactivity
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is movement, transitions and interactivity. How things move, how screens change, and how users take control.
+HIM: The specification wants three things. How movement conveys meaning and creates impact. How transitions are used between shots, scenes and screens. And how interactivity engages audiences.
+HER: Movement first. That's anything moving on screen. Scrolling, animated icons, motion graphics, and characters or objects in games.
+HIM: Movement in the frame draws the eye. So a pulsing play button, or a bouncing buy now button, gets people to click.
+HER: And speed matters. Fast movement creates energy and excitement. Slow movement feels calm or serious.
+HIM: But too much movement is distracting, and can make text hard to read. Movement should support the purpose, not just look cool.
+HER: Next, transitions. A transition is how one shot, scene or screen changes to the next.
+HIM: A cut is an instant change. It feels quick and direct. Fast cuts build pace, like in an action trailer.
+HER: A fade is a gradual change to or from black or white. It's smooth and calm, and it often suggests time passing.
+HIM: A dissolve blends one shot into the next. A slide brings new content in from one side, so the user feels they're moving to a new page.
+HER: And a wipe, where one scene pushes or reveals another. It feels playful or stylised.
+HIM: For apps and websites, consistent transitions help users learn how the product behaves. But slow, over-the-top transitions just waste time.
+HER: Finally, interactivity. That's the user's ability to control or respond to a product.
+HIM: Buttons, hyperlinks, navigation menus, forms, search bars, quizzes, hotspots on images, game controls and A R filters.
+HER: Interactivity gives users control, lets them choose their own path, and personalises the experience. Which all increases engagement.
+HIM: And it needs feedback. A response to the user's action. Visual feedback, like a button changing colour. Audio feedback, like a success chime. Or text, like a confirmation message.
+HER: Feedback tells the user their action worked. Scores and progress bars keep them interested too.
+HIM: And accessibility matters. Controls should be big enough, clearly labelled, and work with a keyboard or touch.
+HER: Exam tips. Explain the effect of a transition or movement, not just its name.
+HIM: Link interactivity to engagement and to the product's purpose. And give a specific product example, like a quiz app or a game menu.
+HER: Common mistakes. Don't list transitions without saying what they suggest.
+HIM: Don't assume more interactivity is always better. And don't ignore accessibility.
+HER: That's your iMedia Quick Bite on movement, transitions and interactivity. Try the flashcards and exam questions on the page.
+HIM: See you next time on iMedia Quick Bite!

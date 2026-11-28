@@ -1,0 +1,29 @@
+# iMedia Quick Bite – Topic 21: Colour, Graphics & Typography
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is colour, graphics and typography. The visual design codes.
+HIM: The specification wants you to know how colour conveys meaning and creates impact, how graphics are used, and typography: emphasis, font size and font types.
+HER: And how all of it relates to audience, purpose and context.
+HIM: Colour first. Colours carry connotations, meaning what they suggest. Red suggests danger, passion or urgency.
+HER: Orange is friendly and fun. Yellow is happy, warm and attention-grabbing.
+HIM: Green suggests nature, health and the environment. Blue suggests trust, calm, technology and professionalism.
+HER: Purple suggests luxury and mystery. And black and white feel sophisticated and minimal.
+HIM: But context matters. Red on a sale sign says urgency. Red on a valentine's card says love.
+HER: Colour also builds brand identity. Brands use a fixed palette, and using it consistently across the website, app, packaging and social media builds recognition.
+HIM: And contrast matters for readability. Dark text on a light background is easy to read. Clashing colours strain the eyes.
+HER: Plus colour blindness. Don't rely on red and green alone to show a difference.
+HIM: Next, graphics. Photos are realistic, showing real people, places and products.
+HER: Illustrations are stylised, great for younger audiences or explainer content.
+HIM: Logos represent a brand. And icons are small, simple graphics used in interfaces and infographics.
+HER: Graphics need to suit the product's tone and audience, and be inclusive. And they need the right resolution, file format and compression, so they're not pixelated or slow to load.
+HIM: Finally, typography. Font types. A serif font has small strokes at the ends of the letters. It feels traditional and formal.
+HER: Sans serif has no strokes. It feels modern and clean, so it's common on screens.
+HIM: Script fonts feel elegant. And display or decorative fonts grab attention in logos and headings, but they're not good for body text.
+HER: Then font size and emphasis. Bold, italics, capitals and colour. These create a visual hierarchy, which means arranging size and emphasis so the most important information stands out.
+HIM: Big headline, smaller subheading, readable body text.
+HER: And keep it simple. Two or three fonts is usually plenty.
+HIM: Exam tips. Explain what a colour or font suggests to the audience.
+HER: Use the specification terms: emphasis, font size, font type. And link your choices to the genre and the brand.
+HIM: Common mistakes. Don't say a colour looks nice. Explain the meaning.
+HER: Don't forget readability and contrast. And don't use too many fonts in an example.
+HIM: That's your iMedia Quick Bite on colour, graphics and typography. Try the flashcards and exam questions on the page.
+HER: See you next time on iMedia Quick Bite!

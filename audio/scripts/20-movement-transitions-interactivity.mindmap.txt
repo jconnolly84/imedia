@@ -1,0 +1,26 @@
+CENTRE: Movement, Transitions & Interactivity
+SUB: Move · Change · Control
+INTRO: Everything on this page in one picture: how movement guides the eye, what each transition suggests, and how interactivity engages users.
+# Movement
+Types: Scrolling; Animated icons; Motion graphics; Game characters
+Effect: Draws attention; Fast = energy; Slow = calm
+# Good Practice
+- Support the purpose; Avoid distraction; Keep text readable; Test on devices
+# Transitions
+Cut: Instant; Builds pace
+Fade: Calm; Time passing
+Dissolve: Blends shots
+Slide: Moving to a new page
+Wipe: Playful, stylised
+# Transitions & UX
+- Consistent = easy to learn; Short & clear; Over-the-top wastes time
+# Interactive Elements
+- Buttons & links; Menus; Forms & search; Quizzes; Hotspots; Game controls; AR filters
+# Why Interactivity
+- User control; Choose own path; Personalised; More engagement
+# Feedback & Access
+Feedback: Visual; Audio; Text messages; Scores & progress
+Accessibility: Big controls; Clear labels; Keyboard & touch
+# Exam Tips
+Do: Explain the effect; Link to engagement & purpose; Specific example
+Avoid: Listing transitions; More is always better; Ignoring accessibility

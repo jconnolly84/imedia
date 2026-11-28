@@ -1,0 +1,26 @@
+CENTRE: Colour, Graphics & Typography
+SUB: The visual design codes
+INTRO: Everything on this page in one picture: what colours suggest, how graphics are chosen, and how typography creates hierarchy.
+# Colour Meanings
+- Red: danger, urgency; Orange: friendly, fun; Yellow: happy, warm; Green: nature, health; Blue: trust, tech; Purple: luxury
+# Colour in Use
+- Context changes meaning; Brand palette; Consistency builds recognition
+# Contrast & Access
+- High contrast text; Avoid clashing colours; Don't rely on red/green
+# Types of Graphics
+Photos: Realistic
+Illustrations: Stylised, young audiences
+Logos: Represent a brand
+Icons: Interfaces & infographics
+# Choosing Graphics
+- Suit tone & audience; Inclusive representation; Right resolution; Right format; Compressed
+# Font Types
+Serif: Traditional, formal
+Sans serif: Modern, clean
+Script: Elegant
+Display: Headings only
+# Size & Emphasis
+- Bold; Italic; Capitals; Colour; Visual hierarchy; 2–3 fonts max
+# Exam Tips
+Do: What it suggests; Emphasis, size, type; Link to genre & brand
+Avoid: "Looks nice"; Forgetting contrast; Too many fonts
