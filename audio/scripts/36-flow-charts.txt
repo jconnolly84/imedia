@@ -1,0 +1,27 @@
+# iMedia Quick Bite – Topic 36: Flow Charts
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is flow charts. Our final topic in the series!
+HIM: A flow chart is a pre-production document that uses standard symbols, joined by arrows, to show the order things happen in, and where a decision changes what happens next.
+HER: The specification wants the purpose, the components and conventions, the hardware and software, the users, when it's appropriate, and how to make it effective.
+HIM: Purpose first. A flow chart plans how an interactive product will work, before it's built.
+HER: It plans navigation, so which page links to which. User journeys, like the steps to buy a ticket. And logic, like what a game should do in each situation.
+HIM: And it finds problems early. Dead ends, missing routes and endless loops get fixed on paper, not in code.
+HER: Now the components. Learn these symbols. The terminator is a rounded rectangle or oval. It marks the start and the end.
+HIM: A process is a rectangle. An action or a step, like show home page, or add one point.
+HER: A decision is a diamond, containing a question. Like, password correct? With a labelled arrow for each answer, usually yes and no.
+HIM: Input or output is a parallelogram. Data going in or out, like user enters email.
+HER: And flow lines are arrows, showing the direction.
+HIM: The conventions: read top to bottom or left to right. One start, at least one end. And every decision has an exit for every answer.
+HER: Who uses flow charts? Web designers and developers, game designers and programmers, app designers, and animators planning branching sequences.
+HIM: And clients, to check and approve how the product will work. Even producers, for something like a studio emergency procedure.
+HER: Hardware and software. Hand drawn needs paper, pencils, a ruler, or a whiteboard for team planning. It's quick and great for brainstorming.
+HIM: Digital uses a computer or a tablet, with diagramming software, or the shape tools in a word processor or presentation software. It's easy to edit and share.
+HER: When is a flow chart appropriate? When the product has choices or branches. Websites, apps, games, quizzes, e-learning and kiosks.
+HIM: It's not appropriate for linear products, like a poster or a radio advert. Use a visualisation diagram, script or storyboard instead.
+HER: And remember, a flow chart shows how it works. A wireframe shows what each screen looks like.
+HIM: What makes one effective? Correct symbols, complete routes with no dead ends, short clear labels, and a logical direction with few crossing lines.
+HER: To improve one: fix wrong shapes, add missing routes, like what happens when a password is wrong, make labels specific, and add a key if the client doesn't know the symbols.
+HIM: Exam tips. Use the correct symbol names. Say who uses the flow chart and why. And suggest improvements for its users.
+HER: Common mistakes. Don't use a flow chart for a static product. Don't leave decisions without labelled exits. And don't confuse flow charts with wireframes.
+HIM: That's your iMedia Quick Bite on flow charts, and the end of the series. Good luck in the exam!
+HER: Thanks for listening to iMedia Quick Bite!

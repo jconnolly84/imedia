@@ -1,0 +1,28 @@
+CENTRE: Flow Charts
+SUB: Steps, decisions and routes
+INTRO: Everything on this page in one picture: purpose, symbols, conventions, users, tools, and how to make a flow chart effective.
+# Purpose
+- Plan navigation; Plan user journeys; Plan logic; Find dead ends early; Agree with the client
+# Symbols
+Terminator: Rounded rectangle; Start / end
+Process: Rectangle; An action
+Decision: Diamond; Question with Yes / No
+Input / output: Parallelogram
+Flow lines: Arrows
+# Conventions
+- Top to bottom or left to right; One start; At least one end; Every exit labelled
+# Users
+- Web designers & developers; Game designers & programmers; App designers; Animators; Clients; Producers
+# Hardware & Software
+Hand drawn: Paper; Ruler; Whiteboard
+Digital: Computer or tablet; Diagramming software; Shape tools
+# When to Use
+Yes: Websites; Apps; Games; Quizzes; Kiosks
+No: Posters; Radio adverts; Short films
+Remember: Flow chart = how it works; Wireframe = how it looks
+# Effective & Improving
+Effective: Correct symbols; No dead ends; Clear labels; Few crossing lines
+Improve: Fix shapes; Add missing routes; Specific labels; Add a key
+# Exam Tips
+Do: Correct symbol names; Who uses it & why; Improve for its users
+Avoid: Static products; Unlabelled exits; Flow chart vs wireframe

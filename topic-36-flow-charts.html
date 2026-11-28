@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -405,21 +407,43 @@ A <strong>flow chart</strong> is a diagram that shows the <strong>steps</strong>
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="" preload="none">
-<source src="audio/36 - Flow Charts.mp3" type="audio/mpeg"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            Use the NotebookLM for this topic to revise flow chart symbols, users and uses,
-            then test yourself with scenario-based questions.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/ff62ab9a-c338-49d3-b2a9-02b52ee23328" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Flow Charts
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="36" data-topic="Flow Charts">
+<audio controls preload="metadata" src="audio/quickbite/36-flow-charts.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is flow charts. Our final topic in the series!</li>
+<li><b>George:</b> A flow chart is a pre-production document that uses standard symbols, joined by arrows, to show the order things happen in, and where a decision changes what happens next.</li>
+<li><b>Emma:</b> The specification wants the purpose, the components and conventions, the hardware and software, the users, when it's appropriate, and how to make it effective.</li>
+<li><b>George:</b> Purpose first. A flow chart plans how an interactive product will work, before it's built.</li>
+<li><b>Emma:</b> It plans navigation, so which page links to which. User journeys, like the steps to buy a ticket. And logic, like what a game should do in each situation.</li>
+<li><b>George:</b> And it finds problems early. Dead ends, missing routes and endless loops get fixed on paper, not in code.</li>
+<li><b>Emma:</b> Now the components. Learn these symbols. The terminator is a rounded rectangle or oval. It marks the start and the end.</li>
+<li><b>George:</b> A process is a rectangle. An action or a step, like show home page, or add one point.</li>
+<li><b>Emma:</b> A decision is a diamond, containing a question. Like, password correct? With a labelled arrow for each answer, usually yes and no.</li>
+<li><b>George:</b> Input or output is a parallelogram. Data going in or out, like user enters email.</li>
+<li><b>Emma:</b> And flow lines are arrows, showing the direction.</li>
+<li><b>George:</b> The conventions: read top to bottom or left to right. One start, at least one end. And every decision has an exit for every answer.</li>
+<li><b>Emma:</b> Who uses flow charts? Web designers and developers, game designers and programmers, app designers, and animators planning branching sequences.</li>
+<li><b>George:</b> And clients, to check and approve how the product will work. Even producers, for something like a studio emergency procedure.</li>
+<li><b>Emma:</b> Hardware and software. Hand drawn needs paper, pencils, a ruler, or a whiteboard for team planning. It's quick and great for brainstorming.</li>
+<li><b>George:</b> Digital uses a computer or a tablet, with diagramming software, or the shape tools in a word processor or presentation software. It's easy to edit and share.</li>
+<li><b>Emma:</b> When is a flow chart appropriate? When the product has choices or branches. Websites, apps, games, quizzes, e-learning and kiosks.</li>
+<li><b>George:</b> It's not appropriate for linear products, like a poster or a radio advert. Use a visualisation diagram, script or storyboard instead.</li>
+<li><b>Emma:</b> And remember, a flow chart shows how it works. A wireframe shows what each screen looks like.</li>
+<li><b>George:</b> What makes one effective? Correct symbols, complete routes with no dead ends, short clear labels, and a logical direction with few crossing lines.</li>
+<li><b>Emma:</b> To improve one: fix wrong shapes, add missing routes, like what happens when a password is wrong, make labels specific, and add a key if the client doesn't know the symbols.</li>
+<li><b>George:</b> Exam tips. Use the correct symbol names. Say who uses the flow chart and why. And suggest improvements for its users.</li>
+<li><b>Emma:</b> Common mistakes. Don't use a flow chart for a static product. Don't leave decisions without labelled exits. And don't confuse flow charts with wireframes.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on flow charts, and the end of the series. Good luck in the exam!</li>
+<li><b>Emma:</b> Thanks for listening to iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
   <h3>Topic Slides</h3>
   <p>
@@ -432,6 +456,75 @@ A <strong>flow chart</strong> is a diagram that shows the <strong>steps</strong>
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Flow Charts</h2>
+<p class="topic-intro">Everything on this page in one picture: purpose, symbols, conventions, users, tools, and how to make a flow chart effective.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic36" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic36" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 3.3</span><strong>Flow Charts</strong><small>Steps, decisions and routes</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Purpose</h3>
+<ul class="qb-mm-leaves"><li>Plan navigation</li><li>Plan user journeys</li><li>Plan logic</li><li>Find dead ends early</li><li>Agree with the client</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Symbols</h3>
+<p class="qb-mm-k">Terminator</p>
+<ul class="qb-mm-leaves"><li>Rounded rectangle</li><li>Start / end</li></ul>
+<p class="qb-mm-k">Process</p>
+<ul class="qb-mm-leaves"><li>Rectangle</li><li>An action</li></ul>
+<p class="qb-mm-k">Decision</p>
+<ul class="qb-mm-leaves"><li>Diamond</li><li>Question with Yes / No</li></ul>
+<p class="qb-mm-k">Input / output</p>
+<ul class="qb-mm-leaves"><li>Parallelogram</li></ul>
+<p class="qb-mm-k">Flow lines</p>
+<ul class="qb-mm-leaves"><li>Arrows</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Conventions</h3>
+<ul class="qb-mm-leaves"><li>Top to bottom or left to right</li><li>One start</li><li>At least one end</li><li>Every exit labelled</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Users</h3>
+<ul class="qb-mm-leaves"><li>Web designers &amp; developers</li><li>Game designers &amp; programmers</li><li>App designers</li><li>Animators</li><li>Clients</li><li>Producers</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Hardware &amp; Software</h3>
+<p class="qb-mm-k">Hand drawn</p>
+<ul class="qb-mm-leaves"><li>Paper</li><li>Ruler</li><li>Whiteboard</li></ul>
+<p class="qb-mm-k">Digital</p>
+<ul class="qb-mm-leaves"><li>Computer or tablet</li><li>Diagramming software</li><li>Shape tools</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>When to Use</h3>
+<p class="qb-mm-k">Yes</p>
+<ul class="qb-mm-leaves"><li>Websites</li><li>Apps</li><li>Games</li><li>Quizzes</li><li>Kiosks</li></ul>
+<p class="qb-mm-k">No</p>
+<ul class="qb-mm-leaves"><li>Posters</li><li>Radio adverts</li><li>Short films</li></ul>
+<p class="qb-mm-k">Remember</p>
+<ul class="qb-mm-leaves"><li>Flow chart = how it works</li><li>Wireframe = how it looks</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Effective &amp; Improving</h3>
+<p class="qb-mm-k">Effective</p>
+<ul class="qb-mm-leaves"><li>Correct symbols</li><li>No dead ends</li><li>Clear labels</li><li>Few crossing lines</li></ul>
+<p class="qb-mm-k">Improve</p>
+<ul class="qb-mm-leaves"><li>Fix shapes</li><li>Add missing routes</li><li>Specific labels</li><li>Add a key</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Correct symbol names</li><li>Who uses it &amp; why</li><li>Improve for its users</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Static products</li><li>Unlabelled exits</li><li>Flow chart vs wireframe</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – Flow Charts</h2>
