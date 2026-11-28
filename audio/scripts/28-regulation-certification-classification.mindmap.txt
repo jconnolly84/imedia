@@ -1,0 +1,21 @@
+CENTRE: Regulation, Certification & Classification
+SUB: ASA · Ofcom · BBFC · PEGI
+INTRO: Everything on this page in one picture: who regulates what, the age ratings, and the impact on producers.
+# Key Words
+Regulation: Rules to protect audiences
+Certification: Giving a rating
+Classification: Choosing the age band
+# ASA
+- Adverts in all media; Legal, decent, honest, truthful; Can ban adverts
+# Ofcom
+- TV; Radio; On-demand; Broadcasting rules; Watershed at 9pm
+# BBFC
+- Films & videos; U, PG, 12A/12, 15, 18, R18; Content advice
+# PEGI
+- Games; 3, 7, 12, 16, 18; Content descriptors
+# What Decides a Rating
+- Violence & horror; Language; Sexual content; Drugs & alcohol; Harmful themes
+# Why It Exists
+- Protect children; Guide parents; Keep producers within rules
+# Impact on Producers
+- Edit for a lower rating; Accept a higher rating; Adverts banned; Fines & sanctions; Marketing planned around rating
