@@ -1,0 +1,27 @@
+# iMedia Quick Bite – Topic 25: Storyboards, Visualisations & Wireframes
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is three visual planning documents. Storyboards, visualisation diagrams and wireframe layouts.
+HIM: The key skill here is matching the right document to the right product. So let's go.
+HER: Storyboards are for moving-image products. Videos, animations, adverts and trailers.
+HIM: A storyboard is a sequence of frames, a bit like a comic strip, showing how the product will be shot.
+HER: Each panel has a rough sketch of the shot, plus notes. The shot type and angle, like close-up or low angle. Camera movement, like a pan or a track.
+HIM: The timing, so how long each shot lasts. Sound details, like music, sound effects and dialogue. And transitions, like a cut or a fade.
+HER: Users: directors, camera operators and editors. And it lets the client suggest changes before expensive filming begins.
+HIM: Next, visualisation diagrams. These plan a still image. A poster, a magazine cover, an advert or a web banner.
+HER: A visualisation diagram is a sketch plan of a single page, with annotations.
+HIM: It shows the rough layout, where images, titles, logos and text go. Placeholder boxes for content. Colour and font notes.
+HER: The page size and orientation. And annotations explaining the decisions, like hero image of product here, or call to action button.
+HIM: It communicates the look and feel quickly, before anyone makes the final version in software like Photoshop.
+HER: Finally, wireframe layouts. These plan the layout and navigation of screens for websites, apps and games.
+HIM: A wireframe is a simple layout plan of a screen or page. It's low-fidelity, so just boxes and labels. No final colours or images.
+HER: Components: page layouts showing content areas, navigation menus and buttons, simple labels like article title.
+HIM: Links between pages, showing how the user moves around. And sometimes notes on how the layout changes on mobile.
+HER: Users: web and app designers and developers. It focuses everyone on usability and navigation before the visual design starts.
+HIM: All three are made with either paper and pencil, or a computer or graphics tablet with design software.
+HER: And what makes all three effective? Clear annotations. They explain the choices to the people who'll use the document.
+HIM: Exam tips. Match the document to the product type. Name its components accurately. And suggest improvements that help its users.
+HER: For example, add shot durations to a storyboard so the editor knows the timing.
+HIM: Common mistakes. Don't use a storyboard for a static poster. That needs a visualisation diagram.
+HER: Don't confuse wireframes with finished designs. And don't forget annotations.
+HIM: That's your iMedia Quick Bite on storyboards, visualisations and wireframes. Try the flashcards and exam questions on the page.
+HER: See you next time on iMedia Quick Bite!

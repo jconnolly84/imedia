@@ -1,0 +1,23 @@
+CENTRE: Storyboards, Visualisations & Wireframes
+SUB: Match the document to the product
+INTRO: Everything on this page in one picture: the three visual planning documents, their components, and who uses each one.
+# Storyboard: For
+- Videos; Animations; Adverts; Trailers
+# Storyboard: Components
+- Sketch per shot; Shot type & angle; Camera movement; Timing; Sound & dialogue; Transitions
+# Visualisation: For
+- Posters; Magazine covers; Adverts; Web banners
+# Visualisation: Components
+- Rough layout; Placeholder boxes; Colour & font notes; Size & orientation; Annotations
+# Wireframe: For
+- Websites; Apps; Game menus
+# Wireframe: Components
+- Content areas; Navigation & buttons; Simple labels; Links between pages; Mobile notes; Low-fidelity
+# Users & Tools
+Storyboard: Directors; Camera operators; Editors
+Visualisation: Graphic designers; Client
+Wireframe: Web & app designers; Developers
+Tools: Paper & pencil; Graphics tablet; Design software
+# Exam Tips
+Do: Match document to product; Name components; Improve for its users
+Avoid: Storyboard for a poster; Wireframe = final design; No annotations
