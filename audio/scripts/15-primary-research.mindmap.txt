@@ -1,0 +1,29 @@
+CENTRE: Primary Research
+SUB: First-hand data for your project
+INTRO: Everything on this page in one picture: the four primary methods, how they work, and their pros and cons.
+# Focus Groups
+How: Small group; Led by a moderator
++: Detailed reactions; New ideas
+−: Small sample; Confident people dominate
+# Interviews
+How: One-to-one; Face to face, phone or video
++: In-depth answers; Follow-up questions
+−: Time-consuming; Only a few people
+# Online Surveys & Questionnaires
+How: Set questions; Web, paper or digital
++: Many responses; Easy to compare
+−: Poor questions, poor data; No follow-up
+# Question Types
+Closed: Fixed answers; Quantitative
+Open: Own words; Qualitative
+# Overall
++: Up to date; Project-specific; Real target audience
+−: Time; Cost; Planning & skills
+# Best Use
+Good for: Testing ideas; Detailed opinions
+Less good for: Market overview; Long-term trends
+# Key Terms
+- Moderator; Closed question; Open question; Sample
+# Exam Tips
+Do: How it's carried out; Balanced pros & cons; Type of data
+Avoid: Observation as a spec method; Forgetting cost & time; Ignoring sample size

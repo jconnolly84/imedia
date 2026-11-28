@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -310,7 +312,7 @@
 </article>
 </div>
 </section>
-<!-- Video + Podcast + NotebookLM -->
+<!-- Video + Podcast + Slides -->
 <section class="topic-section revision-media">
 <div class="media-column">
 <h2>Video Overview</h2>
@@ -329,21 +331,43 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/15 - Primary Research.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            For flash cards and mind maps, use our NotebookLM for this topic. It includes
-            quick-fire revision prompts and visual links between key ideas.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/63447707-a931-45c3-b9ea-c11434c118ac" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Primary Research
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="15" data-topic="Primary Research">
+<audio controls preload="metadata" src="audio/quickbite/15-primary-research.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is primary research. Data you collect yourself, first-hand, for your own project.</li>
+<li><b>George:</b> Because it's collected specifically for your project, it's relevant, detailed and up to date.</li>
+<li><b>Emma:</b> But it can be time-consuming and more expensive than using data that already exists.</li>
+<li><b>George:</b> The specification names four primary methods. Focus groups, interviews, online surveys and questionnaires.</li>
+<li><b>Emma:</b> And for each one, you need to know how it's carried out, plus its advantages and disadvantages.</li>
+<li><b>George:</b> Let's start with focus groups. A small group of people discusses a product or idea, led by a moderator.</li>
+<li><b>Emma:</b> The moderator being the person who leads the discussion.</li>
+<li><b>George:</b> Focus groups are great for detailed reactions and fresh ideas, because people bounce off each other.</li>
+<li><b>Emma:</b> But the sample is small. And confident people can dominate, so quieter people's views get lost.</li>
+<li><b>George:</b> Next, interviews. One-to-one questions, face to face, by phone or on a video call.</li>
+<li><b>Emma:</b> You get in-depth answers, and you can ask follow-up questions to dig deeper.</li>
+<li><b>George:</b> But they're time-consuming, and you can only talk to a few people.</li>
+<li><b>Emma:</b> Then online surveys and questionnaires. Set questions answered by lots of people. Online surveys are done on the web. Questionnaires can be on paper or digital.</li>
+<li><b>George:</b> The advantage is you get lots of responses, and they're easy to compare.</li>
+<li><b>Emma:</b> The disadvantages are that badly worded questions give you bad data, and there's no chance to ask a follow-up.</li>
+<li><b>George:</b> That brings us to question types. A closed question has fixed answers, like yes or no, or a rating out of five. It gives quantitative data.</li>
+<li><b>Emma:</b> An open question is answered in the person's own words. It gives qualitative data.</li>
+<li><b>George:</b> And the sample is the group of people who take part. Too small, or the wrong people, and your results aren't reliable.</li>
+<li><b>Emma:</b> So primary research is good for testing ideas and understanding detailed opinions from your actual target audience.</li>
+<li><b>George:</b> It's less good for a quick overview of a whole market or long-term trends. That's where secondary research comes in.</li>
+<li><b>Emma:</b> Exam tips. Describe how the method is carried out. Give a balanced advantage and disadvantage. And say what type of data it produces.</li>
+<li><b>George:</b> Common mistakes. The page mentions observation and user testing, but they're not on the specification list of methods. Stick to the four.</li>
+<li><b>Emma:</b> Don't forget cost and time. And don't ignore sample size.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on primary research. Try the flashcards and exam questions on the page.</li>
+<li><b>Emma:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
 <h3>Topic Slides</h3>
 <p>
@@ -356,6 +380,79 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Primary Research</h2>
+<p class="topic-intro">Everything on this page in one picture: the four primary methods, how they work, and their pros and cons.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic15" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic15" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 2.4</span><strong>Primary Research</strong><small>First-hand data for your project</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Focus Groups</h3>
+<p class="qb-mm-k">How</p>
+<ul class="qb-mm-leaves"><li>Small group</li><li>Led by a moderator</li></ul>
+<p class="qb-mm-k">+</p>
+<ul class="qb-mm-leaves"><li>Detailed reactions</li><li>New ideas</li></ul>
+<p class="qb-mm-k">−</p>
+<ul class="qb-mm-leaves"><li>Small sample</li><li>Confident people dominate</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Interviews</h3>
+<p class="qb-mm-k">How</p>
+<ul class="qb-mm-leaves"><li>One-to-one</li><li>Face to face, phone or video</li></ul>
+<p class="qb-mm-k">+</p>
+<ul class="qb-mm-leaves"><li>In-depth answers</li><li>Follow-up questions</li></ul>
+<p class="qb-mm-k">−</p>
+<ul class="qb-mm-leaves"><li>Time-consuming</li><li>Only a few people</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Online Surveys &amp; Questionnaires</h3>
+<p class="qb-mm-k">How</p>
+<ul class="qb-mm-leaves"><li>Set questions</li><li>Web, paper or digital</li></ul>
+<p class="qb-mm-k">+</p>
+<ul class="qb-mm-leaves"><li>Many responses</li><li>Easy to compare</li></ul>
+<p class="qb-mm-k">−</p>
+<ul class="qb-mm-leaves"><li>Poor questions, poor data</li><li>No follow-up</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Question Types</h3>
+<p class="qb-mm-k">Closed</p>
+<ul class="qb-mm-leaves"><li>Fixed answers</li><li>Quantitative</li></ul>
+<p class="qb-mm-k">Open</p>
+<ul class="qb-mm-leaves"><li>Own words</li><li>Qualitative</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Overall</h3>
+<p class="qb-mm-k">+</p>
+<ul class="qb-mm-leaves"><li>Up to date</li><li>Project-specific</li><li>Real target audience</li></ul>
+<p class="qb-mm-k">−</p>
+<ul class="qb-mm-leaves"><li>Time</li><li>Cost</li><li>Planning &amp; skills</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>Best Use</h3>
+<p class="qb-mm-k">Good for</p>
+<ul class="qb-mm-leaves"><li>Testing ideas</li><li>Detailed opinions</li></ul>
+<p class="qb-mm-k">Less good for</p>
+<ul class="qb-mm-leaves"><li>Market overview</li><li>Long-term trends</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Key Terms</h3>
+<ul class="qb-mm-leaves"><li>Moderator</li><li>Closed question</li><li>Open question</li><li>Sample</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>How it's carried out</li><li>Balanced pros &amp; cons</li><li>Type of data</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Observation as a spec method</li><li>Forgetting cost &amp; time</li><li>Ignoring sample size</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – Primary Research</h2>
