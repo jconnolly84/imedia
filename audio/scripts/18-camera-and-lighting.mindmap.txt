@@ -1,0 +1,32 @@
+CENTRE: Camera and Lighting
+SUB: Shots · Angles · Movement · Light
+INTRO: Everything on this page in one picture: shot types, angles, camera movement, and lighting intensity and position.
+# Shot Types
+ELS: Sets the scene
+LS: Body language & surroundings
+MS: Interviews, balance
+CU: Emotion
+ECU: Intense detail
+# Angles
+High: Subject looks weak
+Low: Subject looks powerful
+Eye level: Natural, neutral
+Canted: Uneasy
+# Movement
+Pan: Follows action
+Tilt: Reveals height
+Tracking / dolly: Energy, part of the action
+Handheld: Realistic, chaotic
+# Framing & Focus
+- Rule of thirds; Headroom & lead room; Shallow depth of field; Deep focus
+# Lighting Intensity
+High-key: Bright; Positive & safe; Comedy, family
+Low-key: Dark shadows; Tension & fear; Horror, thriller
+# Lighting Position
+- Front: clarity; Side: drama; Back: silhouette; Under: sinister; Three-point: polished
+# Colour & Source
+Gels: Warm = cosy, urgent; Cool = calm, sad
+Source: Natural = realistic; Artificial = control
+# Exam Tips
+Do: Exact shot + effect; Lighting → genre & mood; Intensity & position
+Avoid: Zoom vs tracking; No meaning; Forgetting position
