@@ -171,6 +171,8 @@
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css">
 <link rel="stylesheet" href="assets/css/uplift.css">
+<link rel="stylesheet" href="assets/css/quickbite.css">
+<script defer src="assets/js/quickbite.js"></script>
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/topic-shorts.js?v=2"></script>
 <script defer src="assets/js/topic-nav.js"></script>
@@ -402,21 +404,43 @@
 </div>
 </div>
 <div class="media-column">
-<h2>iMedia Matters Podcast</h2>
-<audio class="podcast-player" controls="">
-<source src="audio/34 - Moving Image Files.aac" type="audio/aac"/>
-          Your browser does not support the audio element.
-        </audio>
-<section class="notebooklm-box">
-<h3>Flashcards &amp; Mind Maps</h3>
-<p>
-            Use the NotebookLM for this topic to revise containers vs codecs, resolution, frame rate, bitrate
-            and streaming, then test yourself with its question tools.
-          </p>
-<a class="notebook-btn" href="https://notebooklm.google.com/notebook/e3c5f0c3-0209-4cd8-9b04-a3d2960ec1db" rel="noopener" target="_blank">
-            📘 Open NotebookLM for Moving Image Files
-          </a>
-</section>
+<h2>iMedia Quick Bite Podcast</h2>
+<div class="qb-player" data-ep="34" data-topic="Moving Image Files">
+<audio controls preload="metadata" src="audio/quickbite/34-moving-image-files.mp3">
+  Your browser does not support the audio element.
+</audio>
+<details class="qb-transcript">
+<summary>Read the transcript</summary>
+<ol>
+<li><b>George:</b> Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.</li>
+<li><b>Emma:</b> And I'm Emma. Today's bite is moving image files. Video and animation.</li>
+<li><b>George:</b> The specification wants frame rate and resolution, how they affect file size and quality, and which video and animation formats suit which uses.</li>
+<li><b>Emma:</b> Let's start with resolution. That's the number of pixels in each frame.</li>
+<li><b>George:</b> And you need to know the names. S D, standard definition, like seven twenty by five seventy-six.</li>
+<li><b>Emma:</b> H D, which is twelve eighty by seven twenty, or full H D, nineteen twenty by ten eighty.</li>
+<li><b>George:</b> U H D or 4 K, thirty-eight forty by twenty-one sixty. And 8 K, seventy-six eighty by forty-three twenty.</li>
+<li><b>Emma:</b> Higher resolution means a sharper image, but a much bigger file. So match the resolution to the screen it'll be watched on. A phone doesn't need 8 K.</li>
+<li><b>George:</b> Next, frame rate. That's how many frames are shown per second, or f p s.</li>
+<li><b>Emma:</b> Twenty-four or twenty-five f p s gives a film look. Fifty or sixty f p s gives smoother motion, so it's used for games and sports.</li>
+<li><b>George:</b> A higher frame rate looks smoother, but again, the file gets bigger and needs more processing power.</li>
+<li><b>Emma:</b> Then bitrate. The amount of data used per second of video, usually measured in megabits per second.</li>
+<li><b>George:</b> Higher bitrate, better quality, but bigger files and more bandwidth. Streaming platforms even adjust the bitrate to match your connection. That's adaptive streaming.</li>
+<li><b>Emma:</b> Now, two words students mix up. Container and codec.</li>
+<li><b>George:</b> The container is the file format that holds the video, the audio and other data, like subtitles. M P 4, M O V, A V I and M K V.</li>
+<li><b>Emma:</b> The codec is the software that compresses and decompresses the video. Like H dot 264, or the newer, more efficient H dot 265.</li>
+<li><b>George:</b> Think of the container as the box, and the codec as how the stuff inside is packed.</li>
+<li><b>Emma:</b> Video formats. M P 4 is compressed and works almost everywhere. M P 4 with H dot 264 is the safe choice for web and mobile.</li>
+<li><b>George:</b> M O V and A V I are used for editing and playback. And uncompressed or raw video is huge, so it's only used during editing.</li>
+<li><b>Emma:</b> Then animation formats. GIF for short, simple, looping animations. M P 4 for longer animations. And web animation, like S V G or H T M L.</li>
+<li><b>George:</b> So the workflow is: edit in high quality, then export a compressed M P 4 for distribution.</li>
+<li><b>Emma:</b> And match the settings to the platform. Social media clips: smaller resolution and lower bitrate. A website explainer: mid to high quality. A big display screen at an event: high resolution and bitrate.</li>
+<li><b>George:</b> Exam tips. Link resolution and frame rate to file size and quality. Know S D, H D, U H D, 4 K and 8 K. And choose formats for the platform.</li>
+<li><b>Emma:</b> Common mistakes. Don't confuse frame rate with resolution. Don't ignore storage and streaming demands. And don't forget animation formats.</li>
+<li><b>George:</b> That's your iMedia Quick Bite on moving image files. Try the flashcards and exam questions on the page.</li>
+<li><b>Emma:</b> See you next time on iMedia Quick Bite!</li>
+</ol>
+</details>
+</div>
 <section class="notebooklm-box">
   <h3>Topic Slides</h3>
   <p>
@@ -429,6 +453,67 @@
 </div>
 </section>
 
+<!-- Mind map -->
+<section class="topic-section qb-mindmap-section">
+<h2>Mind Map – Moving Image Files</h2>
+<p class="topic-intro">Everything on this page in one picture: resolutions, frame rates, bitrate, containers and codecs, and the right format for each use.</p>
+<div class="qb-mm-tools">
+<button type="button" class="qb-mm-toggle" data-mm-toggle="mm-topic34" aria-pressed="false">Test yourself: hide the details</button>
+<span class="qb-mm-hint">Hide the details, try to recall each branch, then click a bubble to check.</span>
+</div>
+<div class="qb-mm" id="mm-topic34" style="--rows:4">
+<div class="qb-mm-centre"><span>R093 · 4.2.3</span><strong>Moving Image Files</strong><small>Resolution · Frame rate · Format</small></div>
+<ul class="qb-mm-branches">
+<li class="qb-mm-branch" style="--c:#c2410c;--col:1;--row:1">
+<h3>Resolution</h3>
+<p class="qb-mm-k">SD</p>
+<ul class="qb-mm-leaves"><li>720×576</li></ul>
+<p class="qb-mm-k">HD</p>
+<ul class="qb-mm-leaves"><li>1280×720</li><li>1920×1080</li></ul>
+<p class="qb-mm-k">UHD / 4K</p>
+<ul class="qb-mm-leaves"><li>3840×2160</li></ul>
+<p class="qb-mm-k">8K</p>
+<ul class="qb-mm-leaves"><li>7680×4320</li></ul>
+<p class="qb-mm-k">Effect</p>
+<ul class="qb-mm-leaves"><li>Sharper</li><li>Bigger file</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#2563eb;--col:1;--row:2">
+<h3>Frame Rate</h3>
+<ul class="qb-mm-leaves"><li>Frames per second (fps)</li><li>24/25 = film look</li><li>50/60 = smooth motion</li><li>Higher = bigger file</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#7c3aed;--col:1;--row:3">
+<h3>Bitrate</h3>
+<ul class="qb-mm-leaves"><li>Data per second</li><li>Mbps</li><li>Higher = better quality</li><li>Adaptive streaming</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#be185d;--col:1;--row:4">
+<h3>Container vs Codec</h3>
+<p class="qb-mm-k">Container</p>
+<ul class="qb-mm-leaves"><li>The box</li><li>MP4</li><li>MOV</li><li>AVI</li><li>MKV</li></ul>
+<p class="qb-mm-k">Codec</p>
+<ul class="qb-mm-leaves"><li>How it's packed</li><li>H.264</li><li>H.265 / HEVC</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#0f766e;--col:3;--row:1">
+<h3>Video Formats</h3>
+<ul class="qb-mm-leaves"><li>MP4: compressed, works everywhere</li><li>MOV / AVI: editing</li><li>Uncompressed / raw: huge</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#15803d;--col:3;--row:2">
+<h3>Animation Formats</h3>
+<ul class="qb-mm-leaves"><li>GIF: short loops</li><li>MP4: longer animation</li><li>SVG / HTML: web animation</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#475569;--col:3;--row:3">
+<h3>Matching the Platform</h3>
+<ul class="qb-mm-leaves"><li>Social clips: low res &amp; bitrate</li><li>Website: mid-high quality</li><li>Event screens: high res</li><li>Edit high, export MP4</li></ul>
+</li>
+<li class="qb-mm-branch" style="--c:#a16207;--col:3;--row:4">
+<h3>Exam Tips</h3>
+<p class="qb-mm-k">Do</p>
+<ul class="qb-mm-leaves"><li>Settings ↔ size &amp; quality</li><li>SD, HD, UHD, 4K, 8K</li><li>Format for platform</li></ul>
+<p class="qb-mm-k">Avoid</p>
+<ul class="qb-mm-leaves"><li>Frame rate vs resolution</li><li>Ignoring storage &amp; streaming</li><li>Forgetting animation</li></ul>
+</li>
+</ul>
+</div>
+</section>
 <!-- Flashcards -->
 <section class="topic-section topic-flashcards">
   <h2>Revision Flashcards – Moving Image Files</h2>

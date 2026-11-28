@@ -1,0 +1,27 @@
+# iMedia Quick Bite – Topic 34: Moving Image Files
+HIM: Hello and welcome to iMedia Quick Bite, the three minute revision podcast for OCR Creative iMedia R093. I'm George.
+HER: And I'm Emma. Today's bite is moving image files. Video and animation.
+HIM: The specification wants frame rate and resolution, how they affect file size and quality, and which video and animation formats suit which uses.
+HER: Let's start with resolution. That's the number of pixels in each frame.
+HIM: And you need to know the names. S D, standard definition, like seven twenty by five seventy-six.
+HER: H D, which is twelve eighty by seven twenty, or full H D, nineteen twenty by ten eighty.
+HIM: U H D or 4 K, thirty-eight forty by twenty-one sixty. And 8 K, seventy-six eighty by forty-three twenty.
+HER: Higher resolution means a sharper image, but a much bigger file. So match the resolution to the screen it'll be watched on. A phone doesn't need 8 K.
+HIM: Next, frame rate. That's how many frames are shown per second, or f p s.
+HER: Twenty-four or twenty-five f p s gives a film look. Fifty or sixty f p s gives smoother motion, so it's used for games and sports.
+HIM: A higher frame rate looks smoother, but again, the file gets bigger and needs more processing power.
+HER: Then bitrate. The amount of data used per second of video, usually measured in megabits per second.
+HIM: Higher bitrate, better quality, but bigger files and more bandwidth. Streaming platforms even adjust the bitrate to match your connection. That's adaptive streaming.
+HER: Now, two words students mix up. Container and codec.
+HIM: The container is the file format that holds the video, the audio and other data, like subtitles. M P 4, M O V, A V I and M K V.
+HER: The codec is the software that compresses and decompresses the video. Like H dot 264, or the newer, more efficient H dot 265.
+HIM: Think of the container as the box, and the codec as how the stuff inside is packed.
+HER: Video formats. M P 4 is compressed and works almost everywhere. M P 4 with H dot 264 is the safe choice for web and mobile.
+HIM: M O V and A V I are used for editing and playback. And uncompressed or raw video is huge, so it's only used during editing.
+HER: Then animation formats. GIF for short, simple, looping animations. M P 4 for longer animations. And web animation, like S V G or H T M L.
+HIM: So the workflow is: edit in high quality, then export a compressed M P 4 for distribution.
+HER: And match the settings to the platform. Social media clips: smaller resolution and lower bitrate. A website explainer: mid to high quality. A big display screen at an event: high resolution and bitrate.
+HIM: Exam tips. Link resolution and frame rate to file size and quality. Know S D, H D, U H D, 4 K and 8 K. And choose formats for the platform.
+HER: Common mistakes. Don't confuse frame rate with resolution. Don't ignore storage and streaming demands. And don't forget animation formats.
+HIM: That's your iMedia Quick Bite on moving image files. Try the flashcards and exam questions on the page.
+HER: See you next time on iMedia Quick Bite!

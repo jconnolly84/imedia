@@ -1,0 +1,25 @@
+CENTRE: Moving Image Files
+SUB: Resolution · Frame rate · Format
+INTRO: Everything on this page in one picture: resolutions, frame rates, bitrate, containers and codecs, and the right format for each use.
+# Resolution
+SD: 720×576
+HD: 1280×720; 1920×1080
+UHD / 4K: 3840×2160
+8K: 7680×4320
+Effect: Sharper; Bigger file
+# Frame Rate
+- Frames per second (fps); 24/25 = film look; 50/60 = smooth motion; Higher = bigger file
+# Bitrate
+- Data per second; Mbps; Higher = better quality; Adaptive streaming
+# Container vs Codec
+Container: The box; MP4; MOV; AVI; MKV
+Codec: How it's packed; H.264; H.265 / HEVC
+# Video Formats
+- MP4: compressed, works everywhere; MOV / AVI: editing; Uncompressed / raw: huge
+# Animation Formats
+- GIF: short loops; MP4: longer animation; SVG / HTML: web animation
+# Matching the Platform
+- Social clips: low res & bitrate; Website: mid-high quality; Event screens: high res; Edit high, export MP4
+# Exam Tips
+Do: Settings ↔ size & quality; SD, HD, UHD, 4K, 8K; Format for platform
+Avoid: Frame rate vs resolution; Ignoring storage & streaming; Forgetting animation
