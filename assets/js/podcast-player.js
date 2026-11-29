@@ -23,7 +23,7 @@
     if (i === cur) return; cur = i;
     list.querySelectorAll('li').forEach((li, k) => { li.classList.toggle('on', k === i); li.querySelector('button').setAttribute('aria-current', k === i ? 'true' : 'false'); });
     nowEl.textContent = chapters[i] ? chapters[i].title : '';
-    const li = list.children[i]; if (li && root.dataset.follow === '1') li.scrollIntoView({ block: 'nearest' });
+    const li = list.children[i]; if (li && root.dataset.follow === '1') { const top = li.offsetTop - list.offsetTop; if (top < list.scrollTop || top + li.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = top - 8; }
   }
   function seek(t, play) { audio.currentTime = Math.max(0, Math.min(total - 0.5, t)); if (play) audio.play(); }
   fetch(base + 'data/podcast-chapters.json').then(r => r.json()).then(d => {
@@ -47,5 +47,23 @@
   audio.addEventListener('timeupdate', () => {
     const t = audio.currentTime; fill.style.width = (t / total * 100) + '%';
     bar.setAttribute('aria-valuenow', Math.round(t)); timeEl.textContent = fmt(t) + ' / ' + fmt(total); setChapter(idxAt(t));
+  });
+})();
+
+// Whole-spec modals: playlist iframes load on open and unload on close; the podcast pauses on close.
+(function () {
+  document.querySelectorAll('[data-modal]').forEach(btn => btn.addEventListener('click', () => {
+    const d = document.getElementById(btn.dataset.modal); if (!d) return;
+    d.querySelectorAll('iframe[data-src]').forEach(f => { if (!f.src) f.src = f.dataset.src; });
+    d.showModal(); document.documentElement.classList.add('spec-modal-open');
+  }));
+  document.querySelectorAll('dialog.spec-modal').forEach(d => {
+    d.querySelector('.spec-modal-close').addEventListener('click', () => d.close());
+    d.addEventListener('click', e => { if (e.target === d) d.close(); });
+    d.addEventListener('close', () => {
+      document.documentElement.classList.remove('spec-modal-open');
+      d.querySelectorAll('iframe[data-src]').forEach(f => f.removeAttribute('src'));
+      d.querySelectorAll('audio').forEach(a => a.pause());
+    });
   });
 })();

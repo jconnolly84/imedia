@@ -410,3 +410,28 @@ body:not(.studio-site) > .studio-breadcrumb { color: var(--muted); }
 .pod-note { margin: 12px 0 0; font-size: 13px; color: #9aa09c; }
 .pod-note a { color: #8be0d0; }
 @media (max-width: 640px) { .pod-time { min-width: 0; } .pod-player .pod-speed { margin-left: 0; } .pod-buttons { gap: 4px; } .pod-player button { width: 36px; } }
+
+/* Whole-spec revision buttons + modals */
+.spec-revise { margin: 28px 0 8px; }
+.spec-revise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.spec-revise-btn { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 8px; background: #fff; color: #202322; border: 1.5px solid #202322; border-radius: 14px; padding: 18px 20px; box-shadow: 5px 5px 0 #e5f570; transition: transform .12s, box-shadow .12s; }
+.spec-revise-btn:nth-child(2) { box-shadow: 5px 5px 0 #8be0d0; }
+.spec-revise-btn:nth-child(3) { box-shadow: 5px 5px 0 #ff927c; }
+.spec-revise-btn:hover, .spec-revise-btn:focus-visible { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #202322; }
+.spec-revise-btn strong { font: 700 20px/1.2 'Space Grotesk', 'DM Sans', sans-serif; }
+.spec-revise-btn > span:last-child { color: #58625e; font-size: 15px; line-height: 1.45; }
+.spec-revise-ic { width: 44px; height: 44px; border-radius: 12px; background: #202322; display: grid; place-items: center; }
+.spec-revise-ic svg { width: 24px; height: 24px; fill: #e5f570; }
+.spec-revise-tag { align-self: flex-start; background: #f0f2ee; font: 700 11px/1.4 'DM Sans', sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
+.spec-modal { width: min(960px, calc(100vw - 32px)); max-height: calc(100vh - 32px); border: 0; border-radius: 18px; padding: 20px 22px 18px; background: #f5f6f3; color: #202322; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.spec-modal::backdrop { background: rgba(20,22,21,.72); }
+.spec-modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.spec-modal-head h2 { margin: 4px 0 0; font-size: 24px; }
+.spec-modal-close { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid #202322; background: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.spec-modal-close:hover, .spec-modal-close:focus-visible { background: #e5f570; }
+.spec-modal-foot { margin: 12px 0 0; color: #58625e; font-size: 14px; }
+.spec-modal .pod-player { box-shadow: none; }
+.spec-modal .pod-chapters { max-height: min(320px, 38vh); }
+html.spec-modal-open { overflow: hidden; }
+@media (max-width: 860px) { .spec-revise-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .spec-modal { padding: 14px; } .spec-modal-head h2 { font-size: 19px; } }
