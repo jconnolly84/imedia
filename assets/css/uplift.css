@@ -121,3 +121,13 @@
 .up-figure-doc img { object-fit: contain !important; background: #fff !important; }
 .up-zoom { display: block; }
 @media (max-width: 720px) { .up-examples-2, .up-examples-3, .up-gallery { grid-template-columns: 1fr; } }
+
+/* Unit guide video (R094 / R097) */
+.guide-video { margin: 22px 0 26px; background: #202322; color: #fff; border-radius: 16px; padding: 18px 20px 16px; box-shadow: 6px 6px 0 #e5f570; }
+.guide-video-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 12px; }
+.guide-video-head h2 { margin: 0; font-size: 1.25rem; color: #fff; }
+.guide-video-tag { background: #e5f570; color: #202322; font: 700 11px/1.4 'DM Sans', sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
+.guide-video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #000; }
+.guide-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.guide-video-note { margin: 10px 0 0; font-size: .88rem; color: #c9cfcb; }
+.guide-video-note a { color: #e5f570; }
