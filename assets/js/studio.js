@@ -14,7 +14,7 @@
   nav.className = 'studio-nav';
   nav.setAttribute('aria-label', 'Course navigation');
   nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><div class="studio-course-tabs">' +
-    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r097', 'Websites', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
+    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r097', 'IDMP', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
     '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>iMedia Tools</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
   body.prepend(nav);
   body.classList.add('studio-ready');

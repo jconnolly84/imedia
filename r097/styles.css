@@ -709,3 +709,7 @@ kbd {
     min-width: 58px;
   }
 }
+
+/* IDMP definition line */
+.idmp-def { margin: 6px 0 12px; font-size: 14px; color: #364512; background: #f0f7ce; border-left: 4px solid #e5f570; padding: 6px 10px; border-radius: 4px; }
+.idmp-def abbr { text-decoration: none; font-weight: 700; }
