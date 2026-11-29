@@ -979,7 +979,7 @@ main::after {
 
 </style>
   <script src="assets/js/engagement-config.js"></script>
-<link rel="stylesheet" href="assets/css/studio.css">
+<link rel="stylesheet" href="assets/css/studio.css?v=pod1">
 <script defer src="assets/js/lucide.min.js"></script>
 <script defer src="assets/js/studio.js"></script>
 <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
@@ -1124,6 +1124,34 @@ main::after {
 <div class="watch-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLTPfyf4Zn2EI&amp;rel=0" title="R093 in 20 Minutes Shorts playlist on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <a class="studio-button secondary" href="https://www.youtube.com/playlist?list=PLTPfyf4Zn2EI" target="_blank" rel="noopener">Open the Shorts on YouTube <span data-icon="arrow"></span></a>
 </article>
+</div>
+</section>
+<section class="pod-series" id="podcastSeries" aria-labelledby="podSeriesTitle">
+<div class="watch-series-head">
+<span class="studio-label">Listen to the course</span>
+<h2 id="podSeriesTitle">The whole R093 spec, as a podcast.</h2>
+<p>All 36 iMedia Quick Bites in one episode, about 2 hours. Every topic is its own chapter, so you can skip straight to the one you need.</p>
+</div>
+<div class="pod-player" id="podPlayer" data-follow="1">
+<div class="pod-top">
+<div class="pod-art" aria-hidden="true"><img src="assets/img/brand/imedia-genius-mark.svg" alt=""><span>R093</span></div>
+<div class="pod-info"><span class="pod-label">iMedia Genius revision podcast</span><strong>R093 Complete Course: all 36 topics</strong><span class="pod-now">Introduction</span></div>
+</div>
+<div class="pod-bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="7077"><div class="pod-fill"></div><div class="pod-ticks"></div></div>
+<div class="pod-controls">
+<span class="pod-time">0:00</span>
+<div class="pod-buttons">
+<button type="button" data-pod="prev" aria-label="Previous chapter"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+<button type="button" data-pod="back" aria-label="Back 15 seconds"><span>-15</span></button>
+<button type="button" data-pod="play" class="pod-play" aria-label="Play"><svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+<button type="button" data-pod="fwd" aria-label="Forward 30 seconds"><span>+30</span></button>
+<button type="button" data-pod="next" aria-label="Next chapter"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+</div>
+<button type="button" data-pod="speed" class="pod-speed" aria-label="Playback speed">1×</button>
+</div>
+<ol class="pod-chapters" aria-label="Chapters"></ol>
+<audio preload="none"></audio>
+<p class="pod-note"><a href="audio/podcast/r093-complete-course.mp3" download>Download the MP3</a> · Chapters are built into the file for podcast apps.</p>
 </div>
 </section>
 <section aria-label="R093 topic guides" class="topic-section">
@@ -2723,5 +2751,6 @@ if (window.location.hostname === 'imediagenius.co.uk') fetch("https://api.indexn
   }
 })();
 </script>
+<script src="assets/js/podcast-player.js" defer></script>
 </body>
 </html>
