@@ -448,3 +448,10 @@ html.spec-modal-open { overflow: hidden; }
 .studio-support-footer a:hover img { transform: translateY(-1px); }
 @media (max-width: 1240px) { .studio-support { display: none; } }
 @media (max-width: 1240px) { .studio-support-footer { padding-bottom: 92px; } }
+
+/* Install the app (PWA) */
+.studio-install { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font: inherit; }
+.studio-install[hidden] { display: none; }
+.studio-install svg { flex-shrink: 0; }
+.studio-install-tip { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+.studio-install-tip[hidden] { display: none; }

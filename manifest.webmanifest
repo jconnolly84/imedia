@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "iMedia Genius – OCR Creative iMedia Revision",
+  "short_name": "iMedia Genius",
+  "description": "Free OCR Creative iMedia revision: R093 topic guides, videos, podcast, games and exam practice, plus R094 and R097 project guides.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f6f3",
+  "theme_color": "#202322",
+  "lang": "en-GB",
+  "categories": ["education"],
+  "icons": [
+    { "src": "/assets/img/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "R093 revision", "url": "/index.html?source=pwa", "icons": [{ "src": "/assets/img/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "R094 project guides", "url": "/r094/index.html?source=pwa", "icons": [{ "src": "/assets/img/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "R097 project guides", "url": "/r097/index.html?source=pwa", "icons": [{ "src": "/assets/img/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "iMedia Tools", "url": "/tools/index.html?source=pwa", "icons": [{ "src": "/assets/img/brand/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

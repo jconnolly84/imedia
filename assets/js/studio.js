@@ -207,3 +207,30 @@
   window.addEventListener('storage', event => { if (event.key === key || event.key === null) { done = readProgress(); update(); } });
   update();
 })();
+
+// Installable web app: register the service worker and offer "Install the app" where supported.
+(function () {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {}); });
+  }
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (standalone) return;
+  var actions = document.querySelector('.studio-actions');
+  if (!actions) return;
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'studio-button secondary studio-install'; btn.hidden = true;
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Install the app</span>';
+  actions.append(btn);
+  var tip = document.createElement('p'); tip.className = 'studio-install-tip'; tip.hidden = true;
+  tip.innerHTML = 'On iPhone or iPad: tap <strong>Share</strong> <span aria-hidden="true">&#x2191;</span>, then <strong>Add to Home Screen</strong>.';
+  actions.after(tip);
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; btn.hidden = false; });
+  window.addEventListener('appinstalled', function () { btn.hidden = true; tip.hidden = true; deferred = null; });
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) { btn.hidden = false; btn.querySelector('span').textContent = 'Add to Home Screen'; }
+  btn.addEventListener('click', function () {
+    if (deferred) { deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; btn.hidden = true; }); }
+    else if (ios) { tip.hidden = !tip.hidden; }
+  });
+})();
