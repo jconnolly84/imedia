@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.co.imediagenius.app",
+      "sha256_cert_fingerprints": [
+        "E8:91:F8:2F:31:5A:AB:EE:AB:A8:0E:F8:5F:17:76:2E:B6:5D:72:8D:AD:9D:0D:95:CC:36:8D:03:E3:18:83:60"
+      ]
+    }
+  }
+]
