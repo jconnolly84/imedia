@@ -435,3 +435,16 @@ body:not(.studio-site) > .studio-breadcrumb { color: var(--muted); }
 html.spec-modal-open { overflow: hidden; }
 @media (max-width: 860px) { .spec-revise-grid { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .spec-modal { padding: 14px; } .spec-modal-head h2 { font-size: 19px; } }
+
+/* Supported by Classfolio credit */
+.studio-support { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding-left: 22px; margin-left: -8px; border-left: 1px solid var(--line); text-decoration: none; flex-shrink: 0; }
+.studio-support small { color: #7b847e; font: 700 9.5px/1 'DM Sans', sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.studio-support img { display: block; height: 23px; width: auto; transition: transform .15s ease; }
+.studio-support:hover img, .studio-support:focus-visible img { transform: translateY(-1px) scale(1.03); }
+.studio-support:focus-visible { outline: 2px solid #642240; outline-offset: 4px; border-radius: 4px; }
+.studio-support-footer { display: flex; justify-content: center; padding: 18px 16px 26px; }
+.studio-support-footer a { display: inline-flex; align-items: center; gap: 10px; color: #7b847e; font: 700 10.5px/1 'DM Sans', sans-serif; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+.studio-support-footer img { height: 20px; width: auto; display: block; }
+.studio-support-footer a:hover img { transform: translateY(-1px); }
+@media (max-width: 1240px) { .studio-support { display: none; } }
+@media (max-width: 1240px) { .studio-support-footer { padding-bottom: 92px; } }

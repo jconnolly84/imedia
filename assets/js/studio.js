@@ -13,10 +13,14 @@
   const nav = document.createElement('nav');
   nav.className = 'studio-nav';
   nav.setAttribute('aria-label', 'Course navigation');
-  nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><div class="studio-course-tabs">' +
+  nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><a class="studio-support" href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=header_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" title="Classfolio: the teaching platform behind iMedia Genius" aria-label="Supported by Classfolio (opens in a new tab)"><small>Supported by</small><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="115" height="23"></a><div class="studio-course-tabs">' +
     [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r097', 'IDMP', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
     '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>iMedia Tools</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
   body.prepend(nav);
+  const support = document.createElement('div');
+  support.className = 'studio-support-footer';
+  support.innerHTML = '<a href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=footer_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" aria-label="Supported by Classfolio (opens in a new tab)"><span>Supported by</span><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="100" height="20"></a>';
+  body.append(support);
   body.classList.add('studio-ready');
   const home = body.classList.contains('studio-home') || body.classList.contains('studio-course-home');
   const breadcrumb = document.createElement('div');
