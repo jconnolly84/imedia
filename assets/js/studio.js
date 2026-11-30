@@ -48,7 +48,7 @@
   breadcrumb.innerHTML = '<a href="' + root + 'index.html">iMedia Genius</a>' + icon('chevron') + '<a href="index.html">' + course.toUpperCase() + '</a>' + icon('chevron') + '<span>' + (home ? (course === 'r093' ? 'Revision arcade' : 'Project studio') : 'Learning guide') + '</span>';
   (document.querySelector('.page') || document.querySelector('main.container')).prepend(breadcrumb);
 
-  // Dreamweaver build guide: a step rail generated from the guide's own page menu.
+  // Website building guide: a step rail generated from the guide's own page menu.
   function buildGuide() {
     const select = document.getElementById('pageSelect');
     const main = document.querySelector('main.container');
@@ -58,7 +58,7 @@
     const groups = [
       ['Start here', s => !/^Step/.test(s.label)],
       ['Prepare your graphics', s => /^Step [1-3]:/.test(s.label)],
-      ['Build in Dreamweaver', s => /^Step [4-9]:/.test(s.label)],
+      ['Build in WebCraft', s => /^Step [4-9]:/.test(s.label)],
       ['Add media & features', s => /^Step 1[0-5]:/.test(s.label)]
     ];
     const link = s => {
@@ -86,7 +86,7 @@
       const h1 = document.createElement('h1'); h1.innerHTML = heading.innerHTML.replace(/^Step \d+:\s*/, ''); heading.replaceWith(h1);
       const eyebrow = document.createElement('span'); eyebrow.className = 'studio-eyebrow';
       const n = stepMatch && stepMatch.match(/^Step (\d+)/);
-      eyebrow.textContent = 'Dreamweaver build guide' + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of 15' : '');
+      eyebrow.textContent = 'Website building guide' + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of 15' : '');
       h1.before(eyebrow);
     }
     const layout = document.createElement('div');
