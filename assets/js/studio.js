@@ -28,7 +28,7 @@
   function crumbs(items) { return items.map(([label, href]) => href ? '<a href="' + href + '">' + escapeHtml(label) + '</a>' : '<span>' + escapeHtml(label) + '</span>').join(icon('chevron')); }
 
   if (mode) {
-    // Shell-only pages: games, the Dreamweaver build guide, iMedia Tools and site information pages.
+    // Shell-only pages: games, the website building guide, iMedia Tools and site information pages.
     const heading = document.querySelector('h1') || document.querySelector('h2');
     const pageTitle = (heading ? heading.textContent : document.title.split('|')[0]).replace(/\s+/g, ' ').trim();
     const trail = [['iMedia Genius', root + 'index.html']];
@@ -36,7 +36,7 @@
       const exam = !document.querySelector('body > .app');
       trail.push(['R093', root + 'index.html'], exam ? ['Exam practice', root + 'index.html#miniExamsCollapsible'] : ['Revision games', root + 'index.html#gamesCollapsible'], [pageTitle]);
     }
-    else if (mode === 'guide') { trail.push(['R097', root + 'r097/index.html'], ['Dreamweaver build guide', body.classList.contains('dw-home') ? null : root + 'r097-dreamweaver/index.html']); if (!body.classList.contains('dw-home')) trail.push([pageTitle]); }
+    else if (mode === 'guide') { trail.push(['R097', root + 'r097/index.html'], ['Website building guide', body.classList.contains('dw-home') ? null : root + 'r097-webcraft/index.html']); if (!body.classList.contains('dw-home')) trail.push([pageTitle]); }
     else if (mode === 'tools') trail.push(['iMedia Tools']);
     else trail.push([pageTitle]);
     breadcrumb.innerHTML = crumbs(trail);
