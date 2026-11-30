@@ -138,3 +138,17 @@
 .dl-btn:hover, .dl-btn:focus-visible { background: #1958c4; }
 .dl-btn:focus-visible { outline: 3px solid #e5f570; outline-offset: 2px; }
 .dl-btn-icon { font-size: 1.05em; line-height: 1; }
+
+/* Software how-to tutorial cards (r094/09, r094/11) */
+.tut-block { margin: 26px 0; background: #202322; color: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 6px 6px 0 #e5f570; }
+.tut-block h2 { margin: 0 0 4px; font-size: 1.25rem; color: #fff; }
+.tut-block > p { margin: 0 0 14px; color: #d8dbd6; font-size: .95rem; }
+.tut-block a { color: #e5f570; }
+.tut-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; counter-reset: tut; }
+@media (max-width: 760px) { .tut-grid { grid-template-columns: 1fr; } }
+.tut-card { background: #2b2f2d; border-radius: 12px; padding: 12px; counter-increment: tut; }
+.tut-card h3 { margin: 10px 0 2px; font-size: 1rem; color: #fff; display: flex; gap: 8px; align-items: baseline; }
+.tut-card h3::before { content: counter(tut); background: #e5f570; color: #202322; font: 700 12px/1 'DM Sans', sans-serif; border-radius: 999px; padding: 5px 8px; }
+.tut-card p { margin: 0; font-size: .85rem; color: #c9ccc7; }
+.tut-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #000; }
+.tut-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
