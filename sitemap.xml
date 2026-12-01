@@ -721,98 +721,74 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/01-banner.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/00-start-your-site.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/02-saving-graphics.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/01-template-page.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/03-buttons.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/02-set-up-pages.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/04-setup.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/03-add-text.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/05-structure.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/04-add-images.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/06-template.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/05-add-videos.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/07-pages.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/06-add-audio.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/08-text-images.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/07-add-a-map.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/09-more-media.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/08-contact-form.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/10-youtube-video.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/09-image-gallery.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/11-mp4-video.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/10-interactive-feature.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/12-map.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/13-form.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/14-extra-1.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/15-extra-2.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://imediagenius.co.uk/r097-webcraft/pages/chatgpt-components.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://imediagenius.co.uk/r097-webcraft/pages/11-check-test-save.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

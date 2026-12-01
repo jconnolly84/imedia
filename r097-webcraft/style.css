@@ -63,3 +63,46 @@
   .studio-guide .pager .btn { width: 100%; justify-content: center; }
   .studio-guide .pager .btn:last-child:not(:first-child) { margin-left: 0; }
 }
+
+/* ---- WebCraft guide (1 Dec 2026): tutorials menu, step lists, infographics ---- */
+.wc-tutorials { position: relative; display: inline-block; }
+.wc-tutorials > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px; border: 2px solid #202322; border-radius: 999px; background: #e5f570; color: #202322; font-weight: 700; }
+.wc-tutorials > summary::-webkit-details-marker { display: none; }
+.wc-tutorials > summary:focus-visible { outline: 3px solid #ff927c; outline-offset: 2px; }
+.wc-tutorials[open] { z-index: 30; }
+.wc-tut-pop { position: absolute; left: 0; top: 52px; width: min(420px, calc(100vw - 40px)); max-height: 65vh; overflow: auto; padding: 14px 10px 8px; background: #fff; border: 2px solid #202322; border-radius: 10px; box-shadow: 6px 6px 0 #202322; box-sizing: border-box; text-align: left; }
+.wc-tut-pop p { margin: 0 6px 8px; font-size: 14px; color: #455349; }
+.wc-tut-pop ul { list-style: none; margin: 0; padding: 0; }
+.wc-tutorials li a { display: block; padding: 9px 8px; border-bottom: 1px solid #e3e6e1; color: #202322; text-decoration: none; font-size: 15px; }
+.wc-tutorials li a:hover, .wc-tutorials li a:focus-visible { background: #f2f5e0; }
+.wc-tutorials li small { color: #6b726d; }
+.wc-tutorials .tut-all a { font-weight: 700; border-bottom: 0; }
+.studio-actions .wc-tutorials { vertical-align: middle; }
+.wc-video-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0 0; }
+.wc-step .columns { margin-top: 22px; }
+.wc-h { font-size: 26px; margin: 34px 0 6px; }
+.wc-steps { list-style: none; counter-reset: wcs; margin: 14px 0 0; padding: 0; display: grid; gap: 22px; }
+.wc-steps > li { counter-increment: wcs; background: #fff; border: 1px solid var(--line); border-left: 6px solid #e5f570; padding: 18px 20px; }
+.wc-steps h3 { margin: 0 0 6px; font-size: 19px; display: flex; gap: 10px; align-items: baseline; }
+.wc-steps h3::before { content: counter(wcs); background: #202322; color: #e5f570; font-size: 13px; border-radius: 999px; padding: 4px 9px; }
+.wc-steps p { margin: 0 0 12px; }
+.wc-steps img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.studio-guide .panel dl { margin: 0; } .studio-guide .panel dt { font-weight: 700; margin-top: 10px; } .studio-guide .panel dd { margin: 2px 0 0; }
+.wc-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 10px; }
+.wc-assets { background: #fff; border: 1px solid var(--line); border-top: 4px solid #e5f570; padding: 24px; margin: 28px 0; }
+.wc-assets h2 { margin: 6px 0 8px; }
+.wc-info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 10px 0 30px; }
+.wc-info-grid figure { margin: 0; background: #fff; border: 1px solid var(--line); }
+.wc-info-grid img { display: block; width: 100%; height: auto; }
+.wc-info-grid figcaption { padding: 10px 14px; font-weight: 700; }
+.wc-wireframe { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px; align-items: center; margin: 34px 0; }
+.wc-wireframe img { width: 100%; height: auto; border: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .wc-info-grid, .wc-wireframe { grid-template-columns: 1fr; }
+  .studio-guide .columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .wc-video-bar { position: relative; }
+  .wc-video-bar .wc-tutorials { position: static; }
+  .wc-video-bar .wc-tut-pop { left: 0; right: 0; width: auto; top: calc(100% + 8px); }
+}

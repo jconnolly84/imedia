@@ -1,17 +1,16 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>WebCraft Build Guide | R097 | iMedia Genius</title>
-  <meta name="description" content="Fifteen short video steps for building your OCR Creative iMedia R097 website in WebCraft, from Canva graphics to a finished site.">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="style.css" />
+  <title>Build your website in WebCraft · iMedia Genius</title>
+  <meta name="description" content="Build your R097 website in WebCraft, one short video step at a time." />
+  <link rel="stylesheet" href="style.css?v=wc2" />
   <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="stylesheet" href="../assets/css/studio.css">
 <script defer src="../assets/js/lucide.min.js"></script>
-<script defer src="../assets/js/studio.js"></script>
+<script defer src="../assets/js/studio.js?v=wc2"></script>
+<script defer src="tutorials-menu.js"></script>
 <link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#202322">
@@ -19,36 +18,14 @@
 <body class="studio-site studio-guide dw-home" data-course="r097" data-studio-mode="guide" data-root="../">
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="iMedia Genius – Creating a Website with WebCraft">
+    <a class="brand" href="index.html" aria-label="iMedia Genius – Build your website in WebCraft">
       <img class="brand-logo" src="../assets/img/brand/imedia-genius-mark.svg" alt="iMedia Genius" />
       <div class="brand-divider"></div>
-      <div class="brand-text">
-        <span class="brand-name">iMedia Genius</span>
-        <span class="brand-sub-text">Creating a Website with WebCraft</span>
-      </div>
+      <div class="brand-text"><span class="brand-name">iMedia Genius</span><span class="brand-sub-text">Build your website in WebCraft</span></div>
     </a>
     <nav class="nav" aria-label="Site">
-      <span class="jump-label">Jump to topic</span>
-      <select id="pageSelect" onchange="window.location.href = this.value;">
-        <option value="index.html" selected>Home / Overview</option>
-        <option value="pages/chatgpt-components.html">Using ChatGPT</option>
-        <option value="pages/01-banner.html">Step 1: Making the Banner</option>
-        <option value="pages/02-saving-graphics.html">Step 2: Saving Graphics from Canva</option>
-        <option value="pages/03-buttons.html">Step 3: Creating Website Buttons in Canva</option>
-        <option value="pages/04-setup.html">Step 4: Setting up WebCraft</option>
-        <option value="pages/05-structure.html">Step 5: HTML Layout / Structure</option>
-        <option value="pages/06-template.html">Step 6: Creating a Template HTML Page</option>
-        <option value="pages/07-pages.html">Step 7: Setting up Website Pages</option>
-        <option value="pages/08-text-images.html">Step 8: Adding Text</option>
-        <option value="pages/09-more-media.html">Step 9: Adding Images</option>
-        <option value="pages/10-youtube-video.html">Step 10: Adding a YouTube Video</option>
-        <option value="pages/11-mp4-video.html">Step 11: Embed an MP4 Video Exported from Canva</option>
-        <option value="pages/12-map.html">Step 12: Adding a Map</option>
-        <option value="pages/13-form.html">Step 13: Adding a Data Capture Form</option>
-        <option value="pages/14-extra-1.html">Step 14: Adding an HTML Gallery to a Website</option>
-        <option value="pages/15-extra-2.html">Step 15: Building a Whole Website in Canva</option>
-      </select>
-      <a class="login-btn" href="https://imediagenius.web.app/">Login</a>
+      <span class="jump-label">Jump to step</span>
+      <select id="pageSelect" onchange="window.location.href = this.value;"><option value="index.html" selected>Home / Overview</option><option value="pages/00-start-your-site.html">Step 1: Start Your Site</option><option value="pages/01-template-page.html">Step 2: Create a Template Page</option><option value="pages/02-set-up-pages.html">Step 3: Set Up Your Pages from the Template</option><option value="pages/03-add-text.html">Step 4: Add Text to Your Pages</option><option value="pages/04-add-images.html">Step 5: Add Images to Your Pages</option><option value="pages/05-add-videos.html">Step 6: Add Videos: MP4 and YouTube</option><option value="pages/06-add-audio.html">Step 7: Embed an MP3 Audio File</option><option value="pages/07-add-a-map.html">Step 8: Add a Map</option><option value="pages/08-contact-form.html">Step 9: Add a Contact Form</option><option value="pages/09-image-gallery.html">Step 10: Add an Image Gallery</option><option value="pages/10-interactive-feature.html">Step 11: Add an Interactive Feature (an AI-made Quiz)</option><option value="pages/11-check-test-save.html">Step 12: Check, Test and Save Your Site</option></select>
     </nav>
   </div>
 </header>
@@ -57,46 +34,45 @@
 <div class="practice-notice" role="note"><strong>Skills practice resource.</strong> These guides support teaching and mock projects. They are not a guide to any live OCR set assignment. During your assessed NEA, follow only your teacher's instructions and the OCR set assignment.</div>
     <section class="studio-hero dw-hero" aria-labelledby="guideTitle">
       <div class="studio-hero-copy">
-        <span class="studio-eyebrow">R097 / WebCraft build guide</span>
-        <h1 id="guideTitle">Build your site,<br><em>one step at a time.</em></h1>
-        <p>Fifteen short video steps take you from Canva graphics to a finished, working website in WebCraft.</p>
-        <div class="studio-actions"><a class="studio-button" href="pages/01-banner.html">Start with step 1 <span data-icon="arrow"></span></a><a class="studio-button secondary" href="#setup">Do the setup first</a></div>
+        <span class="studio-eyebrow">R097 / Website building guide</span>
+        <h1 id="guideTitle">Build your website<br><em>in WebCraft.</em></h1>
+        <p>Twelve short video steps take you from an empty folder to a finished, tested interactive digital media product (IDMP): a website that runs from your own computer. It is kept on your computer for your project; it is not published online.</p>
+        <div class="studio-actions"><a class="studio-button" href="pages/00-start-your-site.html">Start with step 1 <span data-icon="arrow"></span></a><a class="studio-button secondary wc-open" href="https://jconnolly84.github.io/webcraft/" target="_blank" rel="noopener">Open WebCraft <span data-icon="arrow"></span></a></div>
       </div>
     </section>
-    <div class="studio-meta-strip"><span><strong>15</strong> video steps</span><span>Watch 30–60 seconds</span><span>Pause. Build. Repeat.</span><span>Save and preview often</span></div>
+    <div class="studio-meta-strip"><span><strong>12</strong> video steps</span><span>About a minute each</span><span>Watch. Pause. Do.</span><span>One example site: Bean There café</span></div>
+    <div class="wc-video-bar wc-home-tuts"><strong>All 12 videos:</strong> <details class="wc-tutorials"><summary>Tutorials <span aria-hidden="true">&#9662;</span></summary><div class="wc-tut-pop"><p>Each video opens in a new tab, so you can watch, pause and do it in WebCraft.</p><ul><li><a href="https://www.youtube.com/watch?v=WB4zRy8UYjc&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">1. Start Your Site <small>1:19</small></a></li><li><a href="https://www.youtube.com/watch?v=GeztvIjXM1U&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">2. Create a Template Page <small>1:21</small></a></li><li><a href="https://www.youtube.com/watch?v=Z4jUAP8HMoI&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">3. Set Up Your Pages from the Template <small>1:12</small></a></li><li><a href="https://www.youtube.com/watch?v=ccpsnlgdgSk&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">4. Add Text to Your Pages <small>1:05</small></a></li><li><a href="https://www.youtube.com/watch?v=E3ZcldV9pug&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">5. Add Images to Your Pages <small>0:57</small></a></li><li><a href="https://www.youtube.com/watch?v=dYsBS-3S8c0&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">6. Add Videos: MP4 and YouTube <small>1:02</small></a></li><li><a href="https://www.youtube.com/watch?v=Vz2q-deUt8s&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">7. Embed an MP3 Audio File <small>0:51</small></a></li><li><a href="https://www.youtube.com/watch?v=lRYsj4e00Ow&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">8. Add a Map <small>0:50</small></a></li><li><a href="https://www.youtube.com/watch?v=g5yzf2o0FTo&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">9. Add a Contact Form <small>0:50</small></a></li><li><a href="https://www.youtube.com/watch?v=0s6b21fJf3M&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">10. Add an Image Gallery <small>0:48</small></a></li><li><a href="https://www.youtube.com/watch?v=O7yiPZIWkPQ&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">11. Add an Interactive Feature (an AI-made Quiz) <small>1:13</small></a></li><li><a href="https://www.youtube.com/watch?v=t5qzq_aDPOQ&amp;list=PLPtVOZf5tU90" target="_blank" rel="noopener">12. Check, Test and Save Your Site <small>1:10</small></a></li><li class="tut-all"><a href="https://www.youtube.com/playlist?list=PLPtVOZf5tU90" target="_blank" rel="noopener">All WebCraft tutorials on YouTube</a></li></ul></div></details></div>
 
-    <section class="dw-setup-grid" aria-label="Before you start">
-      <figure class="dw-setup-card"><figcaption><span class="studio-label">01 / Before you start</span><h2>Get your assets ready.</h2><p>Export your banner, buttons and images from Canva and save them into <strong>img/</strong>.</p></figcaption></figure>
-      <figure class="dw-setup-card"><figcaption><span class="studio-label">02 / Before you start</span><h2>Set up your workspace.</h2><p>Dock your panels, reset the workspace if needed, and work in <strong>Design</strong> view, not Live View.</p></figcaption></figure>
-      <figure class="dw-setup-card"><figcaption><span class="studio-label">03 / Every step</span><h2>Watch. Pause. Do.</h2><p>Watch 30–60 seconds, pause, build that part, then repeat. Split your screen so you can see the video and WebCraft together.</p></figcaption></figure>
+    <section class="wc-assets" aria-labelledby="assetsTitle">
+      <div><span class="studio-label">Before you start</span><h2 id="assetsTitle">Make your assets first.</h2>
+      <p>Your logo, buttons and banner are made before you build the site. Make them in <a href="https://jconnolly84.github.io/photocraft/" target="_blank" rel="noopener">PhotoCraft</a> or <a href="https://jconnolly84.github.io/vectorcraft/" target="_blank" rel="noopener">VectorCraft</a> (both free, with step-by-step videos: <a href="../r094/11-creating-the-product.html">PhotoCraft tutorials</a> · <a href="../r094/09-creating-the-logo.html">VectorCraft tutorials</a>), or in Canva if you prefer. Export PNG or JPG, give each file a sensible name and save it into your site's <strong>images</strong> folder. All our free tools: <a href="../tools/index.html">iMedia Genius tools</a>.</p></div>
     </section>
 
-    <section class="studio-content-band" id="setup" aria-labelledby="setupTitle">
-      <div>
-        <span class="studio-label" style="color:#c6d3ca">Essential WebCraft setup</span>
-        <h2 id="setupTitle">Do this first,<br>every lesson.</h2>
-        <p>Most “broken” websites come from skipping this setup. Two minutes here saves you a lesson of missing images and dead links.</p>
-        <blockquote>Most common fix: define your site, then switch to Design view.</blockquote>
-      </div>
-      <div>
-        <ol>
-          <li><strong>Define your site.</strong> Site → New Site… Give it a name, then choose your project folder (the one containing <strong>index.html</strong>, <strong>style.css</strong> and <strong>img/</strong>) as the Local Site Folder. Save.</li>
-          <li><strong>Dock the Properties panel.</strong> Window → Properties, then drag the bar until it snaps into the workspace, usually along the bottom.</li>
-          <li><strong>Use a standard workspace.</strong> If your panels are messy: Window → Workspace Layout → Reset.</li>
-          <li><strong>Switch to Design view.</strong> Choose <strong>Design</strong> at the top of the document window and turn off Live View.</li>
-        </ol>
-      </div>
+    <section class="wc-info-grid" aria-label="How to use this guide">
+      <figure><img src="img/get-your-assets-ready.png" alt="Get your assets ready: one site folder with images, audio, video and fonts folders; lowercase file names with hyphens; JPG for photos, PNG for graphics, MP4 video and MP3 sound, kept small for the web." loading="lazy" width="1600" height="1000"><figcaption>Get your assets ready</figcaption></figure>
+      <figure><img src="img/set-up-webcraft.png" alt="Set up WebCraft: open your site folder, make your template page, stay in Simple mode with Design view, save often, and use Check my site before you finish." loading="lazy" width="1600" height="1000"><figcaption>Set up WebCraft</figcaption></figure>
+      <figure><img src="img/watch-pause-do.png" alt="Watch. Pause. Do. Open a tutorial from the Tutorials list (it opens in a new tab), watch one step, pause, do it in WebCraft, then repeat." loading="lazy" width="1600" height="1000"><figcaption>Watch. Pause. Do.</figcaption></figure>
     </section>
 
     <section id="steps" aria-labelledby="stepsTitle">
-      <div class="studio-section-heading"><div><span class="studio-label">The build, step by step</span><h2 id="stepsTitle">From Canva to browser.</h2><p>Each step has a video, a checklist, common mistakes and a self-check.</p></div></div>
-      <div class="studio-journey dw-journey"><section class="studio-stage"><div class="studio-stage-head"><span>01</span><h3>Prepare your graphics</h3></div><p>Design and export the banner, images and buttons in Canva.</p><a class="studio-lesson-link dw-step" href="pages/01-banner.html"><span>01</span><span><strong>Making the Banner</strong><small>Tip: Keep the banner width consistent (1200–1600px). Export PNG for graphics, JPG for photos.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/02-saving-graphics.html"><span>02</span><span><strong>Saving Graphics from Canva</strong><small>Tip: Use clear names like <strong>logo.png</strong>. Avoid spaces in file names.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/03-buttons.html"><span>03</span><span><strong>Creating Website Buttons in Canva</strong><small>Tip: Make all buttons the same size. Check contrast so text is readable.</small></span><span data-icon="arrow"></span></a></section><section class="studio-stage"><div class="studio-stage-head"><span>02</span><h3>Build in WebCraft</h3></div><p>Define the site, build a template and fill your pages.</p><a class="studio-lesson-link dw-step" href="pages/04-setup.html"><span>04</span><span><strong>Setting up WebCraft</strong><small>Tip: If something is “broken”, the site usually isn’t defined or you’re in Live View.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/05-structure.html"><span>05</span><span><strong>HTML Layout / Structure</strong><small>Tip: Keep content inside a container so it doesn’t stretch too wide.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/06-template.html"><span>06</span><span><strong>Creating a Template HTML Page</strong><small>Tip: Copy the template to create new pages. Don’t start from scratch each time.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/07-pages.html"><span>07</span><span><strong>Setting up Website Pages</strong><small>Tip: Use simple names: <strong>about.html</strong>, <strong>gallery.html</strong>, <strong>contact.html</strong>.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/08-text-images.html"><span>08</span><span><strong>Adding Text</strong><small>Tip: Use headings (H2/H3) and white space. Keep paragraphs short.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/09-more-media.html"><span>09</span><span><strong>Adding Images</strong><small>Tip: Resize images before importing, and add alt text for accessibility.</small></span><span data-icon="arrow"></span></a></section><section class="studio-stage"><div class="studio-stage-head"><span>03</span><h3>Add media &amp; features</h3></div><p>Embed video, maps, forms and a gallery, then polish.</p><a class="studio-lesson-link dw-step" href="pages/10-youtube-video.html"><span>10</span><span><strong>Adding a YouTube Video</strong><small>Tip: Use the embed iframe code, not the normal YouTube URL.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/11-mp4-video.html"><span>11</span><span><strong>Embed an MP4 Video Exported from Canva</strong><small>Tip: 720p is usually enough. Large MP4s load slowly.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/12-map.html"><span>12</span><span><strong>Adding a Map</strong><small>Tip: Choose a useful zoom level and check it doesn’t overflow on a phone.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/13-form.html"><span>13</span><span><strong>Adding a Data Capture Form</strong><small>Tip: Only collect what you need, and test your form properly.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/14-extra-1.html"><span>14</span><span><strong>Adding an HTML Gallery to a Website</strong><small>Tip: Keep thumbnails the same size so the grid lines up neatly.</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/15-extra-2.html"><span>15</span><span><strong>Building a Whole Website in Canva</strong><small>Tip: Keep a backup, and make sure your homepage is called <strong>index.html</strong>.</small></span><span data-icon="arrow"></span></a></section></div>
+      <div class="studio-section-heading"><div><span class="studio-label">The build, step by step</span><h2 id="stepsTitle">From empty folder to finished site.</h2><p>Each step has its video, the steps with screenshots, a check list, Project Log evidence and common problems.</p></div></div>
+      <div class="studio-journey dw-journey"><section class="studio-stage"><div class="studio-stage-head"><span>01</span><h3>Set up your site</h3></div><p>Folder, template page and your pages.</p><a class="studio-lesson-link dw-step" href="pages/00-start-your-site.html"><span>01</span><span><strong>Start Your Site</strong><small>Make the site folder, name files sensibly and open it in WebCraft. · 1:19</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/01-template-page.html"><span>02</span><span><strong>Create a Template Page</strong><small>Header with your logo, a navigation bar, a footer and one house style. · 1:21</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/02-set-up-pages.html"><span>03</span><span><strong>Set Up Your Pages from the Template</strong><small>Use your wireframe to make each page, then link the navigation bar. · 1:12</small></span><span data-icon="arrow"></span></a></section><section class="studio-stage"><div class="studio-stage-head"><span>02</span><h3>Add your content</h3></div><p>Text, pictures, video and sound.</p><a class="studio-lesson-link dw-step" href="pages/03-add-text.html"><span>04</span><span><strong>Add Text to Your Pages</strong><small>Headings, paragraphs and lists, styled with your brand fonts and colours. · 1:05</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/04-add-images.html"><span>05</span><span><strong>Add Images to Your Pages</strong><small>Image blocks, alt text, sizes, and pictures side by side in columns. · 0:57</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/05-add-videos.html"><span>06</span><span><strong>Add Videos: MP4 and YouTube</strong><small>Your own MP4 with the Video file block, and online videos with the YouTube block. · 1:02</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/06-add-audio.html"><span>07</span><span><strong>Embed an MP3 Audio File</strong><small>Add a sound player with the Audio block, with a caption. · 0:51</small></span><span data-icon="arrow"></span></a></section><section class="studio-stage"><div class="studio-stage-head"><span>03</span><h3>Add features, then test</h3></div><p>Map, form, gallery, an interactive part, then check and test.</p><a class="studio-lesson-link dw-step" href="pages/07-add-a-map.html"><span>08</span><span><strong>Add a Map</strong><small>Type a postcode and WebCraft shows the place on a map. · 0:50</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/08-contact-form.html"><span>09</span><span><strong>Add a Contact Form</strong><small>A Form block with clear labels and a send button. · 0:50</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/09-image-gallery.html"><span>10</span><span><strong>Add an Image Gallery</strong><small>A grid of thumbnails that open big, with Back and Next. · 0:48</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/10-interactive-feature.html"><span>11</span><span><strong>Add an Interactive Feature (an AI-made Quiz)</strong><small>Ask an AI for one part, paste it into Add code (from AI) and test it. · 1:13</small></span><span data-icon="arrow"></span></a><a class="studio-lesson-link dw-step" href="pages/11-check-test-save.html"><span>12</span><span><strong>Check, Test and Save Your Site</strong><small>Check my site, test every screen size and from your folder, and keep a backup. · 1:10</small></span><span data-icon="arrow"></span></a></section></div>
     </section>
 
-    <section class="studio-resource-band"><div><span class="studio-label">Need a component?</span><h2>Using ChatGPT safely.</h2><p>Generate small, tidy HTML and CSS components, then paste them into WebCraft properly.</p></div><a class="studio-button secondary" href="pages/chatgpt-components.html">Open the ChatGPT guide <span data-icon="arrow"></span></a></section>
-    <section class="studio-resource-band"><div><span class="studio-label">Before you submit</span><h2>Keep it together. Keep it working.</h2><p>Keep pages, CSS and images in one folder. Click every link before you submit. No spaces in file names: use dashes.</p></div><a class="studio-button secondary" href="../r097/index.html">Back to the R097 project <span data-icon="arrow"></span></a></section>
+    <section class="wc-wireframe" aria-labelledby="wfTitle">
+      <div><span class="studio-label">The example site</span><h2 id="wfTitle">Bean There café.</h2><p>The videos build one example site: Home, Menu, Gallery, Find us and Contact. Plan yours with a wireframe like this before step 2.</p></div>
+      <img src="img/steps/w02-s1.jpg" alt="Wireframe of the Bean There site: a Home page (index.html) linking to Menu, Gallery, Find us and Contact pages; every page has a header with the logo, a navigation bar and a footer." loading="lazy" width="1100" height="619">
+    </section>
 
-    <footer class="site-footer">iMedia Genius / R097 WebCraft build guide<p class="footer-links"><a href="../privacy-policy.html">Privacy Policy</a><a href="../cookie-notice.html">Cookie Notice</a><a href="../terms-of-service.html">Terms of Service</a><a href="../help.html">Help</a></p><p>Use the video, pause often, then build.</p><p>These are skills-practice resources for teaching and mock projects. This site is not affiliated with or endorsed by OCR.</p></footer>
+    <section class="studio-resource-band" id="ai"><div><span class="studio-label">Using AI safely</span><h2>AI can help. You stay in charge.</h2>
+      <p>You can ask an AI tool your school allows for one small part of a page, such as a quiz (see <a href="pages/10-interactive-feature.html">step 11</a>). Never share personal details in a prompt. Ask for one part with HTML, CSS and JavaScript together and no links to other websites. Paste it into WebCraft's <strong>Add code (from AI)</strong> block, read what it tidied, test it, and say in your project which parts the AI made.</p></div>
+      <a class="studio-button secondary" href="pages/10-interactive-feature.html">Open step 11 <span data-icon="arrow"></span></a></section>
+    <section class="studio-resource-band"><div><span class="studio-label">Before you hand in</span><h2>Keep it together. Keep it working.</h2><p>Keep every page and file inside your site folder. Click every link from the folder version. Keep a .zip backup.</p></div><a class="studio-button secondary" href="../r097/index.html">Back to the R097 project <span data-icon="arrow"></span></a></section>
+<footer class="footer">
+  iMedia Genius / Build your website in WebCraft · Watch a step, pause, then do it.
+<p class="footer-links"><a href="../privacy-policy.html">Privacy Policy</a><a href="../cookie-notice.html">Cookie Notice</a><a href="../terms-of-service.html">Terms of Service</a><a href="../help.html">Help</a></p>
+<p>Skills-practice resources for teaching and mock projects. Not affiliated with or endorsed by OCR.</p>
+</footer>
   </main>
 </body>
 </html>

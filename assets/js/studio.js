@@ -57,9 +57,9 @@
     const steps = [...select.options].map(o => ({ href: o.value, file: o.value.split('/').pop(), label: o.textContent.trim() }));
     const groups = [
       ['Start here', s => !/^Step/.test(s.label)],
-      ['Prepare your graphics', s => /^Step [1-3]:/.test(s.label)],
-      ['Build in WebCraft', s => /^Step [4-9]:/.test(s.label)],
-      ['Add media & features', s => /^Step 1[0-5]:/.test(s.label)]
+      ['Set up your site', s => /^Step [1-3]:/.test(s.label)],
+      ['Add your content', s => /^Step [4-7]:/.test(s.label)],
+      ['Add features, then test', s => /^Step ([89]|1[0-9]):/.test(s.label)]
     ];
     const link = s => {
       const match = s.label.match(/^Step (\d+):\s*(.*)$/);
@@ -86,7 +86,7 @@
       const h1 = document.createElement('h1'); h1.innerHTML = heading.innerHTML.replace(/^Step \d+:\s*/, ''); heading.replaceWith(h1);
       const eyebrow = document.createElement('span'); eyebrow.className = 'studio-eyebrow';
       const n = stepMatch && stepMatch.match(/^Step (\d+)/);
-      eyebrow.textContent = 'Website building guide' + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of 15' : '');
+      eyebrow.textContent = 'Website building guide' + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of ' + steps.filter(x => /^Step \d+:/.test(x.label)).length : '');
       h1.before(eyebrow);
     }
     const layout = document.createElement('div');
