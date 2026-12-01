@@ -163,3 +163,6 @@
 /* Collapsed alternative-software resources (R094 tidy, 1 Dec 2026) */
 details.alt-software > summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style-position: inside; }
 details.alt-software[open] > summary { margin-bottom: 12px; }
+.alt-video { max-width: 640px; margin: 4px 0 18px; }
+.alt-video h4 { margin: 0 0 8px; font-size: 1rem; }
+.alt-video h4 small { font-weight: 400; color: #5a605c; }
