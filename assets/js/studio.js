@@ -15,7 +15,7 @@
   nav.setAttribute('aria-label', 'Course navigation');
   nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><a class="studio-support" href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=header_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" title="Classfolio: the teaching platform behind iMedia Genius" aria-label="Supported by Classfolio (opens in a new tab)"><small>Supported by</small><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="115" height="23"></a><div class="studio-course-tabs">' +
     [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r097', 'IDMP', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
-    '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>iMedia Tools</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
+    '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>Tools &amp; Guides</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
   body.prepend(nav);
   const support = document.createElement('div');
   support.className = 'studio-support-footer';
@@ -25,6 +25,7 @@
   const home = body.classList.contains('studio-home') || body.classList.contains('studio-course-home');
   const breadcrumb = document.createElement('div');
   breadcrumb.className = 'studio-breadcrumb';
+  const guideName = body.dataset.guideName || 'Website building guide';
   function crumbs(items) { return items.map(([label, href]) => href ? '<a href="' + href + '">' + escapeHtml(label) + '</a>' : '<span>' + escapeHtml(label) + '</span>').join(icon('chevron')); }
 
   if (mode) {
@@ -36,8 +37,8 @@
       const exam = !document.querySelector('body > .app');
       trail.push(['R093', root + 'index.html'], exam ? ['Exam practice', root + 'index.html#miniExamsCollapsible'] : ['Revision games', root + 'index.html#gamesCollapsible'], [pageTitle]);
     }
-    else if (mode === 'guide') { trail.push(['R097', root + 'r097/index.html'], ['Website building guide', body.classList.contains('dw-home') ? null : root + 'r097-webcraft/index.html']); if (!body.classList.contains('dw-home')) trail.push([pageTitle]); }
-    else if (mode === 'tools') trail.push(['iMedia Tools']);
+    else if (mode === 'guide') { trail.push([(course || 'r097').toUpperCase(), root + (course || 'r097') + '/index.html'], [guideName, body.classList.contains('dw-home') ? null : root + (body.dataset.guideHome || 'r097-webcraft/index.html')]); if (!body.classList.contains('dw-home')) trail.push([pageTitle]); }
+    else if (mode === 'tools') trail.push(['Tools & Guides']);
     else trail.push([pageTitle]);
     breadcrumb.innerHTML = crumbs(trail);
     nav.after(breadcrumb);
@@ -55,12 +56,11 @@
     if (!select || !main) return;
     const current = decodeURIComponent(location.pathname.split('/').pop()) || 'index.html';
     const steps = [...select.options].map(o => ({ href: o.value, file: o.value.split('/').pop(), label: o.textContent.trim() }));
-    const groups = [
-      ['Start here', s => !/^Step/.test(s.label)],
-      ['Set up your site', s => /^Step [1-3]:/.test(s.label)],
-      ['Add your content', s => /^Step [4-7]:/.test(s.label)],
-      ['Add features, then test', s => /^Step ([89]|1[0-9]):/.test(s.label)]
-    ];
+    // Step groups: data-guide-stages='[["Name", firstStep, lastStep], ...]' on <body>; defaults to the WebCraft guide.
+    let stages = [['Set up your site', 1, 3], ['Add your content', 4, 7], ['Add features, then test', 8, 19]];
+    try { if (body.dataset.guideStages) stages = JSON.parse(body.dataset.guideStages); } catch (e) {}
+    const stepNo = s => { const m = s.label.match(/^Step (\d+):/); return m ? Number(m[1]) : 0; };
+    const groups = [['Start here', s => !/^Step/.test(s.label)]].concat(stages.map(([name, a, b]) => [name, s => stepNo(s) >= a && stepNo(s) <= b]));
     const link = s => {
       const match = s.label.match(/^Step (\d+):\s*(.*)$/);
       const num = match ? String(match[1]).padStart(2, '0') : (s.file === 'index.html' ? icon('book') : icon('sparkles'));
@@ -70,7 +70,7 @@
     const aside = document.createElement('aside');
     aside.className = 'studio-lesson-sidebar';
     aside.setAttribute('aria-label', 'Build guide steps');
-    aside.innerHTML = '<a href="' + root + 'r097/index.html" class="studio-label">R097 / Project overview</a>' + groups.map(([name, test]) => '<span class="studio-label">' + name + '</span>' + steps.filter(test).map(link).join('')).join('');
+    aside.innerHTML = '<a href="' + root + (course || 'r097') + '/index.html" class="studio-label">' + (course || 'r097').toUpperCase() + ' / Project overview</a>' + groups.map(([name, test]) => '<span class="studio-label">' + name + '</span>' + steps.filter(test).map(link).join('')).join('');
     const content = document.createElement('div');
     content.className = 'studio-lesson-body';
     const footer = main.querySelector(':scope > footer, :scope > .footer');
@@ -86,7 +86,7 @@
       const h1 = document.createElement('h1'); h1.innerHTML = heading.innerHTML.replace(/^Step \d+:\s*/, ''); heading.replaceWith(h1);
       const eyebrow = document.createElement('span'); eyebrow.className = 'studio-eyebrow';
       const n = stepMatch && stepMatch.match(/^Step (\d+)/);
-      eyebrow.textContent = 'Website building guide' + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of ' + steps.filter(x => /^Step \d+:/.test(x.label)).length : '');
+      eyebrow.textContent = guideName + (n ? ' / Step ' + n[1].padStart(2, '0') + ' of ' + steps.filter(x => /^Step \d+:/.test(x.label)).length : '');
       h1.before(eyebrow);
     }
     const layout = document.createElement('div');
