@@ -106,3 +106,12 @@
   .wc-video-bar .wc-tutorials { position: static; }
   .wc-video-bar .wc-tut-pop { left: 0; right: 0; width: auto; top: calc(100% + 8px); }
 }
+
+/* Page wireframes (guide home + step 2) */
+.wc-wireframes { margin: 34px 0; }
+.wc-wf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin: 16px 0 8px; }
+.wc-wf-grid figure { margin: 0; background: #fff; border: 1px solid var(--line, #d9dcd6); border-radius: 10px; padding: 10px; }
+.wc-wf-grid img { width: 100%; height: auto; display: block; border-radius: 6px; }
+.wc-wf-grid a:focus-visible img { outline: 3px solid #e5f570; outline-offset: 2px; }
+.wc-wf-grid figcaption { margin-top: 8px; font-size: 15px; display: flex; justify-content: space-between; gap: 8px; }
+.wc-wf-grid code { font-size: 13px; color: #5a605c; }
