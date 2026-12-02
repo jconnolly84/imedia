@@ -455,3 +455,8 @@ html.spec-modal-open { overflow: hidden; }
 .studio-install svg { flex-shrink: 0; }
 .studio-install-tip { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
 .studio-install-tip[hidden] { display: none; }
+/* Home: four route cards (the 4th links the free creative tools) */
+.studio-route-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.studio-route-grid.four .studio-route:nth-child(4) { background: #f2f8d0; }
+@media(max-width: 1050px) { .studio-route-grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media(max-width: 760px) { .studio-route-grid.four { grid-template-columns: 1fr; } }
