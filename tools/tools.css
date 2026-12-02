@@ -20,6 +20,7 @@
 .tile-web { left: 1%; top: 49%; transform: rotate(-4deg); z-index: 5; }
 .tile-film { left: 66%; top: 46%; transform: rotate(7deg); z-index: 6; }
 .tile-ani { left: 71%; top: 1%; transform: rotate(5deg); z-index: 3; background: #d8b800; }
+.tile-kapow { left: 50%; top: 40%; transform: rotate(-6deg); z-index: 8; }
 .tools-hero:hover .tile-photo { transform: rotate(-12deg) translateY(-6px); }
 .tools-hero:hover .tile-vector { transform: rotate(2deg) translateY(-10px); }
 .tools-hero:hover .tile-voice { transform: rotate(15deg) translateY(-6px); }
@@ -27,6 +28,7 @@
 .tools-hero:hover .tile-web { transform: rotate(-6deg) translateY(-8px); }
 .tools-hero:hover .tile-film { transform: rotate(10deg) translateY(-8px); }
 .tools-hero:hover .tile-ani { transform: rotate(8deg) translateY(-8px); }
+.tools-hero:hover .tile-kapow { transform: rotate(-9deg) translateY(-8px); }
 .tools-strip { background: #ffd25e; }
 
 /* Tool cards */
@@ -39,6 +41,7 @@
 .tool-web { --tool: #1f7a4d; --tool-soft: #e3f1e9; }
 .tool-film { --tool: #6b4fd8; --tool-soft: #eee9fd; }
 .tool-ani { --tool: #8a6d00; --tool-soft: #faf3d2; }
+.tool-kapow { --tool: #c8232d; --tool-soft: #fde7e8; }
 .tool-logo { width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14); }
 .tool-voice .tool-logo { background: #24123f; }
 .tool-convert .tool-logo { background: #1c1a17; }
@@ -64,7 +67,8 @@
   .studio-site .tools-hero h1 { font-size: 36px; }
   .tools-hero-art { height: 150px; order: -1; margin-bottom: 8px; }
   .tools-tile { width: 92px; height: 92px; }
-  .tile-photo { left: 0; top: 22%; } .tile-vector { left: 13%; top: 2%; } .tile-web { left: 26%; top: 30%; } .tile-voice { left: 39%; top: 6%; } .tile-convert { left: 52%; top: 28%; } .tile-film { left: 65%; top: 4%; } .tile-ani { left: 78%; top: 26%; }
+  .tools-tile { width: 84px; height: 84px; }
+  .tile-photo { left: 0; top: 22%; } .tile-vector { left: 11%; top: 2%; } .tile-web { left: 22%; top: 30%; } .tile-voice { left: 33%; top: 6%; } .tile-convert { left: 44%; top: 28%; } .tile-film { left: 55%; top: 4%; } .tile-ani { left: 66%; top: 26%; } .tile-kapow { left: 77%; top: 4%; }
   .tool-card { grid-template-columns: 1fr; gap: 16px; padding: 22px 20px; }
   .tool-logo { width: 72px; height: 72px; }
   .tool-body h3 { font-size: 27px; }
