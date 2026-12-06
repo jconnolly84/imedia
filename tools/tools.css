@@ -42,6 +42,7 @@
 .tool-vector { --tool: #e8573f; --tool-soft: #fdebe7; }
 .tool-voice { --tool: #7a3fd1; --tool-soft: #f1e9fc; }
 .tool-convert { --tool: #0f8f7d; --tool-soft: #e0f4f0; }
+.tool-dj { --tool: #1286b8; --tool-soft: #e2f3fb; }
 .tool-web { --tool: #1f7a4d; --tool-soft: #e3f1e9; }
 .tool-film { --tool: #6b4fd8; --tool-soft: #eee9fd; }
 .tool-ani { --tool: #8a6d00; --tool-soft: #faf3d2; }
@@ -51,6 +52,7 @@
 .tool-logo { width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14); }
 .tool-voice .tool-logo { background: #24123f; }
 .tool-convert .tool-logo { background: #1c1a17; }
+.tool-dj .tool-logo { background: #0b0d12; }
 .tool-body h3 { font-size: 32px; margin: 0 0 8px; }
 .tool-body .studio-label { color: var(--tool); }
 .tool-lead { font-size: 15px; color: #3f4a43; max-width: 720px; margin: 0 0 18px; }
