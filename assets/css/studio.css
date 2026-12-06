@@ -463,3 +463,11 @@ html.spec-modal-open { overflow: hidden; }
 @media(max-width: 760px) { .studio-route-grid.four { grid-template-columns: 1fr; } }
 /* Home: keep the four hero buttons on one row on wide screens (they may run past the text column, over the photo) */
 @media(min-width: 1200px) { .studio-home .studio-hero .studio-actions { width: max-content; flex-wrap: nowrap; } }
+/* Homepage: slim full-width route card under the four routes (Revision guides). */
+.studio-route-grid .studio-route-wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 28px; padding: 18px 23px; background: #fff; }
+.studio-route-wide .studio-route-top { margin: 0; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 150px; }
+.studio-route-wide .studio-route-copy { flex: 1; }
+.studio-route-wide h2 { margin-bottom: 4px; font-size: 21px; }
+.studio-route-wide p { margin: 0; }
+.studio-route-wide .studio-route-bottom { margin: 0; gap: 10px; white-space: nowrap; }
+@media(max-width: 760px) { .studio-route-grid .studio-route-wide { flex-direction: column; align-items: stretch; gap: 10px; padding: 20px; } .studio-route-wide .studio-route-top { flex-direction: row; justify-content: space-between; align-items: center; } .studio-route-wide .studio-route-bottom { margin-top: 6px; } }
