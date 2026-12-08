@@ -234,3 +234,49 @@
     else if (ios) { tip.hidden = !tip.hidden; }
   });
 })();
+
+// "This site has an app" banner for phone/tablet browsers (never inside the app itself, never on desktop).
+// Android -> Google Play. iPhone/iPad stays off until APP_STORE_URL is filled in. Dismiss hides it for 30 days.
+(function () {
+  var PLAY_URL = 'https://play.google.com/store/apps/details?id=uk.co.imediagenius.app';
+  var APP_STORE_URL = ''; // add the App Store link here when the iOS app is live
+  var DISMISS_KEY = 'imgAppBannerDismissed', DISMISS_DAYS = 30;
+  try {
+    var ref = document.referrer || '';
+    if (ref.indexOf('android-app://uk.co.imediagenius.app') === 0 || /[?&]source=pwa(&|$)/.test(location.search)) sessionStorage.setItem('imgInApp', '1');
+    var inApp = sessionStorage.getItem('imgInApp') === '1' || document.documentElement.classList.contains('in-app') || navigator.standalone === true ||
+      window.matchMedia('(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)').matches;
+    if (inApp) return;
+    var ua = navigator.userAgent || '';
+    var android = /Android/i.test(ua);
+    var ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var url = android ? PLAY_URL : (ios && APP_STORE_URL) ? APP_STORE_URL : '';
+    if (!url) return;
+    var last = Number(localStorage.getItem(DISMISS_KEY) || 0);
+    if (last && Date.now() - last < DISMISS_DAYS * 864e5) return;
+  } catch (e) { return; }
+
+  var css = document.createElement('style');
+  css.textContent = '.img-app-banner{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9999;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 12px;background:#202322;color:#f5f6f3;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.28);font:14px/1.35 "DM Sans",system-ui,sans-serif;max-width:560px;margin:0 auto}' +
+    '.img-app-banner img{width:40px;height:40px;border-radius:22%;flex-shrink:0;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.22)}' +
+    '.img-app-banner-text{flex:1;min-width:0}.img-app-banner-text strong{display:block;font-size:14px}.img-app-banner-text span{display:block;font-size:12px;opacity:.8}' +
+    '.img-app-banner a{flex-shrink:0;background:#e5f570;color:#202322;font-weight:700;font-size:13px;text-decoration:none;padding:9px 14px;border-radius:8px;white-space:nowrap}' +
+    '.img-app-banner button{flex-shrink:0;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#f5f6f3;font-size:22px;line-height:1;cursor:pointer;opacity:.75}' +
+    '.img-app-banner button:hover{opacity:1;background:rgba(255,255,255,.1)}' +
+    'body.img-has-app-banner{padding-bottom:84px}';
+  document.head.appendChild(css);
+
+  var bar = document.createElement('aside');
+  bar.className = 'img-app-banner';
+  bar.setAttribute('aria-label', 'iMedia Genius app');
+  bar.innerHTML = '<img src="/assets/img/brand/icon-192.png" alt="" width="40" height="40">' +
+    '<div class="img-app-banner-text"><strong>This site has an app</strong><span>Free on ' + (android ? 'Google Play' : 'the App Store') + '</span></div>' +
+    '<a href="' + url + '" target="_blank" rel="noopener" data-store="' + (android ? 'google-play' : 'app-store') + '">Get the app</a>' +
+    '<button type="button" aria-label="Dismiss">&times;</button>';
+  bar.querySelector('button').addEventListener('click', function () {
+    try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+    bar.remove(); document.body.classList.remove('img-has-app-banner');
+  });
+  document.body.appendChild(bar);
+  document.body.classList.add('img-has-app-banner');
+})();
