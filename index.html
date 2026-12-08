@@ -959,7 +959,15 @@ main::after {
 .studio-site .studio-store.is-soon{cursor:default;color:var(--muted)}
 .studio-site .studio-store.is-soon:hover{transform:none;background:#fff}
 @media(max-width:760px){.studio-app-stores{margin-left:0;width:100%}.studio-site .studio-store{flex:1 1 170px}}
+/* Hide the app band inside the app itself (Play TWA / installed web app) - browsers only */
+@media (display-mode: standalone),(display-mode: fullscreen),(display-mode: minimal-ui){.studio-app-band{display:none!important}}
+html.in-app .studio-app-band{display:none!important}
 </style>
+<script>
+/* Mark visits made from the iMedia Genius app (Android TWA referrer or the app's ?source=pwa start URL) so the app band stays hidden for this session. */
+(function(){try{var r=document.referrer||'',q=location.search||'';var inApp=r.indexOf('android-app://uk.co.imediagenius.app')===0||/[?&]source=pwa(&|$)/.test(q);if(inApp){sessionStorage.setItem('imgInApp','1');}if(inApp||sessionStorage.getItem('imgInApp')==='1'){document.documentElement.classList.add('in-app');}}catch(e){}})();
+</script>
+
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css?v=rg2">
 <script defer src="assets/js/lucide.min.js"></script>
