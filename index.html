@@ -947,6 +947,18 @@ main::after {
   z-index: 0;
 }
 
+
+/* App store band (home page) */
+.studio-app-band{margin:32px 0 8px}
+.studio-app-icon{width:56px;height:56px;border-radius:22%;flex-shrink:0;display:block}
+.studio-app-stores{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0}
+.studio-site .studio-store{min-width:178px;justify-content:flex-start;gap:12px;text-align:left;padding:9px 16px}
+.studio-store svg{width:22px;height:22px;flex-shrink:0}
+.studio-store-text{display:flex;flex-direction:column;line-height:1.2;font-size:15px}
+.studio-store-text small{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;opacity:.8}
+.studio-site .studio-store.is-soon{cursor:default;color:var(--muted)}
+.studio-site .studio-store.is-soon:hover{transform:none;background:#fff}
+@media(max-width:760px){.studio-app-stores{margin-left:0;width:100%}.studio-site .studio-store{flex:1 1 170px}}
 </style>
   <script src="assets/js/engagement-config.js"></script>
 <link rel="stylesheet" href="assets/css/studio.css?v=rg2">
@@ -979,6 +991,15 @@ main::after {
 <a class="studio-route" href="01-mini-exam.html"><div class="studio-route-top"><span data-icon="pen"></span><span>03 / Put it into practice</span></div><h2>Think exam.</h2><p>Practise timed questions, extended answers and the decisions behind them.</p><div class="studio-route-bottom">Start a mini exam <span data-icon="arrow"></span></div></a>
 <a class="studio-route" href="tools/index.html"><div class="studio-route-top"><span data-icon="tools"></span><span>04 / Make it for real</span></div><h2>Create for free.</h2><p>Edit photos, design logos, cut videos, animate and build websites in your browser, with step-by-step video guides.</p><div class="studio-route-bottom">Open the toolkit <span data-icon="arrow"></span></div></a>
 <a class="studio-route studio-route-wide" href="revision-guides.html"><div class="studio-route-top"><span data-icon="book"></span><span>05 / Prefer paper?</span></div><div class="studio-route-copy"><h2>Revision guides.</h2><p>Printed revision guides and exam workbooks for R093, picked by a teacher, for when you want a break from the screen.</p></div><div class="studio-route-bottom">See the guides <span data-icon="arrow"></span></div></a>
+</section>
+<!-- iMedia Genius app: when the iOS app is live, replace the "Coming soon" <span> with an <a> to its App Store page (keep class studio-button studio-store, drop secondary/is-soon and aria-disabled). -->
+<section class="studio-resource-band studio-app-band" aria-labelledby="appBandTitle">
+<img class="studio-app-icon" src="assets/img/brand/icon-192.png" alt="" width="56" height="56">
+<div><span class="studio-label">iMedia Genius app</span><h2 id="appBandTitle">Revise on your phone.</h2><p>The iMedia Genius app is free on Google Play for Android. An iPhone and iPad version is coming soon.</p></div>
+<div class="studio-app-stores">
+<a class="studio-button studio-store" data-store="google-play" href="https://play.google.com/store/apps/details?id=uk.co.imediagenius.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span class="studio-store-text"><small>Get it on</small>Google Play</span></a>
+<span class="studio-button secondary studio-store is-soon" data-store="app-store" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M8 2.75h8a1.75 1.75 0 0 1 1.75 1.75v15A1.75 1.75 0 0 1 16 21.25H8a1.75 1.75 0 0 1-1.75-1.75v-15A1.75 1.75 0 0 1 8 2.75z"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M11 18h2"/></svg><span class="studio-store-text"><small>Coming soon</small>App Store</span></span>
+</div>
 </section>
 <!-- Exam countdown + progress banner -->
 <div class="exam-countdown" id="examCountdown">
