@@ -52,6 +52,8 @@
 .tool-wave { --tool: #0f9e8c; --tool-soft: #e0f6f2; }
 .tool-plan { --tool: #4338ca; --tool-soft: #e0e7ff; }
 .tool-story { --tool: #1f8a5b; --tool-soft: #dff3e8; }
+.tool-primm { --tool: #d6176f; --tool-soft: #fde4f0; }
+.tools-also { margin: 8px 0 34px; }
 .tool-logo { width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14); }
 .tool-voice .tool-logo { background: #24123f; }
 .tool-convert .tool-logo { background: #1c1a17; }
