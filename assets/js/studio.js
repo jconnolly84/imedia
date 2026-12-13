@@ -14,7 +14,7 @@
   nav.className = 'studio-nav';
   nav.setAttribute('aria-label', 'Course navigation');
   nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><a class="studio-support" href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=header_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" title="Classfolio: the teaching platform behind iMedia Genius" aria-label="Supported by Classfolio (opens in a new tab)"><small>Supported by</small><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="115" height="23"></a><div class="studio-course-tabs">' +
-    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r097', 'IDMP', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
+    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r096', 'Animation', 'r096/index.html'], ['r097', 'IDMP', 'r097/index.html']].map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
     '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>Tools &amp; Guides</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
   body.prepend(nav);
   const support = document.createElement('div');
@@ -118,9 +118,14 @@
   const select = document.getElementById('pageSelect');
   if (!select) return;
   const lessons = [...select.options].filter(o => o.value !== 'index.html').map((o, i) => ({ href: o.value, title: o.textContent.replace(/^\d+\s*[\u2013\u2014-]\s*/, ''), number: i + 1 }));
-  const config = course === 'r094' ? {
-    boundaries: [8, 14], descriptions: ['Explore the brief, audience and visual direction.', 'Create your identity, develop the product and export.', 'Evaluate the result against the brief and audience.']
-  } : {
+  const unitConfigs = {
+    r094: { boundaries: [8, 14], descriptions: ['Explore the brief, audience and visual direction.', 'Create your identity, develop the product and export.', 'Evaluate the result against the brief and audience.'] },
+    r095: { boundaries: [8, 13], descriptions: ['Explore the brief, design your character and plan the comic.', 'Create the character, build the pages and publish.', 'Check, review and improve the comic.'] },
+    r096: { boundaries: [9, 15], descriptions: ['Explore the brief, storyboard the animation and plan the sound.', 'Create the assets, animate, add audio and export.', 'Test, review and improve the animation.'] },
+    r098: { boundaries: [9, 15], descriptions: ['Explore the brief, plan the shoot and keep everyone safe.', 'Take, process and edit your photos and video, then export.', 'Check, review and improve the portfolio.'] },
+    r099: { boundaries: [8, 15], descriptions: ['Explore the brief, design the game and plan the assets.', 'Create the assets, build the game and export it.', 'Test, review and improve the game.'] }
+  };
+  const config = unitConfigs[course] || {
     boundaries: [9, 14], descriptions: ['Define the audience, plan the experience and assets.', 'Prepare media, build the website and publish.', 'Test, evaluate and make purposeful improvements.']
   };
   const stages = ['Plan & explore', 'Create & develop', 'Review & refine'];
