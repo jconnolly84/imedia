@@ -214,9 +214,21 @@
     window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {}); });
   }
   var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  try { if (sessionStorage.getItem('imgInApp') === '1') standalone = true; } catch (e) {}
   if (standalone) return;
   var actions = document.querySelector('.studio-actions');
   if (!actions) return;
+  // Android: the real app is on Google Play, so this button links there and Chrome's web-app install prompt is held back.
+  if (/Android/i.test(navigator.userAgent)) {
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); });
+    var play = document.createElement('a');
+    play.className = 'studio-button secondary studio-install'; play.dataset.store = 'google-play';
+    play.href = 'https://play.google.com/store/apps/details?id=uk.co.imediagenius.app'; play.target = '_blank'; play.rel = 'noopener';
+    play.setAttribute('aria-label', 'Get the iMedia Genius app on Google Play');
+    play.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Get the app</span>';
+    actions.append(play);
+    return;
+  }
   var btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'studio-button secondary studio-install'; btn.hidden = true;
   btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Install the app</span>';
