@@ -14,9 +14,23 @@
   nav.className = 'studio-nav';
   nav.setAttribute('aria-label', 'Course navigation');
   nav.innerHTML = '<div class="studio-nav-inner"><a class="studio-brand" href="' + root + 'index.html"><img class="studio-mark" src="' + root + 'assets/img/brand/imedia-genius-mark.svg" alt="" width="40" height="40"><span><strong>iMedia Genius<span class="studio-brand-dot">.</span></strong><small>Your creative media toolkit</small></span></a><a class="studio-support" href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=header_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" title="Classfolio: the teaching platform behind iMedia Genius" aria-label="Supported by Classfolio (opens in a new tab)"><small>Supported by</small><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="115" height="23"></a><div class="studio-course-tabs">' +
-    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html'], ['r095', 'Comics', 'r095/index.html'], ['r096', 'Animation', 'r096/index.html'], ['r097', 'IDMP', 'r097/index.html'], ['r098', 'Imaging', 'r098/index.html'], ['r099', 'Games', 'r099/index.html']].map(([id, label, path]) => '<a href="' + root + path + '" title="' + id.toUpperCase() + ' ' + label + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
+    [['r093', 'Revision', 'index.html'], ['r094', 'Graphics', 'r094/index.html']].map(([id, label, path]) => '<a href="' + root + path + '" title="' + id.toUpperCase() + ' ' + label + '"' + (course === id ? ' aria-current="page"' : '') + '>' + id.toUpperCase() + ' <span>' + label + '</span></a>').join('') +
+    (function () {
+      const opts = [['r095', 'Characters & Comics', 'r095/index.html', 'Comics'], ['r096', 'Animation with Audio', 'r096/index.html', 'Animation'], ['r097', 'Interactive Digital Media', 'r097/index.html', 'IDMP'], ['r098', 'Visual Imaging', 'r098/index.html', 'Imaging'], ['r099', 'Digital Games', 'r099/index.html', 'Games']];
+      const cur = opts.find(o => o[0] === course);
+      return '<div class="studio-course-menu"><button type="button" class="studio-course-menu-btn" aria-haspopup="true" aria-expanded="false"' + (cur ? ' aria-current="page"' : '') + '>' + (cur ? cur[0].toUpperCase() + ' <span>' + cur[3] + '</span>' : 'Optional <span>units</span>') + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="studio-course-menu-list" hidden><small>Optional units</small>' +
+        opts.map(([id, label, path]) => '<a href="' + root + path + '"' + (course === id ? ' aria-current="page"' : '') + '><b>' + id.toUpperCase() + '</b>' + label + '</a>').join('') + '</div></div>';
+    })() +
     '</div><a class="studio-tools-link" href="' + root + 'tools/index.html"' + (course === 'tools' ? ' aria-current="page"' : '') + '>' + icon('tools') + '<span>Tools &amp; Guides</span></a><a class="studio-login" href="https://imediagenius.web.app/">Log in ' + icon('login') + '</a></div>';
   body.prepend(nav);
+  (function () {
+    const menu = nav.querySelector('.studio-course-menu'); if (!menu) return;
+    const btn = menu.querySelector('button'), list = menu.querySelector('.studio-course-menu-list');
+    function setOpen(open) { btn.setAttribute('aria-expanded', open ? 'true' : 'false'); list.hidden = !open; }
+    btn.addEventListener('click', e => { e.stopPropagation(); setOpen(list.hidden); });
+    document.addEventListener('click', e => { if (!menu.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { setOpen(false); btn.focus(); } });
+  })();
   const support = document.createElement('div');
   support.className = 'studio-support-footer';
   support.innerHTML = '<a href="https://classfolio.co.uk/?utm_source=imediagenius&amp;utm_medium=footer_credit&amp;utm_campaign=supported_by" target="_blank" rel="noopener" aria-label="Supported by Classfolio (opens in a new tab)"><span>Supported by</span><img src="' + root + 'assets/img/brand/classfolio-logo.svg" alt="Classfolio" width="100" height="20"></a>';

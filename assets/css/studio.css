@@ -473,5 +473,24 @@ html.spec-modal-open { overflow: hidden; }
 .studio-route-wide .studio-route-bottom { margin: 0; gap: 10px; white-space: nowrap; }
 @media(max-width: 760px) { .studio-route-grid .studio-route-wide { flex-direction: column; align-items: stretch; gap: 10px; padding: 20px; } .studio-route-wide .studio-route-top { flex-direction: row; justify-content: space-between; align-items: center; } .studio-route-wide .studio-route-bottom { margin-top: 6px; } }
 
-/* Seven course tabs (R093-R099): show codes only until there is room for the labels. */
-@media(min-width: 761px) and (max-width: 1700px) { .studio-course-tabs a span { display: none; } .studio-course-tabs a { padding: 10px 11px; } }
+/* Optional units drop-down (R095-R099) in the course tabs. */
+.studio-course-menu { position: relative; display: flex; }
+.studio-course-menu-btn { color: var(--muted); display: flex; align-items: center; gap: 6px; padding: 10px 13px; border: 0; border-radius: 5px; background: none; font: inherit; font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.studio-course-menu-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; transition: transform .15s; }
+.studio-course-menu-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.studio-course-menu-btn:hover, .studio-course-menu-btn[aria-expanded="true"] { background: #edf0eb; color: var(--ink); }
+.studio-course-menu-btn[aria-current] { background: var(--course); color: #202322; }
+.studio-course-menu-list { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 270px; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 14px 34px rgba(32,35,34,.16); }
+.studio-course-menu-list[hidden] { display: none; }
+.studio-course-menu-list small { display: block; padding: 6px 10px 8px; color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.studio-course-menu-list a { display: flex; gap: 12px; align-items: baseline; padding: 10px; border-radius: 5px; color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.studio-course-menu-list a b { min-width: 42px; font-size: 13px; }
+.studio-course-menu-list a:hover { background: #edf0eb; }
+.studio-course-menu-list a[aria-current] { background: var(--course-soft); }
+@media(max-width: 1050px) { .studio-course-menu-btn { padding: 9px; } .studio-course-menu-btn span { display: none; } }
+@media(max-width: 760px) {
+  .studio-course-menu { flex: 1; position: static; } .studio-course-tabs { position: relative; }
+  .studio-course-menu-btn { flex: 1; justify-content: center; font-size: 11px; padding: 8px 4px; } .studio-course-menu-btn span { display: inline; }
+  .studio-course-menu-list { left: 0; right: 0; min-width: 0; }
+  .studio-course-tabs .studio-course-menu-list a { flex: none; justify-content: flex-start; font-size: 14px; padding: 10px; }
+}
