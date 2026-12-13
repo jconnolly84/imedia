@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Games (R099) – 11 – Game Sound</title>
+  <meta name="description" content="Create sound effects and music that give the player feedback and atmosphere.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <script defer src="js/site.js"></script>
+<link rel="stylesheet" href="../assets/css/studio.css">
+<link rel="stylesheet" href="../assets/css/uplift.css?v=gv1">
+<script defer src="../assets/js/lucide.min.js"></script>
+<script defer src="../assets/js/studio.js?v=tg2"></script>
+<link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#202322">
+</head>
+
+<body class="studio-site studio-course-lesson" data-course="r099">
+  <div class="topbar">
+    <div class="container">
+      <div class="navwrap">
+        <a class="brand" href="index.html" aria-label="iMedia Genius – Digital Games (R099)">
+          <img class="brand-logo" src="../assets/img/brand/imedia-genius-mark.svg" alt="iMedia Genius" />
+          <div class="brand-divider"></div>
+          <div class="brand-text">
+            <span class="brand-name">iMedia Genius</span>
+            <span class="brand-sub">Digital Games · R099</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="Site">
+  <span class="jump-label">Jump to topic</span>
+  <select id="pageSelect" onchange="window.location.href = this.value;">
+    <option value="index.html">Home / Overview</option>
+    <option value="01-client-brief.html">01 – Client Brief &amp; Audience</option>
+    <option value="02-game-types.html">02 – Types of Digital Game</option>
+    <option value="03-genres-styles.html">03 – Genres, Styles &amp; Objectives</option>
+    <option value="04-game-concept.html">04 – Your Game Concept</option>
+    <option value="05-resources.html">05 – Hardware &amp; Software</option>
+    <option value="06-design-docs.html">06 – Game Design Documents</option>
+    <option value="07-assets-legal.html">07 – Assets &amp; the Law</option>
+    <option value="08-test-plan.html">08 – Planning Your Tests</option>
+    <option value="09-explain-concept.html">09 – Explaining the Concept</option>
+    <option value="10-sprites-backgrounds.html">10 – Sprites &amp; Backgrounds</option>
+    <option value="11-game-audio.html" selected>11 – Game Sound</option>
+    <option value="12-building-game.html">12 – Scenes &amp; Objects</option>
+    <option value="13-events-logic.html">13 – Events, Inputs &amp; Logic</option>
+    <option value="14-start-end-cheats.html">14 – Start, End, Scores &amp; Cheats</option>
+    <option value="15-save-export.html">15 – Saving &amp; Exporting</option>
+    <option value="16-testing.html">16 – Testing the Game</option>
+    <option value="17-review.html">17 – Reviewing the Game</option>
+    <option value="18-improvements.html">18 – Improvements &amp; Development</option>
+  </select>
+  <a class="login-btn" href="https://imediagenius.web.app/">Login</a>
+</nav>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+<div class="practice-notice" role="note"><strong>Skills practice resource.</strong> These guides support teaching and mock projects. They are not a guide to any live OCR set assignment. During your assessed NEA, follow only your teacher's instructions and the OCR set assignment.</div>
+    <section class="hero">
+      <h2>Creating game sound</h2>
+      <p class="sub">Create sound effects and music that give the player feedback and atmosphere.</p>
+      <div class="chips"><span class="chip">Sound effects</span><span class="chip">Music loops</span><span class="chip">Formats</span></div>
+      <div class="callout good"><strong>Use this template:</strong><div class="dl-row"><a class="dl-btn" href="../ocr-templates/asset_table.docx" download><span class="dl-btn-icon" aria-hidden="true">&#11015;</span>Download the OCR asset table (unmodified, DOCX)</a></div></div>
+      <div class="callout"><strong>Make it with our free tools:</strong><div class="dl-row"><a class="dl-btn" href="https://jconnolly84.github.io/wavecraft/" target="_blank" rel="noopener"><span class="dl-btn-icon" aria-hidden="true">&#8599;</span>Open WaveCraft</a><a class="dl-btn" href="../wavecraft-guide/index.html"><span class="dl-btn-icon" aria-hidden="true">&#9654;</span>WaveCraft step-by-step guide</a><a class="dl-btn" href="https://jconnolly84.github.io/voice-studio/" target="_blank" rel="noopener"><span class="dl-btn-icon" aria-hidden="true">&#8599;</span>Open Voice Studio</a><a class="dl-btn" href="../voice-studio-guide/index.html"><span class="dl-btn-icon" aria-hidden="true">&#9654;</span>Voice Studio step-by-step guide</a></div></div>
+    </section>
+
+    <div class="grid">
+      <section class="section">
+        <h2>Sound effects</h2>
+        <ul><li>A sound for every <strong>action</strong>: jump, collect, hit, win, lose</li><li>Sound gives the player <strong>feedback</strong></li><li>Record your own with a microphone, or create them in WaveCraft</li><li>Keep effects <strong>short</strong>: under one second for most</li></ul>
+      </section>
+      <section class="section">
+        <h3>Music and formats</h3>
+        <ul><li><strong>Music loops</strong> that repeat smoothly</li><li>Different music for menus, levels and game over</li><li>Balance the <strong>volume</strong> so effects are heard over music</li><li><strong>WAV</strong> for short effects; <strong>OGG</strong> or <strong>MP3</strong> for music</li><li>Add voice lines with Voice Studio</li></ul>
+        <div class="note"><p><strong>Tip:</strong> Normalise every sound effect in WaveCraft so they are all a similar volume.</p></div>
+      </section>
+    </div>
+
+    <!-- uplift:start -->
+<section class="topic-section uplift">
+<h2>What the Specification Says</h2>
+<div class="up-spec"><h3>Creating sound</h3><p>Use this checklist to make sure you can cover every part of this topic.</p>
+<ul><li>Use <strong>technical skills</strong> to create game audio</li><li>Sound effects, music and formats</li><li>Audio is fit for purpose</li></ul><span class="up-ref">R099 · Topic Area 2 Create digital games</span></div>
+</section>
+<section class="topic-section uplift">
+<h2>Hear the Game</h2>
+<div class="up-feature"><figure class="up-figure"><img src="../img/stock/r099-game-audio.jpg" alt="Recording sound effects with a microphone" loading="lazy" width="1200" height="800"><figcaption>Recording sound effects · Photo: <a href="https://www.pexels.com/photo/13521352/" rel="noopener" target="_blank">Filip Szyller</a> on <a href="https://www.pexels.com/" rel="noopener" target="_blank">Pexels</a></figcaption></figure><div><h3>Feedback and atmosphere</h3><p>Sound tells the player what just happened, and sets the mood.</p></div></div>
+<div class="up-cards"><article class="up-card"><span class="up-label">Effects</span><h3>Feedback</h3><ul><li>Jump, collect, hit</li></ul></article><article class="up-card"><span class="up-label">Music</span><h3>Loops</h3><ul><li>Menus and levels</li></ul></article><article class="up-card"><span class="up-label">Format</span><h3>WAV / OGG</h3><ul><li>Short or long</li></ul></article></div>
+</section>
+<section class="topic-section uplift">
+<h2>Key Terms</h2>
+<dl class="up-terms"><div><dt>Sound effect</dt><dd>A short sound for an action or event.</dd></div><div><dt>Loop</dt><dd>Music that repeats smoothly.</dd></div><div><dt>OGG</dt><dd>A compressed audio format often used in games.</dd></div></dl>
+</section>
+<section class="topic-section uplift">
+<h2>Good Practice &amp; Watch Out For</h2>
+<div class="up-tips"><div class="up-tip do"><h3>✔ Good practice</h3><ul><li>A sound for every action</li><li>Seamless loops</li><li>Balanced volume</li></ul></div><div class="up-tip dont"><h3>✘ Watch out for</h3><ul><li>Music drowning out effects</li><li>Loops with a click</li><li>Huge WAV music files</li></ul></div></div>
+</section>
+<!-- uplift:end -->
+<footer class="site-footer">© Digital Games (R099)<p class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../cookie-notice.html">Cookie Notice</a>
+<a href="../terms-of-service.html">Terms of Service</a>
+<a href="../help.html">Help</a>
+</p>
+<p>These are skills-practice resources for teaching and mock projects. This site is not affiliated with or endorsed by OCR.</p>
+</footer>
+  </main>
+</body>
+</html>
