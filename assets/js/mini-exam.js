@@ -1,158 +1,14 @@
 
-const QUESTIONS = [
-  {
-    "id": "PM01-Q1",
-    "marks": 1,
-    "command_word": "Define",
-    "text": "What is meant by new media?",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "Interactive digital media distributed electronically (via computers/mobile/internet).",
-      "May reference on-demand, user interaction, digital platforms."
-    ]
-  },
-  {
-    "id": "PM01-Q2",
-    "marks": 1,
-    "command_word": "Select",
-    "text": "Which media product is most likely to include interactive elements?",
-    "response_type": "mcq_single",
-    "options": [
-      {
-        "key": "A",
-        "text": "Radio advert"
-      },
-      {
-        "key": "B",
-        "text": "Poster"
-      },
-      {
-        "key": "C",
-        "text": "Website"
-      },
-      {
-        "key": "D",
-        "text": "Magazine"
-      }
-    ],
-    "mark_scheme": [
-      "Correct answer: C (Website)."
-    ]
-  },
-  {
-    "id": "PM01-Q3",
-    "marks": 2,
-    "command_word": "Identify",
-    "text": "Identify two phases of a media project other than production.",
-    "response_type": "short_list",
-    "expected_responses": 2,
-    "mark_scheme": [
-      "1 mark per correct phase (max 2).",
-      "Accept: pre-production, post-production (or equivalent)."
-    ]
-  },
-  {
-    "id": "PM01-Q4",
-    "marks": 1,
-    "command_word": "Identify",
-    "text": "Name one category of audience segmentation related to a person\u2019s financial situation.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "Income / socio-economic group / earnings."
-    ]
-  },
-  {
-    "id": "PM01-Q5",
-    "marks": 1,
-    "command_word": "Identify",
-    "text": "Identify one colour commonly used to create urgency in media products.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "Red or orange (or other plausible urgency colour with justification)."
-    ]
-  },
-  {
-    "id": "PM01-Q6",
-    "marks": 2,
-    "command_word": "Identify",
-    "text": "Identify two physical distribution methods for media products.",
-    "response_type": "short_list",
-    "expected_responses": 2,
-    "mark_scheme": [
-      "1 mark per valid physical method (max 2).",
-      "Accept: DVD/Blu\u2011ray, CD, printed magazine/newspaper, poster/leaflet, USB drive, physical book, etc."
-    ]
-  },
-  {
-    "id": "PM01-Q7",
-    "marks": 2,
-    "command_word": "Explain",
-    "text": "Explain one purpose of using a flowchart during pre-production.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "1 mark: identifies a valid purpose (shows sequence/logic/decisions).",
-      "1 mark: develops how it helps planning/communication/testing/efficiency."
-    ]
-  },
-  {
-    "id": "PM01-Q8",
-    "marks": 2,
-    "command_word": "Explain",
-    "text": "Explain one reason why sample rate is important in digital audio files.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "1 mark: states sample rate affects quality/accuracy of sound representation.",
-      "1 mark: develops (higher sample rate captures more detail; reduces distortion; more data/large files)."
-    ]
-  },
-  {
-    "id": "PM01-Q9",
-    "marks": 4,
-    "command_word": "Describe & explain",
-    "text": "A charity is creating a social media campaign to raise awareness of ocean pollution. (a) Describe one feature of a social media platform. (b) Explain one way the language style of posts could help achieve the campaign\u2019s purpose.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "(a) Up to 2 marks: description of a feature (e.g., user profiles, feeds, hashtags, sharing, comments, analytics, followers).",
-      "(b) Up to 2 marks: language style/tone (e.g., emotive, urgent, call-to-action) linked to motivating action/awareness."
-    ]
-  },
-  {
-    "id": "PM01-Q10",
-    "marks": 6,
-    "command_word": "Explain",
-    "text": "Explain two differences between a formal client brief and a commission-style client brief.",
-    "response_type": "long_text",
-    "mark_scheme": [
-      "Up to 3 marks per explained difference (max 6).",
-      "Credit differences such as: written/detailed vs informal/short; fixed requirements vs flexible; sign-off/legal clarity vs quicker commissioning; includes constraints/budget/timescales vs minimal detail."
-    ]
-  },
-  {
-    "id": "PM01-Q11",
-    "marks": 9,
-    "command_word": "Discuss",
-    "text": "A draft digital mood board is given to a campaign content creator. Discuss the suitability of the draft digital mood board for use by the campaign content creator.\n\nMarks will be awarded for:\n\u2022 Suggesting changes that improve the digital mood board.\n\u2022 Explaining how the changes you suggest will improve the effectiveness of the digital mood board for the campaign content creator.",
-    "response_type": "long_text",
-    "figure": {
-      "src": "img/01-mini-exam-moodboard.png",
-      "label": "Fig.1",
-      "caption": "Draft digital mood board (placeholder). Replace this with your generated exam-style image.",
-      "alt": "A rough digital mood board with mixed, unrelated imagery, inconsistent typography and a visible watermark."
-    },
-    "mark_scheme": [
-      "Level 3 (7\u20139): range of relevant improvements + clear, role-focused explanations; good terminology (palette, typography, style, composition, audience, purpose).",
-      "Level 2 (4\u20136): some improvements with some explanation; generally role-focused.",
-      "Level 1 (1\u20133): limited/basic points; weak explanation and/or limited role focus.",
-      "Level 0 (0): no relevant content."
-    ]
-  }
-];
+// Paper data lives in mini-exam-papers.js; each page sets <body data-paper="1|2|3">.
+const PAPER_ID = (document.body && document.body.dataset.paper) || '1';
+const PAPER = (window.MINI_EXAM_PAPERS || {})[PAPER_ID];
+const QUESTIONS = PAPER.questions;
 
 const elQuestions = document.getElementById('questions');
 const elTotal = document.getElementById('totalMarks');
 const elPrompt = document.getElementById('promptBox');
 
-const SAVE_KEY = 'imediagenius_pre_mock_01_save';
+const SAVE_KEY = PAPER.save_key;
 
 let secondsLeft = 30 * 60;
 let running = false;
@@ -283,7 +139,7 @@ function buildPrompt() {
   const answers = collectAnswers();
 
   let prompt = `You are an OCR Cambridge National Creative iMedia R093 examiner.\n\n`
-    + `Task: Mark this 30-mark mini exam question-by-question using ONLY the mark schemes provided.\n\n`
+    + `Task: Mark this ${sumMarks()}-mark mini exam (iMedia Genius R093 ${PAPER.title}: ${PAPER.scenario}) question-by-question using ONLY the mark schemes provided.\n\n`
     + `MARKING RULES (OCR-style)\n`
     + `- Mark ONLY what the student has written. Do not credit implied knowledge.\n`
     + `- If a short question requires two responses, mark only the required number, in order.\n`
@@ -291,7 +147,7 @@ function buildPrompt() {
     + `- For the 9-mark question, apply a level-of-response judgement (Level 3/2/1/0) then choose a mark within the level.\n`
     + `- Reward role-specific improvements and clear justification.\n`
     + `- Use UK English.\n\n`
-    + `OUTPUT: Provide marks per question, total /30, then WWW, EBI, and 1–2 targets.\n\n`;
+    + `OUTPUT: Provide marks per question, total /${sumMarks()}, then WWW, EBI, and 1–2 targets.\n\n`;
 
   QUESTIONS.forEach((q,i)=>{
     const qKey = `Q${i+1}`;
@@ -378,7 +234,7 @@ window.openAIAndCopy = async function(url){
 
 function buildAnswersOnlyText(){
   const answers = collectAnswers();
-  let out = 'R093 Pre‑Mock Mini Exam — Student Answers (no mark scheme)\n\n';
+  let out = `R093 ${PAPER.title} (${PAPER.scenario}) — Student Answers (no mark scheme)\n\n`;
   QUESTIONS.forEach((q,i)=>{
     const qKey = `Q${i+1}`;
     let studentAnswer = '';
@@ -481,16 +337,7 @@ function updateL2L3Tips(){
     return;
   }
 
-  const checks = [
-    {k:['watermark'], label:'Mention the watermark and explain why it’s a problem (professionalism/licensing/clarity).'},
-    {k:['consistent','consistency','palette','colour palette','colour scheme'], label:'Talk about consistency (colour palette) and how it keeps campaign posts looking joined up.'},
-    {k:['typography','fonts','font','serif','sans'], label:'Discuss typography (font choices) and why consistent fonts improve readability and brand identity.'},
-    {k:['layout','composition','hierarchy','alignment','spacing'], label:'Comment on layout/composition (visual hierarchy, alignment, spacing) so it’s quicker to interpret.'},
-    {k:['labels','label','annotation','annotate','notes'], label:'Include labels/annotations AND explain how they guide the content creator (what to include/avoid).'},
-    {k:['audience','target','purpose','tone','message'], label:'Link choices to audience and purpose (tone, message, emotional impact) for the campaign.'},
-    {k:['stock','images','imagery','relevant','unrelated'], label:'Critique relevance of imagery (remove unrelated; add campaign‑relevant) and justify.'},
-    {k:['role','content creator','campaign','posts','assets','social media'], label:'Make the role explicit: explain how your improvements help the campaign content creator produce consistent assets quickly.'},
-  ];
+  const checks = PAPER.booster || [];
 
   const missing = [];
   for (const c of checks){
@@ -508,8 +355,8 @@ function updateL2L3Tips(){
   const li = document.createElement('li');
   li.className = 'good';
   li.textContent = missing.length <= 2
-    ? 'You’re hitting most Level 3 features. Next: develop each point with "This helps the content creator because…"'
-    : 'Top tip: for every improvement, add one sentence: "This helps the content creator because…"';
+    ? `You’re hitting most Level 3 features. Next: develop each point with "This helps the ${PAPER.booster_focus} because…"`
+    : `Top tip: for every improvement, add one sentence: "This helps the ${PAPER.booster_focus} because…"`;
   tipsEl.appendChild(li);
 }
 
@@ -523,6 +370,8 @@ function wireQ11Booster(){
 (function init(){
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
+  const pid = document.getElementById('paperId');
+  if (pid) pid.textContent = PAPER.title;
   renderTimer();
   render();
   load();
